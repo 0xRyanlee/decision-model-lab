@@ -1,0 +1,1403 @@
+{
+  "summary": {
+    "model": "kev-0.8b",
+    "concepts": 30,
+    "variants": 90,
+    "correct": 60,
+    "valid": 90,
+    "p50_ms": 108.38595850509591,
+    "p95_ms": 117.46829201001674,
+    "load_s": 0.01659541600383818,
+    "process_maxrss_bytes": 27508736,
+    "dataset_sha256": "4cc4174b724345d424f3b23a7cd7fd7c4bff98dbbd9c61b03dca5e5c7d546e89",
+    "by_lang": {
+      "en": {
+        "n": 30,
+        "correct": 21
+      },
+      "zh-Hans": {
+        "n": 30,
+        "correct": 21
+      },
+      "zh-Hant": {
+        "n": 30,
+        "correct": 18
+      }
+    },
+    "by_label": {
+      "blocked": {
+        "n": 18,
+        "correct": 14
+      },
+      "complete": {
+        "n": 18,
+        "correct": 12
+      },
+      "review": {
+        "n": 18,
+        "correct": 12
+      },
+      "running": {
+        "n": 18,
+        "correct": 5
+      },
+      "unknown": {
+        "n": 18,
+        "correct": 17
+      }
+    },
+    "note": "Development-only pilot; sequential inference; not blind; Kev RSS excludes server."
+  },
+  "rows": [
+    {
+      "id": "c07",
+      "workspace": "calendar",
+      "gold": "running",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.10904502798827335,
+        "running": 0.35746376664807755,
+        "review": 0.10059114473054703,
+        "blocked": 0.03600731457925644,
+        "unknown": 0.39689274605384556
+      },
+      "ms": 123.96141601493582
+    },
+    {
+      "id": "c09",
+      "workspace": "calendar",
+      "gold": "blocked",
+      "lang": "en",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.038638288876969275,
+        "running": 0.12447989053934554,
+        "review": 0.13299600511538376,
+        "blocked": 0.40537143179197277,
+        "unknown": 0.29851438367632854
+      },
+      "ms": 109.10720902029425
+    },
+    {
+      "id": "t10",
+      "workspace": "todo",
+      "gold": "unknown",
+      "lang": "zh-Hans",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.025686272825457847,
+        "running": 0.09644841135666743,
+        "review": 0.18952141544613224,
+        "blocked": 0.3760777689341987,
+        "unknown": 0.3122661314375438
+      },
+      "ms": 107.50474996166304
+    },
+    {
+      "id": "c08",
+      "workspace": "calendar",
+      "gold": "review",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.0907996695529413,
+        "running": 0.15958293638940607,
+        "review": 0.19699157586024785,
+        "blocked": 0.046717157927004094,
+        "unknown": 0.5059086602704007
+      },
+      "ms": 108.91379200620577
+    },
+    {
+      "id": "d08",
+      "workspace": "document",
+      "gold": "review",
+      "lang": "zh-Hant",
+      "pred": "review",
+      "probs": {
+        "complete": 0.012207066054888926,
+        "running": 0.19117833501236287,
+        "review": 0.4862803098327229,
+        "blocked": 0.009264900498753004,
+        "unknown": 0.3010693886012723
+      },
+      "ms": 106.60645901225507
+    },
+    {
+      "id": "d09",
+      "workspace": "document",
+      "gold": "blocked",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04486376375376915,
+        "running": 0.029245937837126902,
+        "review": 0.10011695482069632,
+        "blocked": 0.40219767683916874,
+        "unknown": 0.4235756667492389
+      },
+      "ms": 109.52591698151082
+    },
+    {
+      "id": "c08",
+      "workspace": "calendar",
+      "gold": "review",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.0803535147237474,
+        "running": 0.3280673673332601,
+        "review": 0.2360063035449737,
+        "blocked": 0.023288410487976804,
+        "unknown": 0.332284403910042
+      },
+      "ms": 112.25645802915096
+    },
+    {
+      "id": "d07",
+      "workspace": "document",
+      "gold": "running",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.07311768293320237,
+        "running": 0.28621668256772265,
+        "review": 0.18427275604268187,
+        "blocked": 0.07421534565100434,
+        "unknown": 0.38217753280538885
+      },
+      "ms": 120.8593329647556
+    },
+    {
+      "id": "u09",
+      "workspace": "ui",
+      "gold": "blocked",
+      "lang": "en",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.0458706965818012,
+        "running": 0.041810613752126954,
+        "review": 0.11195276889868817,
+        "blocked": 0.5558733076669264,
+        "unknown": 0.2444926131004572
+      },
+      "ms": 110.2115839603357
+    },
+    {
+      "id": "d09",
+      "workspace": "document",
+      "gold": "blocked",
+      "lang": "en",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.054171386363037866,
+        "running": 0.040246116924978356,
+        "review": 0.20303354254892844,
+        "blocked": 0.3591988848609963,
+        "unknown": 0.34335006930205897
+      },
+      "ms": 97.99870901042596
+    },
+    {
+      "id": "r08",
+      "workspace": "crm",
+      "gold": "review",
+      "lang": "zh-Hant",
+      "pred": "review",
+      "probs": {
+        "complete": 0.04871771659889522,
+        "running": 0.09539537281375819,
+        "review": 0.5402809919556908,
+        "blocked": 0.03406453294165953,
+        "unknown": 0.2815413856899963
+      },
+      "ms": 104.52708299271762
+    },
+    {
+      "id": "r10",
+      "workspace": "crm",
+      "gold": "unknown",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.05784473454736659,
+        "running": 0.046932743628661316,
+        "review": 0.2086028332853994,
+        "blocked": 0.10520521145510937,
+        "unknown": 0.5814144770834634
+      },
+      "ms": 108.97349996957928
+    },
+    {
+      "id": "s07",
+      "workspace": "data",
+      "gold": "running",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.12448299576962576,
+        "running": 0.3066473097777128,
+        "review": 0.15242794504803217,
+        "blocked": 0.0625138482046785,
+        "unknown": 0.35392790119995066
+      },
+      "ms": 102.08304203115404
+    },
+    {
+      "id": "r09",
+      "workspace": "crm",
+      "gold": "blocked",
+      "lang": "zh-Hant",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.06893292119083483,
+        "running": 0.046902171663413116,
+        "review": 0.09923028535997601,
+        "blocked": 0.46601516334048704,
+        "unknown": 0.3189194584452891
+      },
+      "ms": 109.3935000244528
+    },
+    {
+      "id": "s06",
+      "workspace": "data",
+      "gold": "complete",
+      "lang": "en",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.5041345923307564,
+        "running": 0.05274713030469257,
+        "review": 0.16619991277811652,
+        "blocked": 0.034295570208426246,
+        "unknown": 0.24262279437800832
+      },
+      "ms": 122.98550002742559
+    },
+    {
+      "id": "c06",
+      "workspace": "calendar",
+      "gold": "complete",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.2010036188479212,
+        "running": 0.07737513529574283,
+        "review": 0.17437709552761868,
+        "blocked": 0.07658901434670691,
+        "unknown": 0.4706551359820105
+      },
+      "ms": 108.1117499852553
+    },
+    {
+      "id": "r07",
+      "workspace": "crm",
+      "gold": "running",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.19185222781622915,
+        "running": 0.11923877748820258,
+        "review": 0.13184067034196373,
+        "blocked": 0.03992820228669141,
+        "unknown": 0.5171401220669131
+      },
+      "ms": 104.05512503348291
+    },
+    {
+      "id": "u09",
+      "workspace": "ui",
+      "gold": "blocked",
+      "lang": "zh-Hans",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.04570107743895537,
+        "running": 0.03743876292207743,
+        "review": 0.16520044142291024,
+        "blocked": 0.46225579207033435,
+        "unknown": 0.2894039261457227
+      },
+      "ms": 110.15324998879805
+    },
+    {
+      "id": "c10",
+      "workspace": "calendar",
+      "gold": "unknown",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04410233785085484,
+        "running": 0.06092070590931456,
+        "review": 0.20775533396228416,
+        "blocked": 0.07126159991961901,
+        "unknown": 0.6159600223579276
+      },
+      "ms": 110.94404198229313
+    },
+    {
+      "id": "t06",
+      "workspace": "todo",
+      "gold": "complete",
+      "lang": "zh-Hans",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.33321083653503386,
+        "running": 0.06379553351644779,
+        "review": 0.20005128716907042,
+        "blocked": 0.08283876924587211,
+        "unknown": 0.32010357353357594
+      },
+      "ms": 100.33325001131743
+    },
+    {
+      "id": "t08",
+      "workspace": "todo",
+      "gold": "review",
+      "lang": "en",
+      "pred": "review",
+      "probs": {
+        "complete": 0.03279854116979812,
+        "running": 0.04682024418758367,
+        "review": 0.59618925854818,
+        "blocked": 0.038279332923495966,
+        "unknown": 0.2859126231709422
+      },
+      "ms": 108.7047079927288
+    },
+    {
+      "id": "r10",
+      "workspace": "crm",
+      "gold": "unknown",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.09368539107376705,
+        "running": 0.07483205857356037,
+        "review": 0.20450895189792914,
+        "blocked": 0.06804040917794585,
+        "unknown": 0.5589331892767976
+      },
+      "ms": 101.83245898224413
+    },
+    {
+      "id": "u06",
+      "workspace": "ui",
+      "gold": "complete",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.33849901453305237,
+        "running": 0.035650679450571925,
+        "review": 0.21378061337311718,
+        "blocked": 0.056654255096899156,
+        "unknown": 0.35541543754635935
+      },
+      "ms": 108.43441699398682
+    },
+    {
+      "id": "u10",
+      "workspace": "ui",
+      "gold": "unknown",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.09779256507240851,
+        "running": 0.1143926924945044,
+        "review": 0.24692465256554924,
+        "blocked": 0.10826383548195845,
+        "unknown": 0.4326262543855794
+      },
+      "ms": 106.1105839908123
+    },
+    {
+      "id": "c06",
+      "workspace": "calendar",
+      "gold": "complete",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.17105156130418006,
+        "running": 0.09724356717662828,
+        "review": 0.19539401445423035,
+        "blocked": 0.11143703317391032,
+        "unknown": 0.4248738238910511
+      },
+      "ms": 106.89383401768282
+    },
+    {
+      "id": "c09",
+      "workspace": "calendar",
+      "gold": "blocked",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.08889258620643598,
+        "running": 0.17741582834367758,
+        "review": 0.20672191731228595,
+        "blocked": 0.1284127999989245,
+        "unknown": 0.3985568681386761
+      },
+      "ms": 108.63037500530481
+    },
+    {
+      "id": "d10",
+      "workspace": "document",
+      "gold": "unknown",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.035836545487826256,
+        "running": 0.04035365561462011,
+        "review": 0.16769376972749092,
+        "blocked": 0.05080237777204695,
+        "unknown": 0.7053136513980157
+      },
+      "ms": 110.97137501928955
+    },
+    {
+      "id": "d08",
+      "workspace": "document",
+      "gold": "review",
+      "lang": "zh-Hans",
+      "pred": "review",
+      "probs": {
+        "complete": 0.012713784807608474,
+        "running": 0.18167854329443006,
+        "review": 0.6005618684091049,
+        "blocked": 0.007992266322754606,
+        "unknown": 0.19705353716610194
+      },
+      "ms": 108.33750001620501
+    },
+    {
+      "id": "u09",
+      "workspace": "ui",
+      "gold": "blocked",
+      "lang": "zh-Hant",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.07141765040462073,
+        "running": 0.04373262330234354,
+        "review": 0.13450307963338615,
+        "blocked": 0.4535799367814398,
+        "unknown": 0.2967667098782098
+      },
+      "ms": 106.62254202179611
+    },
+    {
+      "id": "s09",
+      "workspace": "data",
+      "gold": "blocked",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04166945741134235,
+        "running": 0.034531180535209836,
+        "review": 0.1280326145349695,
+        "blocked": 0.3853397264742052,
+        "unknown": 0.41042702104427314
+      },
+      "ms": 107.81162499915808
+    },
+    {
+      "id": "u06",
+      "workspace": "ui",
+      "gold": "complete",
+      "lang": "en",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.4793382566551761,
+        "running": 0.05605412087192265,
+        "review": 0.14225067816338205,
+        "blocked": 0.04196058477312555,
+        "unknown": 0.2803963595363937
+      },
+      "ms": 113.91899996669963
+    },
+    {
+      "id": "c06",
+      "workspace": "calendar",
+      "gold": "complete",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.14826259685385684,
+        "running": 0.10143652861447008,
+        "review": 0.19796124748882146,
+        "blocked": 0.11146863352590267,
+        "unknown": 0.4408709935169489
+      },
+      "ms": 109.27425004774705
+    },
+    {
+      "id": "d07",
+      "workspace": "document",
+      "gold": "running",
+      "lang": "zh-Hant",
+      "pred": "running",
+      "probs": {
+        "complete": 0.09319577053131042,
+        "running": 0.387582145390741,
+        "review": 0.10433803908151629,
+        "blocked": 0.1117299148115812,
+        "unknown": 0.3031541301848511
+      },
+      "ms": 109.41208299482241
+    },
+    {
+      "id": "c07",
+      "workspace": "calendar",
+      "gold": "running",
+      "lang": "zh-Hans",
+      "pred": "running",
+      "probs": {
+        "complete": 0.05907965021696694,
+        "running": 0.47531732198378285,
+        "review": 0.10439673689889062,
+        "blocked": 0.031859104195019236,
+        "unknown": 0.3293471867053403
+      },
+      "ms": 98.31862500868738
+    },
+    {
+      "id": "s08",
+      "workspace": "data",
+      "gold": "review",
+      "lang": "zh-Hans",
+      "pred": "review",
+      "probs": {
+        "complete": 0.05147982380865256,
+        "running": 0.015693226265671115,
+        "review": 0.5787854263924883,
+        "blocked": 0.020185226858425602,
+        "unknown": 0.33385629667476246
+      },
+      "ms": 110.92879198258743
+    },
+    {
+      "id": "s07",
+      "workspace": "data",
+      "gold": "running",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.1469867546195576,
+        "running": 0.28389924028720753,
+        "review": 0.15780808147221476,
+        "blocked": 0.07303699571007805,
+        "unknown": 0.3382689279109422
+      },
+      "ms": 104.92970800260082
+    },
+    {
+      "id": "d06",
+      "workspace": "document",
+      "gold": "complete",
+      "lang": "zh-Hans",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.43579605080748074,
+        "running": 0.05986634918997968,
+        "review": 0.15040142353829145,
+        "blocked": 0.07655272755435692,
+        "unknown": 0.27738344890989114
+      },
+      "ms": 103.51804201491177
+    },
+    {
+      "id": "t06",
+      "workspace": "todo",
+      "gold": "complete",
+      "lang": "en",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.3859056344973314,
+        "running": 0.048457167568027315,
+        "review": 0.20591715326188362,
+        "blocked": 0.07382899352658234,
+        "unknown": 0.28589105114617536
+      },
+      "ms": 100.41358304442838
+    },
+    {
+      "id": "s08",
+      "workspace": "data",
+      "gold": "review",
+      "lang": "zh-Hant",
+      "pred": "review",
+      "probs": {
+        "complete": 0.056212420388922886,
+        "running": 0.01594339488440787,
+        "review": 0.49051529291674606,
+        "blocked": 0.02747529168702011,
+        "unknown": 0.40985360012290317
+      },
+      "ms": 106.94016702473164
+    },
+    {
+      "id": "s10",
+      "workspace": "data",
+      "gold": "unknown",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04616243958502502,
+        "running": 0.060681213463098765,
+        "review": 0.21634294037389853,
+        "blocked": 0.08036341459874666,
+        "unknown": 0.596449991979231
+      },
+      "ms": 106.99520900379866
+    },
+    {
+      "id": "s08",
+      "workspace": "data",
+      "gold": "review",
+      "lang": "en",
+      "pred": "review",
+      "probs": {
+        "complete": 0.01707203867423388,
+        "running": 0.011804414654114076,
+        "review": 0.5315965110718934,
+        "blocked": 0.016414514142548693,
+        "unknown": 0.42311252145720984
+      },
+      "ms": 106.46316700149328
+    },
+    {
+      "id": "u10",
+      "workspace": "ui",
+      "gold": "unknown",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.1052311001318021,
+        "running": 0.042618936022958534,
+        "review": 0.20615525518331834,
+        "blocked": 0.10751789446798132,
+        "unknown": 0.5384768141939396
+      },
+      "ms": 114.31200004881248
+    },
+    {
+      "id": "t09",
+      "workspace": "todo",
+      "gold": "blocked",
+      "lang": "zh-Hant",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.03171818089997619,
+        "running": 0.03444100227544378,
+        "review": 0.15183784412376536,
+        "blocked": 0.5297992654197993,
+        "unknown": 0.25220370728101543
+      },
+      "ms": 107.52474999753758
+    },
+    {
+      "id": "t07",
+      "workspace": "todo",
+      "gold": "running",
+      "lang": "zh-Hans",
+      "pred": "running",
+      "probs": {
+        "complete": 0.0857798152199971,
+        "running": 0.5842173996163604,
+        "review": 0.10840700131246585,
+        "blocked": 0.021879069680942047,
+        "unknown": 0.19971671417023448
+      },
+      "ms": 99.09791697282344
+    },
+    {
+      "id": "t10",
+      "workspace": "todo",
+      "gold": "unknown",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06206043539027293,
+        "running": 0.11974992476686157,
+        "review": 0.2835814393159203,
+        "blocked": 0.04934457890140677,
+        "unknown": 0.4852636216255386
+      },
+      "ms": 105.52262497367337
+    },
+    {
+      "id": "r08",
+      "workspace": "crm",
+      "gold": "review",
+      "lang": "zh-Hans",
+      "pred": "review",
+      "probs": {
+        "complete": 0.044216655632147245,
+        "running": 0.03182881908312043,
+        "review": 0.5049879531593621,
+        "blocked": 0.04546526045652383,
+        "unknown": 0.3735013116688463
+      },
+      "ms": 101.99779097456485
+    },
+    {
+      "id": "s09",
+      "workspace": "data",
+      "gold": "blocked",
+      "lang": "en",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.047217222717767376,
+        "running": 0.02460404556464477,
+        "review": 0.1242652307437377,
+        "blocked": 0.44178145767542765,
+        "unknown": 0.3621320432984225
+      },
+      "ms": 105.15812499215826
+    },
+    {
+      "id": "t10",
+      "workspace": "todo",
+      "gold": "unknown",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.042705380373598036,
+        "running": 0.054918288010613804,
+        "review": 0.23486330933048208,
+        "blocked": 0.19509041812097275,
+        "unknown": 0.47242260416433346
+      },
+      "ms": 102.77262498857453
+    },
+    {
+      "id": "s10",
+      "workspace": "data",
+      "gold": "unknown",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06450211561169235,
+        "running": 0.08884766487993548,
+        "review": 0.15115836301018043,
+        "blocked": 0.08737286014802273,
+        "unknown": 0.608118996350169
+      },
+      "ms": 106.9964169873856
+    },
+    {
+      "id": "r08",
+      "workspace": "crm",
+      "gold": "review",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.019911330109438147,
+        "running": 0.013978855371714513,
+        "review": 0.43300020021641394,
+        "blocked": 0.020612035249608068,
+        "unknown": 0.5124975790528252
+      },
+      "ms": 103.2377919764258
+    },
+    {
+      "id": "t06",
+      "workspace": "todo",
+      "gold": "complete",
+      "lang": "zh-Hant",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.35586367682101067,
+        "running": 0.05022396849343247,
+        "review": 0.24458161532138709,
+        "blocked": 0.0525286038432439,
+        "unknown": 0.2968021355209259
+      },
+      "ms": 101.27100005047396
+    },
+    {
+      "id": "u07",
+      "workspace": "ui",
+      "gold": "running",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.12256296121807425,
+        "running": 0.16870474671826446,
+        "review": 0.16270145997245014,
+        "blocked": 0.08916870160089087,
+        "unknown": 0.4568621304903203
+      },
+      "ms": 109.73987501347438
+    },
+    {
+      "id": "t07",
+      "workspace": "todo",
+      "gold": "running",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.13969467166679161,
+        "running": 0.2615774849463103,
+        "review": 0.19985485812846887,
+        "blocked": 0.03720579399535353,
+        "unknown": 0.36166719126307584
+      },
+      "ms": 101.32891702232882
+    },
+    {
+      "id": "t09",
+      "workspace": "todo",
+      "gold": "blocked",
+      "lang": "en",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.03856644463168244,
+        "running": 0.026692170490532702,
+        "review": 0.1423599450784711,
+        "blocked": 0.4740541238960541,
+        "unknown": 0.3183273159032595
+      },
+      "ms": 104.61833298904821
+    },
+    {
+      "id": "u07",
+      "workspace": "ui",
+      "gold": "running",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.1855196097244456,
+        "running": 0.1498741591806478,
+        "review": 0.1413693686280505,
+        "blocked": 0.07891085023195493,
+        "unknown": 0.4443260122349011
+      },
+      "ms": 105.2909159916453
+    },
+    {
+      "id": "r06",
+      "workspace": "crm",
+      "gold": "complete",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.22741394405473628,
+        "running": 0.04808163133671978,
+        "review": 0.20008798517284385,
+        "blocked": 0.06155287470579292,
+        "unknown": 0.46286356472990703
+      },
+      "ms": 103.51645899936557
+    },
+    {
+      "id": "c08",
+      "workspace": "calendar",
+      "gold": "review",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.0832382516751048,
+        "running": 0.12400728826106044,
+        "review": 0.21654236852682052,
+        "blocked": 0.03656263999174254,
+        "unknown": 0.5396494515452717
+      },
+      "ms": 105.00012495322153
+    },
+    {
+      "id": "d07",
+      "workspace": "document",
+      "gold": "running",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.0879646549098112,
+        "running": 0.345155432913289,
+        "review": 0.09786027327956326,
+        "blocked": 0.10523489691187277,
+        "unknown": 0.3637847419854636
+      },
+      "ms": 105.64179200446233
+    },
+    {
+      "id": "r07",
+      "workspace": "crm",
+      "gold": "running",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.2125103404399667,
+        "running": 0.09394783283582613,
+        "review": 0.16956566950517413,
+        "blocked": 0.0429769361426507,
+        "unknown": 0.4809992210763823
+      },
+      "ms": 120.67583401221782
+    },
+    {
+      "id": "d10",
+      "workspace": "document",
+      "gold": "unknown",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06024684166066712,
+        "running": 0.023423865039380713,
+        "review": 0.1742278623975159,
+        "blocked": 0.04340883867187536,
+        "unknown": 0.6986925922305609
+      },
+      "ms": 115.50679203355685
+    },
+    {
+      "id": "s10",
+      "workspace": "data",
+      "gold": "unknown",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.045085186179863505,
+        "running": 0.060321959843298946,
+        "review": 0.15892753246323663,
+        "blocked": 0.10294798594216,
+        "unknown": 0.6327173355714409
+      },
+      "ms": 105.00583297107369
+    },
+    {
+      "id": "c10",
+      "workspace": "calendar",
+      "gold": "unknown",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.042889250314134555,
+        "running": 0.07321479187064672,
+        "review": 0.17316542028436402,
+        "blocked": 0.09160966063926329,
+        "unknown": 0.6191208768915915
+      },
+      "ms": 105.96754198195413
+    },
+    {
+      "id": "r09",
+      "workspace": "crm",
+      "gold": "blocked",
+      "lang": "en",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.08187325851839776,
+        "running": 0.04026159241045025,
+        "review": 0.12196956279721712,
+        "blocked": 0.43642311269708045,
+        "unknown": 0.31947247357685454
+      },
+      "ms": 109.56579202320427
+    },
+    {
+      "id": "t09",
+      "workspace": "todo",
+      "gold": "blocked",
+      "lang": "zh-Hans",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.026612956778201663,
+        "running": 0.03040898751993008,
+        "review": 0.1567440359749813,
+        "blocked": 0.5226638793606981,
+        "unknown": 0.26357014036618887
+      },
+      "ms": 112.61958297109231
+    },
+    {
+      "id": "c10",
+      "workspace": "calendar",
+      "gold": "unknown",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06001973770756551,
+        "running": 0.05609733814336501,
+        "review": 0.16173010137962932,
+        "blocked": 0.06537580733885089,
+        "unknown": 0.6567770154305893
+      },
+      "ms": 111.75545799778774
+    },
+    {
+      "id": "d06",
+      "workspace": "document",
+      "gold": "complete",
+      "lang": "zh-Hant",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6214430748410379,
+        "running": 0.03475576457688149,
+        "review": 0.09793543557863915,
+        "blocked": 0.03498553877771936,
+        "unknown": 0.2108801862257222
+      },
+      "ms": 104.01191597338766
+    },
+    {
+      "id": "u06",
+      "workspace": "ui",
+      "gold": "complete",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.25447787450197706,
+        "running": 0.05005685442947582,
+        "review": 0.19440153806420774,
+        "blocked": 0.08123130447700293,
+        "unknown": 0.41983242852733654
+      },
+      "ms": 109.02691597584635
+    },
+    {
+      "id": "d09",
+      "workspace": "document",
+      "gold": "blocked",
+      "lang": "zh-Hans",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.041240747210696774,
+        "running": 0.01951612471708279,
+        "review": 0.11712931339727288,
+        "blocked": 0.4660398285358151,
+        "unknown": 0.35607398613913244
+      },
+      "ms": 111.35716596618295
+    },
+    {
+      "id": "s06",
+      "workspace": "data",
+      "gold": "complete",
+      "lang": "zh-Hans",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6867825972674404,
+        "running": 0.031073003226314365,
+        "review": 0.08329597468239466,
+        "blocked": 0.022006512786140135,
+        "unknown": 0.1768419120377105
+      },
+      "ms": 103.45841699745506
+    },
+    {
+      "id": "t08",
+      "workspace": "todo",
+      "gold": "review",
+      "lang": "zh-Hant",
+      "pred": "review",
+      "probs": {
+        "complete": 0.14252896062941883,
+        "running": 0.023870443850441937,
+        "review": 0.4320339747357239,
+        "blocked": 0.030735249635986953,
+        "unknown": 0.3708313711484284
+      },
+      "ms": 108.80916600581259
+    },
+    {
+      "id": "t08",
+      "workspace": "todo",
+      "gold": "review",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.07159374941174002,
+        "running": 0.04668187552995011,
+        "review": 0.38378462316358597,
+        "blocked": 0.032433580516052184,
+        "unknown": 0.46550617137867156
+      },
+      "ms": 109.30191702209413
+    },
+    {
+      "id": "r06",
+      "workspace": "crm",
+      "gold": "complete",
+      "lang": "zh-Hans",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.538444857016335,
+        "running": 0.06934094787332354,
+        "review": 0.08674137314729802,
+        "blocked": 0.061776016960765186,
+        "unknown": 0.24369680500227817
+      },
+      "ms": 106.57858400372788
+    },
+    {
+      "id": "r07",
+      "workspace": "crm",
+      "gold": "running",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.24274859869561916,
+        "running": 0.15019737602889155,
+        "review": 0.1266229129766891,
+        "blocked": 0.06217429873565174,
+        "unknown": 0.4182568135631485
+      },
+      "ms": 107.48500004410744
+    },
+    {
+      "id": "r09",
+      "workspace": "crm",
+      "gold": "blocked",
+      "lang": "zh-Hans",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.07362842853330297,
+        "running": 0.04795702096256576,
+        "review": 0.0969086506404549,
+        "blocked": 0.44233675675657863,
+        "unknown": 0.33916914310709784
+      },
+      "ms": 107.59154200786725
+    },
+    {
+      "id": "u10",
+      "workspace": "ui",
+      "gold": "unknown",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.11430090091099489,
+        "running": 0.06494701405760794,
+        "review": 0.2091548498348819,
+        "blocked": 0.16729275760326512,
+        "unknown": 0.44430447759325015
+      },
+      "ms": 111.73254100140184
+    },
+    {
+      "id": "c07",
+      "workspace": "calendar",
+      "gold": "running",
+      "lang": "en",
+      "pred": "running",
+      "probs": {
+        "complete": 0.0605486693823662,
+        "running": 0.3618354177072765,
+        "review": 0.16688186803057867,
+        "blocked": 0.0606648467156157,
+        "unknown": 0.35006919816416293
+      },
+      "ms": 110.45675002969801
+    },
+    {
+      "id": "u08",
+      "workspace": "ui",
+      "gold": "review",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.05134976715489145,
+        "running": 0.04149194283016745,
+        "review": 0.3851972363539488,
+        "blocked": 0.02800018601142145,
+        "unknown": 0.49396086764957087
+      },
+      "ms": 113.92341699684039
+    },
+    {
+      "id": "u08",
+      "workspace": "ui",
+      "gold": "review",
+      "lang": "en",
+      "pred": "review",
+      "probs": {
+        "complete": 0.050919130155285416,
+        "running": 0.0669507799987179,
+        "review": 0.6832932795918375,
+        "blocked": 0.025366011932033163,
+        "unknown": 0.17347079832212595
+      },
+      "ms": 114.4526670104824
+    },
+    {
+      "id": "s06",
+      "workspace": "data",
+      "gold": "complete",
+      "lang": "zh-Hant",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7444358098661462,
+        "running": 0.027374869078506742,
+        "review": 0.08447282519596903,
+        "blocked": 0.01817588810564477,
+        "unknown": 0.1255406077537332
+      },
+      "ms": 107.41645796224475
+    },
+    {
+      "id": "d10",
+      "workspace": "document",
+      "gold": "unknown",
+      "lang": "zh-Hans",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.11115253882859892,
+        "running": 0.02483756268491585,
+        "review": 0.21315577416504447,
+        "blocked": 0.07371189972722787,
+        "unknown": 0.5771422245942128
+      },
+      "ms": 114.0678750234656
+    },
+    {
+      "id": "r10",
+      "workspace": "crm",
+      "gold": "unknown",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.02848637183542169,
+        "running": 0.02559777554753607,
+        "review": 0.17111505482475192,
+        "blocked": 0.02948348236955819,
+        "unknown": 0.7453173154227322
+      },
+      "ms": 112.87395900581032
+    },
+    {
+      "id": "s07",
+      "workspace": "data",
+      "gold": "running",
+      "lang": "en",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.13450489701952223,
+        "running": 0.19753461349577478,
+        "review": 0.20668560203224812,
+        "blocked": 0.05725111809776612,
+        "unknown": 0.4040237693546888
+      },
+      "ms": 111.34504101937637
+    },
+    {
+      "id": "d06",
+      "workspace": "document",
+      "gold": "complete",
+      "lang": "en",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.4447537739658609,
+        "running": 0.04382974126215357,
+        "review": 0.2032860866252418,
+        "blocked": 0.05978092991238947,
+        "unknown": 0.24834946823435433
+      },
+      "ms": 104.65279204072431
+    },
+    {
+      "id": "c09",
+      "workspace": "calendar",
+      "gold": "blocked",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.10752948662753038,
+        "running": 0.1553974325900939,
+        "review": 0.22106952244214595,
+        "blocked": 0.12360954972130504,
+        "unknown": 0.39239400861892476
+      },
+      "ms": 108.6031660088338
+    },
+    {
+      "id": "r06",
+      "workspace": "crm",
+      "gold": "complete",
+      "lang": "zh-Hant",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.5610372007838828,
+        "running": 0.07437898131399479,
+        "review": 0.08549767912098605,
+        "blocked": 0.04053778793517404,
+        "unknown": 0.23854835084596232
+      },
+      "ms": 110.91183399548754
+    },
+    {
+      "id": "u08",
+      "workspace": "ui",
+      "gold": "review",
+      "lang": "zh-Hans",
+      "pred": "review",
+      "probs": {
+        "complete": 0.024367103113482478,
+        "running": 0.09921685821474414,
+        "review": 0.5661578336674695,
+        "blocked": 0.018947559354869466,
+        "unknown": 0.2913106456494344
+      },
+      "ms": 109.7504579811357
+    },
+    {
+      "id": "t07",
+      "workspace": "todo",
+      "gold": "running",
+      "lang": "zh-Hant",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.2724120259382633,
+        "running": 0.2385737682958333,
+        "review": 0.15049642958297507,
+        "blocked": 0.03749949345882597,
+        "unknown": 0.3010182827241024
+      },
+      "ms": 109.94400002527982
+    },
+    {
+      "id": "s09",
+      "workspace": "data",
+      "gold": "blocked",
+      "lang": "zh-Hans",
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.05855723946320338,
+        "running": 0.033524277641379115,
+        "review": 0.11908613247451229,
+        "blocked": 0.4373345423085074,
+        "unknown": 0.35149780811239784
+      },
+      "ms": 109.18454203056172
+    },
+    {
+      "id": "d08",
+      "workspace": "document",
+      "gold": "review",
+      "lang": "en",
+      "pred": "review",
+      "probs": {
+        "complete": 0.060918435693831076,
+        "running": 0.07701775686066825,
+        "review": 0.5120090452471394,
+        "blocked": 0.013818654069292865,
+        "unknown": 0.33623610812906835
+      },
+      "ms": 115.66341703291982
+    },
+    {
+      "id": "u07",
+      "workspace": "ui",
+      "gold": "running",
+      "lang": "zh-Hans",
+      "pred": "running",
+      "probs": {
+        "complete": 0.15000768715801746,
+        "running": 0.3905985223049144,
+        "review": 0.1106189115926967,
+        "blocked": 0.056390336552212865,
+        "unknown": 0.29238454239215866
+      },
+      "ms": 117.46829201001674
+    }
+  ]
+}

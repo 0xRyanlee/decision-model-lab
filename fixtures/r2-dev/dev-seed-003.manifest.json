@@ -1,0 +1,10 @@
+{
+  "stage": "dev only",
+  "concepts": 60,
+  "variants": 180,
+  "total_concepts": 120,
+  "total_variants": 360,
+  "sha256": "3935dec90832b2e281642f494b3457c736b05f23851c6819cddf04872aeb6722",
+  "zh-Hans_provenance": "Deterministic ICU Traditional-Simplified transliteration from zh-Hant; NOT independently authored or native-locale reviewed. Later native review required.",
+  "gold_provenance": "Manually authored fictional concept with rationale; independently reviewed labels pending."
+}

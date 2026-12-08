@@ -1,0 +1,107 @@
+{
+  "kev-0.8b": {
+    "n": 450,
+    "concepts": 150,
+    "correct": 320,
+    "all_three_correct": 84,
+    "languages": {
+      "en": 109,
+      "zh-Hant": 100,
+      "zh-Hans": 111
+    },
+    "labels": {
+      "complete": 48,
+      "running": 45,
+      "review": 65,
+      "blocked": 74,
+      "unknown": 88
+    },
+    "p95_ms": 121.0410000057891,
+    "thresholds": {
+      "0.5": {
+        "accepted": 217,
+        "errors": 18
+      },
+      "0.7": {
+        "accepted": 24,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "laya-typed": {
+    "n": 450,
+    "concepts": 150,
+    "correct": 283,
+    "all_three_correct": 55,
+    "languages": {
+      "en": 117,
+      "zh-Hant": 80,
+      "zh-Hans": 86
+    },
+    "labels": {
+      "complete": 43,
+      "running": 51,
+      "review": 79,
+      "blocked": 59,
+      "unknown": 51
+    },
+    "p95_ms": 59.27912500919774,
+    "thresholds": {
+      "0.5": {
+        "accepted": 6,
+        "errors": 0
+      },
+      "0.7": {
+        "accepted": 0,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "laya-multilingual": {
+    "n": 450,
+    "concepts": 150,
+    "correct": 184,
+    "all_three_correct": 35,
+    "languages": {
+      "en": 67,
+      "zh-Hant": 54,
+      "zh-Hans": 63
+    },
+    "labels": {
+      "complete": 17,
+      "running": 18,
+      "review": 9,
+      "blocked": 81,
+      "unknown": 59
+    },
+    "p95_ms": 23.16649997374043,
+    "thresholds": {
+      "0.5": {
+        "accepted": 254,
+        "errors": 126
+      },
+      "0.7": {
+        "accepted": 134,
+        "errors": 55
+      },
+      "0.9": {
+        "accepted": 31,
+        "errors": 8
+      }
+    }
+  },
+  "paired_kev_typed": {
+    "(False, False)": 64,
+    "(True, True)": 217,
+    "(True, False)": 103,
+    "(False, True)": 66
+  }
+}

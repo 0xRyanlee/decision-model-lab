@@ -1,0 +1,7 @@
+{
+  "concepts": 30,
+  "variants": 90,
+  "status": "development only; not held-out",
+  "zh-Hans": "ICU script-converted from authored zh-Hant; not independently localized; needs locale review",
+  "sha256": "b113966aee9aaa7ba4506863a0dfdf1c8a2071ab033645d3e094c907da1858ed"
+}

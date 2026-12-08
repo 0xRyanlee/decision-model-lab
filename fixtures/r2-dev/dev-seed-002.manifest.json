@@ -1,0 +1,8 @@
+{
+  "stage": "dev only",
+  "concepts": 30,
+  "variants": 90,
+  "total_concepts": 60,
+  "total_variants": 180,
+  "sha256": "4cc4174b724345d424f3b23a7cd7fd7c4bff98dbbd9c61b03dca5e5c7d546e89"
+}

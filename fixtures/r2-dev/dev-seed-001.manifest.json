@@ -1,0 +1,13 @@
+{
+  "status": "development seed only; not independent held-out benchmark",
+  "concepts": 30,
+  "language_variants": 90,
+  "sha256": "b8bdd2d40530b7311dc4e227f0a4b5af3e3f9fca4b383e01fdec1eefcf2f412a",
+  "class_distribution": {
+    "complete": 6,
+    "running": 6,
+    "review": 6,
+    "blocked": 6,
+    "unknown": 6
+  }
+}
