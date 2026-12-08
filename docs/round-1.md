@@ -95,4 +95,4 @@ built with AppleClang 21.0.0.21000101 for Darwin arm64
 - Kev 官方 0.8B 卡明確不建議工具選擇：https://github.com/jaredpalmer/kev/blob/main/docs/model-cards/kev-0.8b.md；OSWorld Human 延遲研究 https://arxiv.org/abs/2506.16042。
 
 ## 9. 公開重現
-本倉庫保留合成圖文、逐筆測量、環境與離線分析工具。完整本機原始服務日誌及執行腳本未公開，故不能由公開倉庫單獨重跑全部推理。公開檔案不含模型權重或私人資料。
+本倉庫保留合成圖文、逐筆測量、環境與離線分析工具。完整本機原始服務日誌未公開；已公開固定合成分類實驗的第一方腳本，參見 [reproduce](../reproduce/README.md)。需自行取得符合授權的模型和現有本機推理服務。公開檔案不含模型權重或私人資料。

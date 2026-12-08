@@ -30,6 +30,7 @@ These are **exploratory synthetic fixtures**, not representative user-task bench
 - `fixtures/` — synthetic bilingual texts, truth labels, 120 rendered images.
 - `results/2026-12-08/` — de-identified per-item outputs, timing logs and environment.
 - `tools/analyze.py` — offline summary of existing results; no model calls or application control.
+- [`reproduce/`](reproduce/README.md) — first-party fixed synthetic experiment scripts; an existing local model service is required for inference.
 
 Run: `python3 tools/analyze.py` (Python 3, standard library only). See the report for the original measurement configuration, versions and limitations. No weights or third-party code are redistributed.
 
