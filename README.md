@@ -36,4 +36,8 @@ Run: `python3 tools/analyze.py` (Python 3, standard library only). See the repor
 ## Status
 Round 1 exploratory measurements are published. Round 2 protocol is proposed, not executed. We welcome reproducible comparisons and corrections. This repository does not claim that a prediction or confidence score is authorization for an action. Only synthetic/authorized, de-identified evidence belongs in public datasets.
 
-Source references: [Kev model card](https://github.com/jaredpalmer/kev/blob/main/docs/model-cards/kev-0.8b.md), [OSWorld-Human](https://arxiv.org/abs/2506.16042), [Ruhui](https://huggingface.co/anyforge/ruhui), [Vev](https://github.com/Xiaooolong/vev). Third-party project names and model releases remain subject to their own licenses. Repository licensing terms are pending.
+Source references: [Kev model card](https://github.com/jaredpalmer/kev/blob/main/docs/model-cards/kev-0.8b.md), [OSWorld-Human](https://arxiv.org/abs/2506.16042), [Ruhui](https://huggingface.co/anyforge/ruhui), [Vev](https://github.com/Xiaooolong/vev). Third-party project names and model releases remain subject to their own licenses. Original repository material is available under the [MIT License](LICENSE). Third-party models remain under their own licenses.
+
+## Join the research
+
+We invite co-creators to propose use cases, contribute multilingual synthetic examples, reproduce measurements, and report negative results. See [CONTRIBUTING](CONTRIBUTING.md), [open an issue](https://github.com/0xRyanlee/decision-model-lab/issues/new/choose), or review the [candidate models](docs/candidate-models.md).

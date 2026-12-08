@@ -13,4 +13,6 @@
 - [实际需求场景](use-cases.md)
 - fixtures/ 合成图文；results/ 逐条测量；tools/analyze.py 离线摘要。
 
-第二轮尚未执行。所有公开数据均为合成或去标识化数据，不发布真实客户、账户、桌面或凭证。模型权重与其他项目源代码不包含在本仓库。授权条款待确认。
+第二轮尚未执行。所有公开数据均为合成或去标识化数据，不发布真实客户、账户、桌面或凭证。模型权重与其他项目源代码不包含在本仓库。自有公开内容采用 [MIT 许可证](../LICENSE)。第三方模型依其独立授权。
+
+歡迎共創：[貢獻指南](../CONTRIBUTING.md) · [Issue](https://github.com/0xRyanlee/decision-model-lab/issues/new/choose) · [候選模型](candidate-models.md)
