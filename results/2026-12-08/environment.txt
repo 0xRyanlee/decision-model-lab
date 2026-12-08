@@ -1,0 +1,10 @@
+hw.model: Mac16,10
+hw.memsize: 17179869184
+hw.ncpu: 10
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Python 3.14.6
+27278f34eb3273bceea4c053dc50dd61a5161da21a718c4aacdf8fd5830771d0  Kev-0.8B-Q8_0.gguf
+version: 1.1.1-dev (build 13043, commit 6606b17dd)
+built with AppleClang 21.0.0.21000101 for Darwin arm64

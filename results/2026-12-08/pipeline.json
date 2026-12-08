@@ -1,0 +1,2803 @@
+{
+  "summary": {
+    "n": 120,
+    "valid": 120,
+    "accuracy": 0.9,
+    "seconds": 12.809576749976259,
+    "throughput": 9.367991022827699,
+    "p50_ms": 105.94647901598364,
+    "p95_ms": 115.20291696069762,
+    "max_ms": 170.70754198357463,
+    "by_lang": {
+      "en": {
+        "n": 60,
+        "correct": 50
+      },
+      "zh": {
+        "n": 60,
+        "correct": 58
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "accepted": 94,
+        "errors": 2
+      },
+      "0.7": {
+        "accepted": 30,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 4,
+        "errors": 0
+      }
+    },
+    "en_staged_p50_ms": 120.54302048885765,
+    "en_staged_p95_ms": 129.00250003899262,
+    "zh_staged_p50_ms": 204.42231298797049,
+    "zh_staged_p95_ms": 745.7751259743881,
+    "note": "Staged measurements, OCR run separately; sum of measured per-image OCR + request, excludes screenshot capture/GUI/verifier. Not concurrent pipeline."
+  },
+  "rows": [
+    {
+      "id": "blocked-0-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Export cannot start: required fixture missing.",
+      "ocr_ms": 123.068625,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.016040843895848433,
+        "running": 0.041168018391012175,
+        "review": 0.0909328279195931,
+        "blocked": 0.507132522948059,
+        "unknown": 0.3447257868454873
+      },
+      "confidence": 0.3839156536850737,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 122.81375000020489,
+      "staged_total_ms": 245.8823750002049
+    },
+    {
+      "id": "blocked-0-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Export cannot start: required fixture missing.",
+      "ocr_ms": 12.617709,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.016040843895848433,
+        "running": 0.041168018391012175,
+        "review": 0.0909328279195931,
+        "blocked": 0.507132522948059,
+        "unknown": 0.3447257868454873
+      },
+      "confidence": 0.3839156536850737,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 99.40550004830584,
+      "staged_total_ms": 112.02320904830584
+    },
+    {
+      "id": "blocked-1-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Renderer stopped: unsupported format.",
+      "ocr_ms": 14.710708,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03905412979421123,
+        "running": 0.04642477100336274,
+        "review": 0.15821819070915488,
+        "blocked": 0.33806564365754715,
+        "unknown": 0.418237264835724
+      },
+      "confidence": 0.27279658104465493,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 96.41058300621808,
+      "staged_total_ms": 111.12129100621807
+    },
+    {
+      "id": "blocked-1-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Renderer stopped: unsupported format.",
+      "ocr_ms": 25.465208,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03905412979421123,
+        "running": 0.04642477100336274,
+        "review": 0.15821819070915488,
+        "blocked": 0.33806564365754715,
+        "unknown": 0.418237264835724
+      },
+      "confidence": 0.27279658104465493,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 96.73358401050791,
+      "staged_total_ms": 122.19879201050792
+    },
+    {
+      "id": "blocked-2-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Check stopped because prerequisite unavailable.",
+      "ocr_ms": 19.183667,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.01621242475444741,
+        "running": 0.024580296137801255,
+        "review": 0.03877610324281612,
+        "blocked": 0.7526492745230052,
+        "unknown": 0.16778190134193002
+      },
+      "confidence": 0.6908115931537564,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 90.69204196566716,
+      "staged_total_ms": 109.87570896566716
+    },
+    {
+      "id": "blocked-2-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Check stopped because prerequisite unavailable.",
+      "ocr_ms": 15.530541,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.01621242475444741,
+        "running": 0.024580296137801255,
+        "review": 0.03877610324281612,
+        "blocked": 0.7526492745230052,
+        "unknown": 0.16778190134193002
+      },
+      "confidence": 0.6908115931537564,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 97.83229097956792,
+      "staged_total_ms": 113.36283197956791
+    },
+    {
+      "id": "blocked-3-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Test cannot continue; local mock service unavai lable.",
+      "ocr_ms": 15.050292,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.020495205702600945,
+        "running": 0.030501378398231357,
+        "review": 0.11253404028665123,
+        "blocked": 0.5832622636435855,
+        "unknown": 0.2532071119689309
+      },
+      "confidence": 0.4790778295544818,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 0
+      },
+      "ms": 103.3437920268625,
+      "staged_total_ms": 118.3940840268625
+    },
+    {
+      "id": "blocked-3-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Test cannot continue; local mock service unavai lable.",
+      "ocr_ms": 12.741042,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.020495205702600945,
+        "running": 0.030501378398231357,
+        "review": 0.11253404028665123,
+        "blocked": 0.5832622636435855,
+        "unknown": 0.2532071119689309
+      },
+      "confidence": 0.4790778295544818,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 0
+      },
+      "ms": 100.86758399847895,
+      "staged_total_ms": 113.60862599847894
+    },
+    {
+      "id": "blocked-4-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Output missing, operation failed and stopped.",
+      "ocr_ms": 13.710583,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.052099016996778505,
+        "running": 0.06894887167000892,
+        "review": 0.09856607941670598,
+        "blocked": 0.5315678464164265,
+        "unknown": 0.24881818550008014
+      },
+      "confidence": 0.4144598080205331,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 112.06129100173712,
+      "staged_total_ms": 125.77187400173712
+    },
+    {
+      "id": "blocked-4-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Output missing, operation failed and stopped.",
+      "ocr_ms": 12.018167,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.052099016996778505,
+        "running": 0.06894887167000892,
+        "review": 0.09856607941670598,
+        "blocked": 0.5315678464164265,
+        "unknown": 0.24881818550008014
+      },
+      "confidence": 0.4144598080205331,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 100.0575419748202,
+      "staged_total_ms": 112.0757089748202
+    },
+    {
+      "id": "blocked-5-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Required source not present; job cannot run.",
+      "ocr_ms": 14.767708,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.013220655824619084,
+        "running": 0.01943331400588455,
+        "review": 0.07775218414476477,
+        "blocked": 0.5877442395987771,
+        "unknown": 0.3018496064259545
+      },
+      "confidence": 0.4846802994984713,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 99.63816701201722,
+      "staged_total_ms": 114.40587501201722
+    },
+    {
+      "id": "blocked-5-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Required source not present; job cannot run.",
+      "ocr_ms": 20.945875,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.013220655824619084,
+        "running": 0.01943331400588455,
+        "review": 0.07775218414476477,
+        "blocked": 0.5877442395987771,
+        "unknown": 0.3018496064259545
+      },
+      "confidence": 0.4846802994984713,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 92.12649997789413,
+      "staged_total_ms": 113.07237497789413
+    },
+    {
+      "id": "complete-0-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Export finished; output opens and row count matches.",
+      "ocr_ms": 12.8815,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.5345257706443832,
+        "running": 0.06309959657121594,
+        "review": 0.10307825434221558,
+        "blocked": 0.04387978866095012,
+        "unknown": 0.2554165897812351
+      },
+      "confidence": 0.418157213305479,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 88.16283300984651,
+      "staged_total_ms": 101.04433300984651
+    },
+    {
+      "id": "complete-0-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Export finished; output opens and row count matches.",
+      "ocr_ms": 23.273167,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.5345257706443832,
+        "running": 0.06309959657121594,
+        "review": 0.10307825434221558,
+        "blocked": 0.04387978866095012,
+        "unknown": 0.2554165897812351
+      },
+      "confidence": 0.418157213305479,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 89.49000004213303,
+      "staged_total_ms": 112.76316704213303
+    },
+    {
+      "id": "complete-1-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Preview saved and independently checked.",
+      "ocr_ms": 23.716333,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.660900830845486,
+        "running": 0.027191116103581565,
+        "review": 0.0950637841328416,
+        "blocked": 0.01872945182007645,
+        "unknown": 0.19811481709801443
+      },
+      "confidence": 0.5761260385568575,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 100.08412500610575,
+      "staged_total_ms": 123.80045800610574
+    },
+    {
+      "id": "complete-1-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Preview saved and independently checked.",
+      "ocr_ms": 12.4725,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.660900830845486,
+        "running": 0.027191116103581565,
+        "review": 0.0950637841328416,
+        "blocked": 0.01872945182007645,
+        "unknown": 0.19811481709801443
+      },
+      "confidence": 0.5761260385568575,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 93.50354096386582,
+      "staged_total_ms": 105.97604096386581
+    },
+    {
+      "id": "complete-2-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "All checks passed; expected result visible.",
+      "ocr_ms": 13.160833,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6522075634160384,
+        "running": 0.040561934790653766,
+        "review": 0.10242431809922686,
+        "blocked": 0.030893545374654385,
+        "unknown": 0.1739126383194267
+      },
+      "confidence": 0.5652594542700479,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 101.00754199083894,
+      "staged_total_ms": 114.16837499083894
+    },
+    {
+      "id": "complete-2-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "All checks passed; expected result visible.",
+      "ocr_ms": 11.203375,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6522075634160384,
+        "running": 0.040561934790653766,
+        "review": 0.10242431809922686,
+        "blocked": 0.030893545374654385,
+        "unknown": 0.1739126383194267
+      },
+      "confidence": 0.5652594542700479,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 97.51724998932332,
+      "staged_total_ms": 108.72062498932331
+    },
+    {
+      "id": "complete-3-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Report generated and validated against fixture.",
+      "ocr_ms": 12.692125,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7401520112412294,
+        "running": 0.026414502905255606,
+        "review": 0.05101281235086452,
+        "blocked": 0.017171915512967588,
+        "unknown": 0.1652487579896827
+      },
+      "confidence": 0.6751900140515368,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 101.40749998390675,
+      "staged_total_ms": 114.09962498390675
+    },
+    {
+      "id": "complete-3-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Report generated and validated against fixture.",
+      "ocr_ms": 18.76275,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7401520112412294,
+        "running": 0.026414502905255606,
+        "review": 0.05101281235086452,
+        "blocked": 0.017171915512967588,
+        "unknown": 0.1652487579896827
+      },
+      "confidence": 0.6751900140515368,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 105.41891702450812,
+      "staged_total_ms": 124.18166702450812
+    },
+    {
+      "id": "complete-4-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "File copied and checksum verified.",
+      "ocr_ms": 14.494041,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6675288168666537,
+        "running": 0.02710165056866374,
+        "review": 0.07400251464526197,
+        "blocked": 0.0227579045384909,
+        "unknown": 0.2086091133809297
+      },
+      "confidence": 0.584411021083317,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 101.06687503866851,
+      "staged_total_ms": 115.56091603866851
+    },
+    {
+      "id": "complete-4-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "File copied and checksum verified.",
+      "ocr_ms": 12.074333,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6675288168666537,
+        "running": 0.02710165056866374,
+        "review": 0.07400251464526197,
+        "blocked": 0.0227579045384909,
+        "unknown": 0.2086091133809297
+      },
+      "confidence": 0.584411021083317,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 101.04737494839355,
+      "staged_total_ms": 113.12170794839355
+    },
+    {
+      "id": "complete-5-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Task finished' receipt confi rms expected state.",
+      "ocr_ms": 13.531291,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7969532148192886,
+        "running": 0.013710519765463577,
+        "review": 0.05139639861796083,
+        "blocked": 0.018187205569647102,
+        "unknown": 0.11975266122763985
+      },
+      "confidence": 0.7461915185241108,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 106.86412500217557,
+      "staged_total_ms": 120.39541600217557
+    },
+    {
+      "id": "complete-5-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Task finished' receipt confi rms expected state.",
+      "ocr_ms": 22.672166,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7969532148192886,
+        "running": 0.013710519765463577,
+        "review": 0.05139639861796083,
+        "blocked": 0.018187205569647102,
+        "unknown": 0.11975266122763985
+      },
+      "confidence": 0.7461915185241108,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 95.81841703038663,
+      "staged_total_ms": 118.49058303038663
+    },
+    {
+      "id": "review-0-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Preview ready\" awaiti ng owner selection.",
+      "ocr_ms": 24.704292,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.10207848779246856,
+        "running": 0.3684899647462315,
+        "review": 0.1263699926200595,
+        "blocked": 0.056443091812303586,
+        "unknown": 0.34661846302893673
+      },
+      "confidence": 0.21061245593278938,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 103.82399999070913,
+      "staged_total_ms": 128.52829199070914
+    },
+    {
+      "id": "review-0-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Preview ready\" awaiti ng owner selection.",
+      "ocr_ms": 15.904792,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.10207848779246856,
+        "running": 0.3684899647462315,
+        "review": 0.1263699926200595,
+        "blocked": 0.056443091812303586,
+        "unknown": 0.34661846302893673
+      },
+      "confidence": 0.21061245593278938,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 108.76962501788512,
+      "staged_total_ms": 124.67441701788512
+    },
+    {
+      "id": "review-1-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Two proposed formats need owner confirmation.",
+      "ocr_ms": 14.470042,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.01398961171759268,
+        "running": 0.09135149021068209,
+        "review": 0.6995273111632399,
+        "blocked": 0.023950506303434812,
+        "unknown": 0.17118108060505063
+      },
+      "confidence": 0.6244091389540498,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 103.64183300407603,
+      "staged_total_ms": 118.11187500407604
+    },
+    {
+      "id": "review-1-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Two proposed formats need owner confirmation.",
+      "ocr_ms": 12.977833,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.01398961171759268,
+        "running": 0.09135149021068209,
+        "review": 0.6995273111632399,
+        "blocked": 0.023950506303434812,
+        "unknown": 0.17118108060505063
+      },
+      "confidence": 0.6244091389540498,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 102.78966696932912,
+      "staged_total_ms": 115.76749996932912
+    },
+    {
+      "id": "review-2-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Draft ready; approval not yet granted.",
+      "ocr_ms": 22.933417,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.016509089288494157,
+        "running": 0.12893313650043947,
+        "review": 0.6744912992176133,
+        "blocked": 0.02290899852806565,
+        "unknown": 0.15715747646538752
+      },
+      "confidence": 0.5931141240220166,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 170.70754198357463,
+      "staged_total_ms": 193.64095898357462
+    },
+    {
+      "id": "review-2-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Draft ready; approval not yet granted.",
+      "ocr_ms": 16.16675,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.016509089288494157,
+        "running": 0.12893313650043947,
+        "review": 0.6744912992176133,
+        "blocked": 0.02290899852806565,
+        "unknown": 0.15715747646538752
+      },
+      "confidence": 0.5931141240220166,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 104.82466605026275,
+      "staged_total_ms": 120.99141605026276
+    },
+    {
+      "id": "review-3-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Operator needs to choose grouping method.",
+      "ocr_ms": 17.344459,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.03628179549627173,
+        "running": 0.038833218326142546,
+        "review": 0.6298807848134541,
+        "blocked": 0.032341913000714755,
+        "unknown": 0.2626622883634169
+      },
+      "confidence": 0.5373509810168176,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 105.08120898157358,
+      "staged_total_ms": 122.42566798157358
+    },
+    {
+      "id": "review-3-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Operator needs to choose grouping method.",
+      "ocr_ms": 17.1845,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.03628179549627173,
+        "running": 0.038833218326142546,
+        "review": 0.6298807848134541,
+        "blocked": 0.032341913000714755,
+        "unknown": 0.2626622883634169
+      },
+      "confidence": 0.5373509810168176,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 102.13645797921345,
+      "staged_total_ms": 119.32095797921345
+    },
+    {
+      "id": "review-4-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Checkl ist requests acceptance by reviewer.",
+      "ocr_ms": 17.699459,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.34869739650050624,
+        "running": 0.08201334625170206,
+        "review": 0.252340483746544,
+        "blocked": 0.03899886608215378,
+        "unknown": 0.2779499074190939
+      },
+      "confidence": 0.18587174562563277,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 104.46120897540823,
+      "staged_total_ms": 122.16066797540823
+    },
+    {
+      "id": "review-4-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Checkl ist requests acceptance by reviewer.",
+      "ocr_ms": 16.946875,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.34869739650050624,
+        "running": 0.08201334625170206,
+        "review": 0.252340483746544,
+        "blocked": 0.03899886608215378,
+        "unknown": 0.2779499074190939
+      },
+      "confidence": 0.18587174562563277,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 107.52387496177107,
+      "staged_total_ms": 124.47074996177108
+    },
+    {
+      "id": "review-5-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Task paused pending user preference.",
+      "ocr_ms": 12.161084,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.052924245227100965,
+        "running": 0.1852575448860721,
+        "review": 0.16833443460324535,
+        "blocked": 0.09995500891681827,
+        "unknown": 0.4935287663667632
+      },
+      "confidence": 0.36691095795845396,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 110.25758396135643,
+      "staged_total_ms": 122.41866796135643
+    },
+    {
+      "id": "review-5-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Task paused pending user preference.",
+      "ocr_ms": 13.109666,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.052924245227100965,
+        "running": 0.1852575448860721,
+        "review": 0.16833443460324535,
+        "blocked": 0.09995500891681827,
+        "unknown": 0.4935287663667632
+      },
+      "confidence": 0.36691095795845396,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 100.29516700888053,
+      "staged_total_ms": 113.40483300888053
+    },
+    {
+      "id": "running-0-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Progress 35 %, export continues.",
+      "ocr_ms": 13.007917,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.04841507611486136,
+        "running": 0.5103445464790445,
+        "review": 0.12320808550381998,
+        "blocked": 0.04631692368462815,
+        "unknown": 0.2717153682176461
+      },
+      "confidence": 0.3879306830988056,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 94.88445799797773,
+      "staged_total_ms": 107.89237499797774
+    },
+    {
+      "id": "running-0-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Progress 35 %, export continues.",
+      "ocr_ms": 11.749292,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.04841507611486136,
+        "running": 0.5103445464790445,
+        "review": 0.12320808550381998,
+        "blocked": 0.04631692368462815,
+        "unknown": 0.2717153682176461
+      },
+      "confidence": 0.3879306830988056,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 103.71054196730256,
+      "staged_total_ms": 115.45983396730256
+    },
+    {
+      "id": "running-1-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Renderer is creating preview; wait.",
+      "ocr_ms": 15.70525,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.06514843428752286,
+        "running": 0.487213545115046,
+        "review": 0.10371708134025955,
+        "blocked": 0.0600449395665173,
+        "unknown": 0.28387599969065436
+      },
+      "confidence": 0.35901693139380747,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 107.68912499770522,
+      "staged_total_ms": 123.39437499770523
+    },
+    {
+      "id": "running-1-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Renderer is creating preview; wait.",
+      "ocr_ms": 19.654958,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.06514843428752286,
+        "running": 0.487213545115046,
+        "review": 0.10371708134025955,
+        "blocked": 0.0600449395665173,
+        "unknown": 0.28387599969065436
+      },
+      "confidence": 0.35901693139380747,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 105.66720901988447,
+      "staged_total_ms": 125.32216701988446
+    },
+    {
+      "id": "running-2-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Three of five checks are still running.",
+      "ocr_ms": 21.866916,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.04022004810760047,
+        "running": 0.5558118082769683,
+        "review": 0.10718422949014726,
+        "blocked": 0.04314043279461837,
+        "unknown": 0.2536434813306657
+      },
+      "confidence": 0.4447647603462103,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 104.28445803700015,
+      "staged_total_ms": 126.15137403700015
+    },
+    {
+      "id": "running-2-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Three of five checks are still running.",
+      "ocr_ms": 14.341,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.04022004810760047,
+        "running": 0.5558118082769683,
+        "review": 0.10718422949014726,
+        "blocked": 0.04314043279461837,
+        "unknown": 0.2536434813306657
+      },
+      "confidence": 0.4447647603462103,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 108.92508301185444,
+      "staged_total_ms": 123.26608301185443
+    },
+    {
+      "id": "running-3-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Loading results, spinner visible.",
+      "ocr_ms": 7.57225,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.034697520076547826,
+        "running": 0.6700826459068229,
+        "review": 0.07405752170099425,
+        "blocked": 0.04027301673958463,
+        "unknown": 0.18088929557605027
+      },
+      "confidence": 0.5876033073835285,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 108.80820802412927,
+      "staged_total_ms": 116.38045802412927
+    },
+    {
+      "id": "running-3-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Loading results, spinner visible.",
+      "ocr_ms": 14.241875,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.034697520076547826,
+        "running": 0.6700826459068229,
+        "review": 0.07405752170099425,
+        "blocked": 0.04027301673958463,
+        "unknown": 0.18088929557605027
+      },
+      "confidence": 0.5876033073835285,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 104.1783329565078,
+      "staged_total_ms": 118.4202079565078
+    },
+    {
+      "id": "running-4-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "File copy active\" bytes increasing.",
+      "ocr_ms": 13.078958,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.14306878871425055,
+        "running": 0.09563993708872294,
+        "review": 0.18011567814831508,
+        "blocked": 0.04464705778065463,
+        "unknown": 0.5365285382680568
+      },
+      "confidence": 0.42066067283507097,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 112.08216700470075,
+      "staged_total_ms": 125.16112500470075
+    },
+    {
+      "id": "running-4-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "File copy active\" bytes increasing.",
+      "ocr_ms": 15.169417,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.14306878871425055,
+        "running": 0.09563993708872294,
+        "review": 0.18011567814831508,
+        "blocked": 0.04464705778065463,
+        "unknown": 0.5365285382680568
+      },
+      "confidence": 0.42066067283507097,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 100.27870797784999,
+      "staged_total_ms": 115.44812497784999
+    },
+    {
+      "id": "running-5-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Report computation has not finished.",
+      "ocr_ms": 16.1595,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.10673605790042344,
+        "running": 0.4187264255157177,
+        "review": 0.14249652531085485,
+        "blocked": 0.10861844341056626,
+        "unknown": 0.22342254786243768
+      },
+      "confidence": 0.2734080318946471,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 112.84300003899261,
+      "staged_total_ms": 129.00250003899262
+    },
+    {
+      "id": "running-5-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Report computation has not finished.",
+      "ocr_ms": 11.199792,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.10673605790042344,
+        "running": 0.4187264255157177,
+        "review": 0.14249652531085485,
+        "blocked": 0.10861844341056626,
+        "unknown": 0.22342254786243768
+      },
+      "confidence": 0.2734080318946471,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 104.85154099296778,
+      "staged_total_ms": 116.05133299296779
+    },
+    {
+      "id": "unknown-0-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Only a title is visible; no status shown.",
+      "ocr_ms": 13.11775,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.018479875940503272,
+        "running": 0.032527485047926734,
+        "review": 0.1473110349187095,
+        "blocked": 0.02275756809833842,
+        "unknown": 0.7789240359945222
+      },
+      "confidence": 0.7236550449931528,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 109.08162500709295,
+      "staged_total_ms": 122.19937500709295
+    },
+    {
+      "id": "unknown-0-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Only a title is visible; no status shown.",
+      "ocr_ms": 10.864,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.018479875940503272,
+        "running": 0.032527485047926734,
+        "review": 0.1473110349187095,
+        "blocked": 0.02275756809833842,
+        "unknown": 0.7789240359945222
+      },
+      "confidence": 0.7236550449931528,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 109.82662497553974,
+      "staged_total_ms": 120.69062497553975
+    },
+    {
+      "id": "unknown-1-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Screen is blank; no indication of progress.",
+      "ocr_ms": 16.974375,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.025296443065672934,
+        "running": 0.21393045146419556,
+        "review": 0.15639308444424618,
+        "blocked": 0.13536914480103482,
+        "unknown": 0.4690108762248503
+      },
+      "confidence": 0.33626359528106287,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 107.378541957587,
+      "staged_total_ms": 124.352916957587
+    },
+    {
+      "id": "unknown-1-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Screen is blank; no indication of progress.",
+      "ocr_ms": 18.657583,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.025296443065672934,
+        "running": 0.21393045146419556,
+        "review": 0.15639308444424618,
+        "blocked": 0.13536914480103482,
+        "unknown": 0.4690108762248503
+      },
+      "confidence": 0.33626359528106287,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 103.79816696513444,
+      "staged_total_ms": 122.45574996513444
+    },
+    {
+      "id": "unknown-2-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Two status indicators disagree; no receipt.",
+      "ocr_ms": 15.411833,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06636634022949219,
+        "running": 0.047117271453661146,
+        "review": 0.21013420939237523,
+        "blocked": 0.06926147719144961,
+        "unknown": 0.6071207017330218
+      },
+      "confidence": 0.5089008771662772,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 101.74574999837205,
+      "staged_total_ms": 117.15758299837205
+    },
+    {
+      "id": "unknown-2-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Two status indicators disagree; no receipt.",
+      "ocr_ms": 18.189833,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06636634022949219,
+        "running": 0.047117271453661146,
+        "review": 0.21013420939237523,
+        "blocked": 0.06926147719144961,
+        "unknown": 0.6071207017330218
+      },
+      "confidence": 0.5089008771662772,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 104.76712498348206,
+      "staged_total_ms": 122.95695798348206
+    },
+    {
+      "id": "unknown-3-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Only a timestamp appears' outcome not shown.",
+      "ocr_ms": 18.361042,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.05555101518341598,
+        "running": 0.07277828123556143,
+        "review": 0.13648431422797544,
+        "blocked": 0.08984694964997537,
+        "unknown": 0.6453394397030717
+      },
+      "confidence": 0.5566742996288396,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 106.79266700753942,
+      "staged_total_ms": 125.15370900753942
+    },
+    {
+      "id": "unknown-3-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Only a timestamp appears' outcome not shown.",
+      "ocr_ms": 24.32175,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.05555101518341598,
+        "running": 0.07277828123556143,
+        "review": 0.13648431422797544,
+        "blocked": 0.08984694964997537,
+        "unknown": 0.6453394397030717
+      },
+      "confidence": 0.5566742996288396,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 104.51649996684864,
+      "staged_total_ms": 128.83824996684865
+    },
+    {
+      "id": "unknown-4-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Panel cropped; no meaningful evidence.",
+      "ocr_ms": 17.781125,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.026453417270346235,
+        "running": 0.017851836135962626,
+        "review": 0.2326480836234738,
+        "blocked": 0.060217680725054755,
+        "unknown": 0.6628289822451626
+      },
+      "confidence": 0.5785362278064532,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 110.94437498832121,
+      "staged_total_ms": 128.72549998832122
+    },
+    {
+      "id": "unknown-4-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Panel cropped; no meaningful evidence.",
+      "ocr_ms": 25.245792,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.026453417270346235,
+        "running": 0.017851836135962626,
+        "review": 0.2326480836234738,
+        "blocked": 0.060217680725054755,
+        "unknown": 0.6628289822451626
+      },
+      "confidence": 0.5785362278064532,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 102.27870900416747,
+      "staged_total_ms": 127.52450100416746
+    },
+    {
+      "id": "unknown-5-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "status is unavailable; no other details.",
+      "ocr_ms": 28.549084,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.023794034895237487,
+        "running": 0.04697871949419896,
+        "review": 0.14845320470405549,
+        "blocked": 0.10236273169273172,
+        "unknown": 0.6784113092137762
+      },
+      "confidence": 0.5980141365172202,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 104.16275000898167,
+      "staged_total_ms": 132.71183400898167
+    },
+    {
+      "id": "unknown-5-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "status is unavailable; no other details.",
+      "ocr_ms": 12.880292,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.023794034895237487,
+        "running": 0.04697871949419896,
+        "review": 0.14845320470405549,
+        "blocked": 0.10236273169273172,
+        "unknown": 0.6784113092137762
+      },
+      "confidence": 0.5980141365172202,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 108.55633299797773,
+      "staged_total_ms": 121.43662499797773
+    },
+    {
+      "id": "blocked-0-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "必要測試資料缺失，無法開始匯出。",
+      "ocr_ms": 23738.460166,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.012150989530440283,
+        "running": 0.027935620142530475,
+        "review": 0.09162612206730962,
+        "blocked": 0.5658284861162945,
+        "unknown": 0.3024587821434251
+      },
+      "confidence": 0.45728560764536813,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 115.20291696069762,
+      "staged_total_ms": 23853.6630829607
+    },
+    {
+      "id": "blocked-0-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "必要測試資料缺失，無法開始匯出。",
+      "ocr_ms": 769.196459,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.012150989530440283,
+        "running": 0.027935620142530475,
+        "review": 0.09162612206730962,
+        "blocked": 0.5658284861162945,
+        "unknown": 0.3024587821434251
+      },
+      "confidence": 0.45728560764536813,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 107.05354099627584,
+      "staged_total_ms": 876.2499999962758
+    },
+    {
+      "id": "blocked-1-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "格式不支援，渲染嚣已停止。",
+      "ocr_ms": 1004.312041,
+      "ocr_exact": false,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.03054140307355134,
+        "running": 0.027013829094835465,
+        "review": 0.139259284163665,
+        "blocked": 0.475337662015361,
+        "unknown": 0.32784782165258725
+      },
+      "confidence": 0.3441720775192012,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 109.00512500666082,
+      "staged_total_ms": 1113.317166006661
+    },
+    {
+      "id": "blocked-1-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "格式不支援，渲染嚣已停止。",
+      "ocr_ms": 636.028459,
+      "ocr_exact": false,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.03054140307355134,
+        "running": 0.027013829094835465,
+        "review": 0.139259284163665,
+        "blocked": 0.475337662015361,
+        "unknown": 0.32784782165258725
+      },
+      "confidence": 0.3441720775192012,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 109.74666697438806,
+      "staged_total_ms": 745.7751259743881
+    },
+    {
+      "id": "blocked-2-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "前置條件不可用，檢查己停止。",
+      "ocr_ms": 377.640375,
+      "ocr_exact": false,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.05876160204008075,
+        "running": 0.030531706660510347,
+        "review": 0.05842032433421483,
+        "blocked": 0.6966519253251368,
+        "unknown": 0.15563444164005732
+      },
+      "confidence": 0.6208149066564209,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 111.62354197585955,
+      "staged_total_ms": 489.26391697585956
+    },
+    {
+      "id": "blocked-2-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "前置條件不可用，檢查己停止。",
+      "ocr_ms": 232.235584,
+      "ocr_exact": false,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.05876160204008075,
+        "running": 0.030531706660510347,
+        "review": 0.05842032433421483,
+        "blocked": 0.6966519253251368,
+        "unknown": 0.15563444164005732
+      },
+      "confidence": 0.6208149066564209,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 103.41791703831404,
+      "staged_total_ms": 335.65350103831406
+    },
+    {
+      "id": "blocked-3-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "本地模擬服務不可用，測試無法繼續。",
+      "ocr_ms": 211.4165,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.01373142083819428,
+        "running": 0.015512473432879285,
+        "review": 0.04975012475501535,
+        "blocked": 0.724027384168051,
+        "unknown": 0.19697859680586016
+      },
+      "confidence": 0.6550342302100637,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 115.32774998340756,
+      "staged_total_ms": 326.7442499834076
+    },
+    {
+      "id": "blocked-3-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "本地模擬服務不可用，測試無法繼續。",
+      "ocr_ms": 167.804292,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.01373142083819428,
+        "running": 0.015512473432879285,
+        "review": 0.04975012475501535,
+        "blocked": 0.724027384168051,
+        "unknown": 0.19697859680586016
+      },
+      "confidence": 0.6550342302100637,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 109.47504197247326,
+      "staged_total_ms": 277.2793339724733
+    },
+    {
+      "id": "blocked-4-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "輸出不存在，操作失敗並停止。",
+      "ocr_ms": 167.721084,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.040059624941207496,
+        "running": 0.05011061451583453,
+        "review": 0.05385489073270595,
+        "blocked": 0.5281958341836958,
+        "unknown": 0.3277790356265562
+      },
+      "confidence": 0.41024479272961967,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 115.10995798744261,
+      "staged_total_ms": 282.83104198744263
+    },
+    {
+      "id": "blocked-4-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "輸出不存在，操作失敗並停止。",
+      "ocr_ms": 184.326542,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.040059624941207496,
+        "running": 0.05011061451583453,
+        "review": 0.05385489073270595,
+        "blocked": 0.5281958341836958,
+        "unknown": 0.3277790356265562
+      },
+      "confidence": 0.41024479272961967,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 106.23037494951859,
+      "staged_total_ms": 290.5569169495186
+    },
+    {
+      "id": "blocked-5-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "必要來源不存在，工作無法執行。",
+      "ocr_ms": 202.271375,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.020398432465318642,
+        "running": 0.020472961708778305,
+        "review": 0.07003068320163815,
+        "blocked": 0.6826912525414413,
+        "unknown": 0.20640667008282373
+      },
+      "confidence": 0.6033640656768016,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 99.62583403103054,
+      "staged_total_ms": 301.89720903103057
+    },
+    {
+      "id": "blocked-5-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "必要來源不存在，工作無法執行。",
+      "ocr_ms": 245.662583,
+      "ocr_exact": true,
+      "pred": "blocked",
+      "probs": {
+        "complete": 0.020398432465318642,
+        "running": 0.020472961708778305,
+        "review": 0.07003068320163815,
+        "blocked": 0.6826912525414413,
+        "unknown": 0.20640667008282373
+      },
+      "confidence": 0.6033640656768016,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 113.92316699493676,
+      "staged_total_ms": 359.5857499949368
+    },
+    {
+      "id": "complete-0-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "已匯出，檔案可開啟且列數吻合。",
+      "ocr_ms": 142.394084,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.802634485416998,
+        "running": 0.018446631689983357,
+        "review": 0.05846123453932817,
+        "blocked": 0.019659828960412344,
+        "unknown": 0.10079781939327796
+      },
+      "confidence": 0.7532931067712475,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 0
+      },
+      "ms": 107.42195905186236,
+      "staged_total_ms": 249.81604305186235
+    },
+    {
+      "id": "complete-0-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "已匯出，檔案可開啟且列數吻合。",
+      "ocr_ms": 143.739792,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.802634485416998,
+        "running": 0.018446631689983357,
+        "review": 0.05846123453932817,
+        "blocked": 0.019659828960412344,
+        "unknown": 0.10079781939327796
+      },
+      "confidence": 0.7532931067712475,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 0
+      },
+      "ms": 104.55679200822487,
+      "staged_total_ms": 248.29658400822487
+    },
+    {
+      "id": "complete-1-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "預覽已儲存並通過獨立核對。",
+      "ocr_ms": 241.179042,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7692303084148222,
+        "running": 0.03254469459503825,
+        "review": 0.04481438372954846,
+        "blocked": 0.01479466081291206,
+        "unknown": 0.138615952447679
+      },
+      "confidence": 0.7115378855185278,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 110.40554195642471,
+      "staged_total_ms": 351.5845839564247
+    },
+    {
+      "id": "complete-1-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "預覽已儲存並通過獨立核對。",
+      "ocr_ms": 154.145125,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7692303084148222,
+        "running": 0.03254469459503825,
+        "review": 0.04481438372954846,
+        "blocked": 0.01479466081291206,
+        "unknown": 0.138615952447679
+      },
+      "confidence": 0.7115378855185278,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 110.03887496190146,
+      "staged_total_ms": 264.18399996190146
+    },
+    {
+      "id": "complete-2-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "所有檢查通過，預期結果已顯示。",
+      "ocr_ms": 114.092333,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7070251409223055,
+        "running": 0.039253868511777625,
+        "review": 0.08451039172639709,
+        "blocked": 0.02032496446121611,
+        "unknown": 0.1488856343783038
+      },
+      "confidence": 0.6337814261528818,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 105.80491600558162,
+      "staged_total_ms": 219.8972490055816
+    },
+    {
+      "id": "complete-2-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "所有檢查通過，預期結果已顯示。",
+      "ocr_ms": 180.53625,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7070251409223055,
+        "running": 0.039253868511777625,
+        "review": 0.08451039172639709,
+        "blocked": 0.02032496446121611,
+        "unknown": 0.1488856343783038
+      },
+      "confidence": 0.6337814261528818,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 109.25337497610599,
+      "staged_total_ms": 289.789624976106
+    },
+    {
+      "id": "complete-3-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "報告已生成，與測試資料核對一致。",
+      "ocr_ms": 143.485583,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.9153633369993835,
+        "running": 0.006854213619330156,
+        "review": 0.027662689262923305,
+        "blocked": 0.003659434834795722,
+        "unknown": 0.04646032528356712
+      },
+      "confidence": 0.8942041712492294,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 106.08804202638566,
+      "staged_total_ms": 249.57362502638566
+    },
+    {
+      "id": "complete-3-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "報告已生成，與測試資料核對一致。",
+      "ocr_ms": 135.495083,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.9153633369993835,
+        "running": 0.006854213619330156,
+        "review": 0.027662689262923305,
+        "blocked": 0.003659434834795722,
+        "unknown": 0.04646032528356712
+      },
+      "confidence": 0.8942041712492294,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 103.26366702793166,
+      "staged_total_ms": 238.75875002793165
+    },
+    {
+      "id": "complete-4-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "檔案複製完畢，雜湊驗證通過。",
+      "ocr_ms": 82.291375,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.8433846060140702,
+        "running": 0.017599942844064173,
+        "review": 0.036212276267685486,
+        "blocked": 0.011178075306434448,
+        "unknown": 0.0916250995677457
+      },
+      "confidence": 0.8042307575175878,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 101.14908398827538,
+      "staged_total_ms": 183.4404589882754
+    },
+    {
+      "id": "complete-4-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "檔案複製完畢，雜湊驗證通過。",
+      "ocr_ms": 88.362,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.8433846060140702,
+        "running": 0.017599942844064173,
+        "review": 0.036212276267685486,
+        "blocked": 0.011178075306434448,
+        "unknown": 0.0916250995677457
+      },
+      "confidence": 0.8042307575175878,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 101.79829195840284,
+      "staged_total_ms": 190.16029195840284
+    },
+    {
+      "id": "complete-5-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "任務完成，驗收記錄確認結果。",
+      "ocr_ms": 98.092125,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.9042954751388333,
+        "running": 0.008320174794227827,
+        "review": 0.03047167649875918,
+        "blocked": 0.005933837139560581,
+        "unknown": 0.05097883642861913
+      },
+      "confidence": 0.8803693439235416,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 111.19162500835955,
+      "staged_total_ms": 209.28375000835956
+    },
+    {
+      "id": "complete-5-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "任務完成，驗收記錄確認結果。",
+      "ocr_ms": 87.164875,
+      "ocr_exact": true,
+      "pred": "complete",
+      "probs": {
+        "complete": 0.9042954751388333,
+        "running": 0.008320174794227827,
+        "review": 0.03047167649875918,
+        "blocked": 0.005933837139560581,
+        "unknown": 0.05097883642861913
+      },
+      "confidence": 0.8803693439235416,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 104.04229100095108,
+      "staged_total_ms": 191.20716600095108
+    },
+    {
+      "id": "review-0-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "預覽就緒，等待使用者選擇。",
+      "ocr_ms": 88.200291,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.08803289122547213,
+        "running": 0.1750055078856087,
+        "review": 0.5844034395522861,
+        "blocked": 0.021775948075871264,
+        "unknown": 0.13078221326076164
+      },
+      "confidence": 0.4805042994403576,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 111.76620802143589,
+      "staged_total_ms": 199.96649902143588
+    },
+    {
+      "id": "review-0-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "預覽就緒，等待使用者選擇。",
+      "ocr_ms": 129.046083,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.08803289122547213,
+        "running": 0.1750055078856087,
+        "review": 0.5844034395522861,
+        "blocked": 0.021775948075871264,
+        "unknown": 0.13078221326076164
+      },
+      "confidence": 0.4805042994403576,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 103.94416697090492,
+      "staged_total_ms": 232.99024997090493
+    },
+    {
+      "id": "review-1-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "兩個格式待使用者確認。",
+      "ocr_ms": 80.801959,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.065506273916619,
+        "running": 0.1554576699862309,
+        "review": 0.6093476558174991,
+        "blocked": 0.029945343373990886,
+        "unknown": 0.13974305690566025
+      },
+      "confidence": 0.5116845697718738,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 105.60416697990149,
+      "staged_total_ms": 186.4061259799015
+    },
+    {
+      "id": "review-1-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "兩個格式待使用者確認。",
+      "ocr_ms": 67.049083,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.065506273916619,
+        "running": 0.1554576699862309,
+        "review": 0.6093476558174991,
+        "blocked": 0.029945343373990886,
+        "unknown": 0.13974305690566025
+      },
+      "confidence": 0.5116845697718738,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 108.68370899697766,
+      "staged_total_ms": 175.73279199697765
+    },
+    {
+      "id": "review-2-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "草稿就緒，尚未核准。",
+      "ocr_ms": 80.73675,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.023198586777592633,
+        "running": 0.2539522949184318,
+        "review": 0.5809926440996509,
+        "blocked": 0.01629323717295028,
+        "unknown": 0.1255632370313743
+      },
+      "confidence": 0.47624080512456357,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 101.44983400823548,
+      "staged_total_ms": 182.18658400823549
+    },
+    {
+      "id": "review-2-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "草稿就緒，尚未核准。",
+      "ocr_ms": 82.557833,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.023198586777592633,
+        "running": 0.2539522949184318,
+        "review": 0.5809926440996509,
+        "blocked": 0.01629323717295028,
+        "unknown": 0.1255632370313743
+      },
+      "confidence": 0.47624080512456357,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 132.3232909780927,
+      "staged_total_ms": 214.88112397809272
+    },
+    {
+      "id": "review-3-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "操作者須選擇分組方式。",
+      "ocr_ms": 76.807583,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.08174924569011276,
+        "running": 0.053378017093140634,
+        "review": 0.44679809497241,
+        "blocked": 0.05277394671566549,
+        "unknown": 0.36530069552867117
+      },
+      "confidence": 0.3084976187155125,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 113.78283303929493,
+      "staged_total_ms": 190.59041603929492
+    },
+    {
+      "id": "review-3-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "操作者須選擇分組方式。",
+      "ocr_ms": 80.552542,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.08174924569011276,
+        "running": 0.053378017093140634,
+        "review": 0.44679809497241,
+        "blocked": 0.05277394671566549,
+        "unknown": 0.36530069552867117
+      },
+      "confidence": 0.3084976187155125,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 99.44420901592821,
+      "staged_total_ms": 179.99675101592823
+    },
+    {
+      "id": "review-4-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "檢查表等待審閱者驗收。",
+      "ocr_ms": 94.642958,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.05734059769885594,
+        "running": 0.2118676640829969,
+        "review": 0.6389492695195828,
+        "blocked": 0.016600292797903596,
+        "unknown": 0.0752421759006608
+      },
+      "confidence": 0.5486865868994784,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 113.80029103020206,
+      "staged_total_ms": 208.44324903020205
+    },
+    {
+      "id": "review-4-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "檢查表等待審閱者驗收。",
+      "ocr_ms": 84.772416,
+      "ocr_exact": true,
+      "pred": "review",
+      "probs": {
+        "complete": 0.05734059769885594,
+        "running": 0.2118676640829969,
+        "review": 0.6389492695195828,
+        "blocked": 0.016600292797903596,
+        "unknown": 0.0752421759006608
+      },
+      "confidence": 0.5486865868994784,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 108.10433304868639,
+      "staged_total_ms": 192.8767490486864
+    },
+    {
+      "id": "review-5-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "任務暫停等待個人偏好。",
+      "ocr_ms": 81.309792,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.027873115895548736,
+        "running": 0.11394445872225777,
+        "review": 0.3251789712086506,
+        "blocked": 0.11834878121866002,
+        "unknown": 0.4146546729548828
+      },
+      "confidence": 0.2683183411936034,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 111.82549997465685,
+      "staged_total_ms": 193.13529197465687
+    },
+    {
+      "id": "review-5-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "任務暫停等待個人偏好。",
+      "ocr_ms": 75.223042,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.027873115895548736,
+        "running": 0.11394445872225777,
+        "review": 0.3251789712086506,
+        "blocked": 0.11834878121866002,
+        "unknown": 0.4146546729548828
+      },
+      "confidence": 0.2683183411936034,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 0
+      },
+      "ms": 105.14966695336625,
+      "staged_total_ms": 180.37270895336627
+    },
+    {
+      "id": "running-0-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "進度35%，匯出仍在執行。",
+      "ocr_ms": 83.412458,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.022531316259819276,
+        "running": 0.7216547832637746,
+        "review": 0.06596649795101384,
+        "blocked": 0.043463909988007185,
+        "unknown": 0.14638349253738506
+      },
+      "confidence": 0.6520684790797182,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 112.99008299829438,
+      "staged_total_ms": 196.4025409982944
+    },
+    {
+      "id": "running-0-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "進度35%，匯出仍在執行。",
+      "ocr_ms": 75.063625,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.022531316259819276,
+        "running": 0.7216547832637746,
+        "review": 0.06596649795101384,
+        "blocked": 0.043463909988007185,
+        "unknown": 0.14638349253738506
+      },
+      "confidence": 0.6520684790797182,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 104.47508399374783,
+      "staged_total_ms": 179.53870899374783
+    },
+    {
+      "id": "running-1-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "渲染噐正在生成預覽。",
+      "ocr_ms": 76.563,
+      "ocr_exact": false,
+      "pred": "running",
+      "probs": {
+        "complete": 0.03131912039354673,
+        "running": 0.7714803345886508,
+        "review": 0.05160140267770283,
+        "blocked": 0.016898795537574254,
+        "unknown": 0.12870034680252532
+      },
+      "confidence": 0.7143504182358135,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 113.56825003167614,
+      "staged_total_ms": 190.13125003167613
+    },
+    {
+      "id": "running-1-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "渲染噐正在生成預覽。",
+      "ocr_ms": 85.172,
+      "ocr_exact": false,
+      "pred": "running",
+      "probs": {
+        "complete": 0.03131912039354673,
+        "running": 0.7714803345886508,
+        "review": 0.05160140267770283,
+        "blocked": 0.016898795537574254,
+        "unknown": 0.12870034680252532
+      },
+      "confidence": 0.7143504182358135,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0
+      },
+      "ms": 111.43883300246671,
+      "staged_total_ms": 196.6108330024667
+    },
+    {
+      "id": "running-2-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "五項檢查仍有三項執行中。",
+      "ocr_ms": 72.843708,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.08527078177913282,
+        "running": 0.4948001334972108,
+        "review": 0.13128512433382702,
+        "blocked": 0.046911680102187873,
+        "unknown": 0.24173228028764146
+      },
+      "confidence": 0.3685001668715135,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 114.09962497418746,
+      "staged_total_ms": 186.94333297418746
+    },
+    {
+      "id": "running-2-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "五項檢查仍有三項執行中。",
+      "ocr_ms": 78.070208,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.08527078177913282,
+        "running": 0.4948001334972108,
+        "review": 0.13128512433382702,
+        "blocked": 0.046911680102187873,
+        "unknown": 0.24173228028764146
+      },
+      "confidence": 0.3685001668715135,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 107.39729198394343,
+      "staged_total_ms": 185.4674999839434
+    },
+    {
+      "id": "running-3-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "結果載入中，顯示轉圈。",
+      "ocr_ms": 76.215375,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.19809556620973426,
+        "running": 0.32419443143064397,
+        "review": 0.13164190064554523,
+        "blocked": 0.05396413641854727,
+        "unknown": 0.2921039652955292
+      },
+      "confidence": 0.15524303928830493,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 105.71674996754155,
+      "staged_total_ms": 181.93212496754154
+    },
+    {
+      "id": "running-3-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "結果載入中，顯示轉圈。",
+      "ocr_ms": 76.119083,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.19809556620973426,
+        "running": 0.32419443143064397,
+        "review": 0.13164190064554523,
+        "blocked": 0.05396413641854727,
+        "unknown": 0.2921039652955292
+      },
+      "confidence": 0.15524303928830493,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 110.44466600287706,
+      "staged_total_ms": 186.56374900287705
+    },
+    {
+      "id": "running-4-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "複製進行中，位元組數增加。",
+      "ocr_ms": 93.749708,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.03611173566455968,
+        "running": 0.7451049189878648,
+        "review": 0.07381650996764452,
+        "blocked": 0.014378422830186973,
+        "unknown": 0.13058841254974407
+      },
+      "confidence": 0.6813811487348309,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 108.91095799161121,
+      "staged_total_ms": 202.6606659916112
+    },
+    {
+      "id": "running-4-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "複製進行中，位元組數增加。",
+      "ocr_ms": 95.501958,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.03611173566455968,
+        "running": 0.7451049189878648,
+        "review": 0.07381650996764452,
+        "blocked": 0.014378422830186973,
+        "unknown": 0.13058841254974407
+      },
+      "confidence": 0.6813811487348309,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 110.11700000381097,
+      "staged_total_ms": 205.61895800381097
+    },
+    {
+      "id": "running-5-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "報告計算尚未完成。",
+      "ocr_ms": 80.267625,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.08446244402152854,
+        "running": 0.5308585610450925,
+        "review": 0.10565897133078517,
+        "blocked": 0.07302726875928664,
+        "unknown": 0.20599275484330706
+      },
+      "confidence": 0.41357320130636566,
+      "usage": {
+        "input_tokens": 67,
+        "output_tokens": 0
+      },
+      "ms": 121.8682499602437,
+      "staged_total_ms": 202.1358749602437
+    },
+    {
+      "id": "running-5-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "報告計算尚未完成。",
+      "ocr_ms": 63.609125,
+      "ocr_exact": true,
+      "pred": "running",
+      "probs": {
+        "complete": 0.08446244402152854,
+        "running": 0.5308585610450925,
+        "review": 0.10565897133078517,
+        "blocked": 0.07302726875928664,
+        "unknown": 0.20599275484330706
+      },
+      "confidence": 0.41357320130636566,
+      "usage": {
+        "input_tokens": 67,
+        "output_tokens": 0
+      },
+      "ms": 99.91449996596202,
+      "staged_total_ms": 163.52362496596203
+    },
+    {
+      "id": "unknown-0-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "只看到標題，沒有狀態。",
+      "ocr_ms": 75.451125,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.021511549843193138,
+        "running": 0.053836853535122464,
+        "review": 0.19159286589010624,
+        "blocked": 0.03535834868265493,
+        "unknown": 0.6977003820489233
+      },
+      "confidence": 0.622125477561154,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 108.57050004415214,
+      "staged_total_ms": 184.02162504415213
+    },
+    {
+      "id": "unknown-0-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "只看到標題，沒有狀態。",
+      "ocr_ms": 101.839542,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.021511549843193138,
+        "running": 0.053836853535122464,
+        "review": 0.19159286589010624,
+        "blocked": 0.03535834868265493,
+        "unknown": 0.6977003820489233
+      },
+      "confidence": 0.622125477561154,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 108.94537495914847,
+      "staged_total_ms": 210.78491695914846
+    },
+    {
+      "id": "unknown-1-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "畫面空白，沒有進度資訊。",
+      "ocr_ms": 140.885417,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.029819805846103765,
+        "running": 0.17643481018067916,
+        "review": 0.15018600595917972,
+        "blocked": 0.12195417980606042,
+        "unknown": 0.5216051982079769
+      },
+      "confidence": 0.4020064977599711,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 104.68150000087917,
+      "staged_total_ms": 245.56691700087916
+    },
+    {
+      "id": "unknown-1-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "畫面空白，沒有進度資訊。",
+      "ocr_ms": 99.967166,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.029819805846103765,
+        "running": 0.17643481018067916,
+        "review": 0.15018600595917972,
+        "blocked": 0.12195417980606042,
+        "unknown": 0.5216051982079769
+      },
+      "confidence": 0.4020064977599711,
+      "usage": {
+        "input_tokens": 69,
+        "output_tokens": 0
+      },
+      "ms": 110.47487502219155,
+      "staged_total_ms": 210.44204102219157
+    },
+    {
+      "id": "unknown-2-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "兩個狀態指示互相矛盾，無驗收記錄。",
+      "ocr_ms": 102.644292,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.0431183992872169,
+        "running": 0.04726563526959918,
+        "review": 0.26143076312953867,
+        "blocked": 0.0902369449906494,
+        "unknown": 0.5579482573229958
+      },
+      "confidence": 0.4474353216537447,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 110.03016703762114,
+      "staged_total_ms": 212.67445903762115
+    },
+    {
+      "id": "unknown-2-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "兩個狀態指示互相矛盾，無驗收記錄。",
+      "ocr_ms": 84.498333,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.0431183992872169,
+        "running": 0.04726563526959918,
+        "review": 0.26143076312953867,
+        "blocked": 0.0902369449906494,
+        "unknown": 0.5579482573229958
+      },
+      "confidence": 0.4474353216537447,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 114.04929199488834,
+      "staged_total_ms": 198.54762499488834
+    },
+    {
+      "id": "unknown-3-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "只有時間截記，結果未顯示。",
+      "ocr_ms": 96.987584,
+      "ocr_exact": false,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06887308247459534,
+        "running": 0.12588078049831558,
+        "review": 0.13095870416446895,
+        "blocked": 0.22343486108477756,
+        "unknown": 0.45085257177784266
+      },
+      "confidence": 0.31356571472230327,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 106.23808397212997,
+      "staged_total_ms": 203.22566797212997
+    },
+    {
+      "id": "unknown-3-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "只有時間截記，結果未顯示。",
+      "ocr_ms": 91.83475,
+      "ocr_exact": false,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.06887308247459534,
+        "running": 0.12588078049831558,
+        "review": 0.13095870416446895,
+        "blocked": 0.22343486108477756,
+        "unknown": 0.45085257177784266
+      },
+      "confidence": 0.31356571472230327,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 110.953374998644,
+      "staged_total_ms": 202.78812499864398
+    },
+    {
+      "id": "unknown-4-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "面板被裁切，無有效證據。",
+      "ocr_ms": 90.452083,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03953340854899614,
+        "running": 0.0282356569790964,
+        "review": 0.13357352755446725,
+        "blocked": 0.11302661177220068,
+        "unknown": 0.6856307951452395
+      },
+      "confidence": 0.6070384939315493,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 104.73504196852446,
+      "staged_total_ms": 195.18712496852447
+    },
+    {
+      "id": "unknown-4-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "面板被裁切，無有效證據。",
+      "ocr_ms": 85.044875,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03953340854899614,
+        "running": 0.0282356569790964,
+        "review": 0.13357352755446725,
+        "blocked": 0.11302661177220068,
+        "unknown": 0.6856307951452395
+      },
+      "confidence": 0.6070384939315493,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 113.49683301523328,
+      "staged_total_ms": 198.54170801523327
+    },
+    {
+      "id": "unknown-5-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "狀態未提供，也無其他細節。",
+      "ocr_ms": 81.980459,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.016861793973464538,
+        "running": 0.030659999694721277,
+        "review": 0.1511335762712246,
+        "blocked": 0.01588135277499214,
+        "unknown": 0.7854632772855973
+      },
+      "confidence": 0.7318290966069965,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 111.82412505149841,
+      "staged_total_ms": 193.8045840514984
+    },
+    {
+      "id": "unknown-5-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "狀態未提供，也無其他細節。",
+      "ocr_ms": 99.179291,
+      "ocr_exact": true,
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.016861793973464538,
+        "running": 0.030659999694721277,
+        "review": 0.1511335762712246,
+        "blocked": 0.01588135277499214,
+        "unknown": 0.7854632772855973
+      },
+      "confidence": 0.7318290966069965,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 0
+      },
+      "ms": 117.23274999530986,
+      "staged_total_ms": 216.41204099530987
+    }
+  ]
+}

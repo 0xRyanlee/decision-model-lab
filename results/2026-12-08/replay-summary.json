@@ -1,0 +1,221 @@
+{
+  "async-1": {
+    "n": 64,
+    "valid": 64,
+    "accuracy": 0.765625,
+    "seconds": 7.327436957973987,
+    "throughput": 8.734295547961398,
+    "p50_ms": 109.2854165181052,
+    "p95_ms": 118.10758302453905,
+    "max_ms": 336.580875038635,
+    "by_lang": {
+      "en": {
+        "n": 33,
+        "correct": 25
+      },
+      "zh": {
+        "n": 31,
+        "correct": 24
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "accepted": 36,
+        "errors": 4
+      },
+      "0.7": {
+        "accepted": 7,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "async-2": {
+    "n": 64,
+    "valid": 64,
+    "accuracy": 0.765625,
+    "seconds": 7.2133569159777835,
+    "throughput": 8.872429403602398,
+    "p50_ms": 225.2887499926146,
+    "p95_ms": 233.5754159721546,
+    "max_ms": 240.52416603080928,
+    "by_lang": {
+      "en": {
+        "n": 33,
+        "correct": 25
+      },
+      "zh": {
+        "n": 31,
+        "correct": 24
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "accepted": 36,
+        "errors": 4
+      },
+      "0.7": {
+        "accepted": 7,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "async-4": {
+    "n": 64,
+    "valid": 64,
+    "accuracy": 0.765625,
+    "seconds": 7.162894583016168,
+    "throughput": 8.93493534747104,
+    "p50_ms": 448.29339600983076,
+    "p95_ms": 463.26933399541304,
+    "max_ms": 465.44466697378084,
+    "by_lang": {
+      "en": {
+        "n": 33,
+        "correct": 25
+      },
+      "zh": {
+        "n": 31,
+        "correct": 24
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "accepted": 36,
+        "errors": 4
+      },
+      "0.7": {
+        "accepted": 7,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "async-8": {
+    "n": 64,
+    "valid": 64,
+    "accuracy": 0.765625,
+    "seconds": 7.05353495903546,
+    "throughput": 9.07346463463927,
+    "p50_ms": 876.2677499908023,
+    "p95_ms": 898.9735000068322,
+    "max_ms": 908.5009999689646,
+    "by_lang": {
+      "en": {
+        "n": 33,
+        "correct": 25
+      },
+      "zh": {
+        "n": 31,
+        "correct": 24
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "accepted": 36,
+        "errors": 4
+      },
+      "0.7": {
+        "accepted": 7,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "async-16": {
+    "n": 64,
+    "valid": 64,
+    "accuracy": 0.765625,
+    "seconds": 7.180459166003857,
+    "throughput": 8.913079027454165,
+    "p50_ms": 1566.2826879997738,
+    "p95_ms": 1588.1495830253698,
+    "max_ms": 1600.8407089975663,
+    "by_lang": {
+      "en": {
+        "n": 33,
+        "correct": 25
+      },
+      "zh": {
+        "n": 31,
+        "correct": 24
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "accepted": 36,
+        "errors": 4
+      },
+      "0.7": {
+        "accepted": 7,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "async-32": {
+    "n": 64,
+    "valid": 64,
+    "accuracy": 0.765625,
+    "seconds": 7.058983833994716,
+    "throughput": 9.066460769011574,
+    "p50_ms": 1540.095250500599,
+    "p95_ms": 1563.5027920361608,
+    "max_ms": 1569.397916959133,
+    "by_lang": {
+      "en": {
+        "n": 33,
+        "correct": 25
+      },
+      "zh": {
+        "n": 31,
+        "correct": 24
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "accepted": 36,
+        "errors": 4
+      },
+      "0.7": {
+        "accepted": 7,
+        "errors": 0
+      },
+      "0.9": {
+        "accepted": 0,
+        "errors": 0
+      }
+    }
+  },
+  "repeat": {
+    "rounds": 5,
+    "requests": 60,
+    "all_valid": true,
+    "consistent_items": 12
+  },
+  "resume": {
+    "completed_before_pause": 12,
+    "remaining": 12,
+    "unique": 24,
+    "total": 24,
+    "valid": 24,
+    "elapsed_s": 2.646910040988587,
+    "simulated_pause": true
+  }
+}

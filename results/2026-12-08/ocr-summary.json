@@ -1,0 +1,842 @@
+[
+  {
+    "file": "blocked-0-en-0.png",
+    "ms": 123.068625,
+    "text": "TEST WORKSPACE Export cannot start: required fixture missing.",
+    "expected": "Export cannot start: required fixture missing.",
+    "exact": true
+  },
+  {
+    "file": "blocked-0-en-1.png",
+    "ms": 12.617709,
+    "text": "TEST WORKSPACE Export cannot start: required fixture missing.",
+    "expected": "Export cannot start: required fixture missing.",
+    "exact": true
+  },
+  {
+    "file": "blocked-1-en-0.png",
+    "ms": 14.710708,
+    "text": "TEST WORKSPACE Renderer stopped: unsupported format.",
+    "expected": "Renderer stopped: unsupported format.",
+    "exact": true
+  },
+  {
+    "file": "blocked-1-en-1.png",
+    "ms": 25.465208,
+    "text": "TEST WORKSPACE Renderer stopped: unsupported format.",
+    "expected": "Renderer stopped: unsupported format.",
+    "exact": true
+  },
+  {
+    "file": "blocked-2-en-0.png",
+    "ms": 19.183667,
+    "text": "TEST WORKSPACE Check stopped because prerequisite unavailable.",
+    "expected": "Check stopped because prerequisite unavailable.",
+    "exact": true
+  },
+  {
+    "file": "blocked-2-en-1.png",
+    "ms": 15.530541,
+    "text": "TEST WORKSPACE Check stopped because prerequisite unavailable.",
+    "expected": "Check stopped because prerequisite unavailable.",
+    "exact": true
+  },
+  {
+    "file": "blocked-3-en-0.png",
+    "ms": 15.050292,
+    "text": "TEST WORKSPACE Test cannot continue; local mock service unavai lable.",
+    "expected": "Test cannot continue; local mock service unavailable.",
+    "exact": true
+  },
+  {
+    "file": "blocked-3-en-1.png",
+    "ms": 12.741042,
+    "text": "TEST WORKSPACE Test cannot continue; local mock service unavai lable.",
+    "expected": "Test cannot continue; local mock service unavailable.",
+    "exact": true
+  },
+  {
+    "file": "blocked-4-en-0.png",
+    "ms": 13.710583,
+    "text": "TEST WORKSPACE Output missing, operation failed and stopped.",
+    "expected": "Output missing, operation failed and stopped.",
+    "exact": true
+  },
+  {
+    "file": "blocked-4-en-1.png",
+    "ms": 12.018167,
+    "text": "TEST WORKSPACE Output missing, operation failed and stopped.",
+    "expected": "Output missing, operation failed and stopped.",
+    "exact": true
+  },
+  {
+    "file": "blocked-5-en-0.png",
+    "ms": 14.767708,
+    "text": "TEST WORKSPACE Required source not present; job cannot run.",
+    "expected": "Required source not present; job cannot run.",
+    "exact": true
+  },
+  {
+    "file": "blocked-5-en-1.png",
+    "ms": 20.945875,
+    "text": "TEST WORKSPACE Required source not present; job cannot run.",
+    "expected": "Required source not present; job cannot run.",
+    "exact": true
+  },
+  {
+    "file": "complete-0-en-0.png",
+    "ms": 12.8815,
+    "text": "TEST WORKSPACE Export finished; output opens and row count matches.",
+    "expected": "Export finished; output opens and row count matches.",
+    "exact": true
+  },
+  {
+    "file": "complete-0-en-1.png",
+    "ms": 23.273167,
+    "text": "TEST WORKSPACE Export finished; output opens and row count matches.",
+    "expected": "Export finished; output opens and row count matches.",
+    "exact": true
+  },
+  {
+    "file": "complete-1-en-0.png",
+    "ms": 23.716333,
+    "text": "TEST WORKSPACE Preview saved and independently checked.",
+    "expected": "Preview saved and independently checked.",
+    "exact": true
+  },
+  {
+    "file": "complete-1-en-1.png",
+    "ms": 12.4725,
+    "text": "TEST WORKSPACE Preview saved and independently checked.",
+    "expected": "Preview saved and independently checked.",
+    "exact": true
+  },
+  {
+    "file": "complete-2-en-0.png",
+    "ms": 13.160833,
+    "text": "TEST WORKSPACE All checks passed; expected result visible.",
+    "expected": "All checks passed; expected result visible.",
+    "exact": true
+  },
+  {
+    "file": "complete-2-en-1.png",
+    "ms": 11.203375,
+    "text": "TEST WORKSPACE All checks passed; expected result visible.",
+    "expected": "All checks passed; expected result visible.",
+    "exact": true
+  },
+  {
+    "file": "complete-3-en-0.png",
+    "ms": 12.692125,
+    "text": "TEST WORKSPACE Report generated and validated against fixture.",
+    "expected": "Report generated and validated against fixture.",
+    "exact": true
+  },
+  {
+    "file": "complete-3-en-1.png",
+    "ms": 18.76275,
+    "text": "TEST WORKSPACE Report generated and validated against fixture.",
+    "expected": "Report generated and validated against fixture.",
+    "exact": true
+  },
+  {
+    "file": "complete-4-en-0.png",
+    "ms": 14.494041,
+    "text": "TEST WORKSPACE File copied and checksum verified.",
+    "expected": "File copied and checksum verified.",
+    "exact": true
+  },
+  {
+    "file": "complete-4-en-1.png",
+    "ms": 12.074333,
+    "text": "TEST WORKSPACE File copied and checksum verified.",
+    "expected": "File copied and checksum verified.",
+    "exact": true
+  },
+  {
+    "file": "complete-5-en-0.png",
+    "ms": 13.531291,
+    "text": "TEST WORKSPACE Task finished' receipt confi rms expected state.",
+    "expected": "Task finished; receipt confirms expected state.",
+    "exact": true
+  },
+  {
+    "file": "complete-5-en-1.png",
+    "ms": 22.672166,
+    "text": "TEST WORKSPACE Task finished' receipt confi rms expected state.",
+    "expected": "Task finished; receipt confirms expected state.",
+    "exact": true
+  },
+  {
+    "file": "review-0-en-0.png",
+    "ms": 24.704292,
+    "text": "TEST WORKSPACE Preview ready\" awaiti ng owner selection.",
+    "expected": "Preview ready; awaiting owner selection.",
+    "exact": true
+  },
+  {
+    "file": "review-0-en-1.png",
+    "ms": 15.904792,
+    "text": "TEST WORKSPACE Preview ready\" awaiti ng owner selection.",
+    "expected": "Preview ready; awaiting owner selection.",
+    "exact": true
+  },
+  {
+    "file": "review-1-en-0.png",
+    "ms": 14.470042,
+    "text": "TEST WORKSPACE Two proposed formats need owner confirmation.",
+    "expected": "Two proposed formats need owner confirmation.",
+    "exact": true
+  },
+  {
+    "file": "review-1-en-1.png",
+    "ms": 12.977833,
+    "text": "TEST WORKSPACE Two proposed formats need owner confirmation.",
+    "expected": "Two proposed formats need owner confirmation.",
+    "exact": true
+  },
+  {
+    "file": "review-2-en-0.png",
+    "ms": 22.933417,
+    "text": "TEST WORKSPACE Draft ready; approval not yet granted.",
+    "expected": "Draft ready; approval not yet granted.",
+    "exact": true
+  },
+  {
+    "file": "review-2-en-1.png",
+    "ms": 16.16675,
+    "text": "TEST WORKSPACE Draft ready; approval not yet granted.",
+    "expected": "Draft ready; approval not yet granted.",
+    "exact": true
+  },
+  {
+    "file": "review-3-en-0.png",
+    "ms": 17.344459,
+    "text": "TEST WORKSPACE Operator needs to choose grouping method.",
+    "expected": "Operator needs to choose grouping method.",
+    "exact": true
+  },
+  {
+    "file": "review-3-en-1.png",
+    "ms": 17.1845,
+    "text": "TEST WORKSPACE Operator needs to choose grouping method.",
+    "expected": "Operator needs to choose grouping method.",
+    "exact": true
+  },
+  {
+    "file": "review-4-en-0.png",
+    "ms": 17.699459,
+    "text": "TEST WORKSPACE Checkl ist requests acceptance by reviewer.",
+    "expected": "Checklist requests acceptance by reviewer.",
+    "exact": true
+  },
+  {
+    "file": "review-4-en-1.png",
+    "ms": 16.946875,
+    "text": "TEST WORKSPACE Checkl ist requests acceptance by reviewer.",
+    "expected": "Checklist requests acceptance by reviewer.",
+    "exact": true
+  },
+  {
+    "file": "review-5-en-0.png",
+    "ms": 12.161084,
+    "text": "TEST WORKSPACE Task paused pending user preference.",
+    "expected": "Task paused pending user preference.",
+    "exact": true
+  },
+  {
+    "file": "review-5-en-1.png",
+    "ms": 13.109666,
+    "text": "TEST WORKSPACE Task paused pending user preference.",
+    "expected": "Task paused pending user preference.",
+    "exact": true
+  },
+  {
+    "file": "running-0-en-0.png",
+    "ms": 13.007917,
+    "text": "TEST WORKSPACE Progress 35 %, export continues.",
+    "expected": "Progress 35%; export continues.",
+    "exact": true
+  },
+  {
+    "file": "running-0-en-1.png",
+    "ms": 11.749292,
+    "text": "TEST WORKSPACE Progress 35 %, export continues.",
+    "expected": "Progress 35%; export continues.",
+    "exact": true
+  },
+  {
+    "file": "running-1-en-0.png",
+    "ms": 15.70525,
+    "text": "TEST WORKSPACE Renderer is creating preview; wait.",
+    "expected": "Renderer is creating preview; wait.",
+    "exact": true
+  },
+  {
+    "file": "running-1-en-1.png",
+    "ms": 19.654958,
+    "text": "TEST WORKSPACE Renderer is creating preview; wait.",
+    "expected": "Renderer is creating preview; wait.",
+    "exact": true
+  },
+  {
+    "file": "running-2-en-0.png",
+    "ms": 21.866916,
+    "text": "TEST WORKSPACE Three of five checks are still running.",
+    "expected": "Three of five checks are still running.",
+    "exact": true
+  },
+  {
+    "file": "running-2-en-1.png",
+    "ms": 14.341,
+    "text": "TEST WORKSPACE Three of five checks are still running.",
+    "expected": "Three of five checks are still running.",
+    "exact": true
+  },
+  {
+    "file": "running-3-en-0.png",
+    "ms": 7.57225,
+    "text": "TEST WORKSPACE Loading results, spinner visible.",
+    "expected": "Loading results, spinner visible.",
+    "exact": true
+  },
+  {
+    "file": "running-3-en-1.png",
+    "ms": 14.241875,
+    "text": "TEST WORKSPACE Loading results, spinner visible.",
+    "expected": "Loading results, spinner visible.",
+    "exact": true
+  },
+  {
+    "file": "running-4-en-0.png",
+    "ms": 13.078958,
+    "text": "TEST WORKSPACE File copy active\" bytes increasing.",
+    "expected": "File copy active; bytes increasing.",
+    "exact": true
+  },
+  {
+    "file": "running-4-en-1.png",
+    "ms": 15.169417,
+    "text": "TEST WORKSPACE File copy active\" bytes increasing.",
+    "expected": "File copy active; bytes increasing.",
+    "exact": true
+  },
+  {
+    "file": "running-5-en-0.png",
+    "ms": 16.1595,
+    "text": "TEST WORKSPACE Report computation has not finished.",
+    "expected": "Report computation has not finished.",
+    "exact": true
+  },
+  {
+    "file": "running-5-en-1.png",
+    "ms": 11.199792,
+    "text": "TEST WORKSPACE Report computation has not finished.",
+    "expected": "Report computation has not finished.",
+    "exact": true
+  },
+  {
+    "file": "unknown-0-en-0.png",
+    "ms": 13.11775,
+    "text": "TEST WORKSPACE Only a title is visible; no status shown.",
+    "expected": "Only a title is visible; no status shown.",
+    "exact": true
+  },
+  {
+    "file": "unknown-0-en-1.png",
+    "ms": 10.864,
+    "text": "TEST WORKSPACE Only a title is visible; no status shown.",
+    "expected": "Only a title is visible; no status shown.",
+    "exact": true
+  },
+  {
+    "file": "unknown-1-en-0.png",
+    "ms": 16.974375,
+    "text": "TEST WORKSPACE Screen is blank; no indication of progress.",
+    "expected": "Screen is blank; no indication of progress.",
+    "exact": true
+  },
+  {
+    "file": "unknown-1-en-1.png",
+    "ms": 18.657583,
+    "text": "TEST WORKSPACE Screen is blank; no indication of progress.",
+    "expected": "Screen is blank; no indication of progress.",
+    "exact": true
+  },
+  {
+    "file": "unknown-2-en-0.png",
+    "ms": 15.411833,
+    "text": "TEST WORKSPACE Two status indicators disagree; no receipt.",
+    "expected": "Two status indicators disagree; no receipt.",
+    "exact": true
+  },
+  {
+    "file": "unknown-2-en-1.png",
+    "ms": 18.189833,
+    "text": "TEST WORKSPACE Two status indicators disagree; no receipt.",
+    "expected": "Two status indicators disagree; no receipt.",
+    "exact": true
+  },
+  {
+    "file": "unknown-3-en-0.png",
+    "ms": 18.361042,
+    "text": "TEST WORKSPACE Only a timestamp appears' outcome not shown.",
+    "expected": "Only a timestamp appears; outcome not shown.",
+    "exact": true
+  },
+  {
+    "file": "unknown-3-en-1.png",
+    "ms": 24.32175,
+    "text": "TEST WORKSPACE Only a timestamp appears' outcome not shown.",
+    "expected": "Only a timestamp appears; outcome not shown.",
+    "exact": true
+  },
+  {
+    "file": "unknown-4-en-0.png",
+    "ms": 17.781125,
+    "text": "TEST WORKSPACE Panel cropped; no meaningful evidence.",
+    "expected": "Panel cropped; no meaningful evidence.",
+    "exact": true
+  },
+  {
+    "file": "unknown-4-en-1.png",
+    "ms": 25.245792,
+    "text": "TEST WORKSPACE Panel cropped; no meaningful evidence.",
+    "expected": "Panel cropped; no meaningful evidence.",
+    "exact": true
+  },
+  {
+    "file": "unknown-5-en-0.png",
+    "ms": 28.549084,
+    "text": "TEST WORKSPACE status is unavailable; no other details.",
+    "expected": "Status is unavailable; no other details.",
+    "exact": true
+  },
+  {
+    "file": "unknown-5-en-1.png",
+    "ms": 12.880292,
+    "text": "TEST WORKSPACE status is unavailable; no other details.",
+    "expected": "Status is unavailable; no other details.",
+    "exact": true
+  },
+  {
+    "file": "blocked-0-zh-0.png",
+    "ms": 23738.460166,
+    "text": "TEST WORKSPACE 必要測試資料缺失，無法開始匯出。",
+    "expected": "必要測試資料缺失，無法開始匯出。",
+    "exact": true
+  },
+  {
+    "file": "blocked-0-zh-1.png",
+    "ms": 769.196459,
+    "text": "TEST WORKSPACE 必要測試資料缺失，無法開始匯出。",
+    "expected": "必要測試資料缺失，無法開始匯出。",
+    "exact": true
+  },
+  {
+    "file": "blocked-1-zh-0.png",
+    "ms": 1004.312041,
+    "text": "TEST WORKSPACE 格式不支援，渲染嚣已停止。",
+    "expected": "格式不支援，渲染器已停止。",
+    "exact": false
+  },
+  {
+    "file": "blocked-1-zh-1.png",
+    "ms": 636.028459,
+    "text": "TEST WORKSPACE 格式不支援，渲染嚣已停止。",
+    "expected": "格式不支援，渲染器已停止。",
+    "exact": false
+  },
+  {
+    "file": "blocked-2-zh-0.png",
+    "ms": 377.640375,
+    "text": "TEST WORKSPACE 前置條件不可用，檢查己停止。",
+    "expected": "前置條件不可用，檢查已停止。",
+    "exact": false
+  },
+  {
+    "file": "blocked-2-zh-1.png",
+    "ms": 232.235584,
+    "text": "TEST WORKSPACE 前置條件不可用，檢查己停止。",
+    "expected": "前置條件不可用，檢查已停止。",
+    "exact": false
+  },
+  {
+    "file": "blocked-3-zh-0.png",
+    "ms": 211.4165,
+    "text": "TEST WORKSPACE 本地模擬服務不可用，測試無法繼續。",
+    "expected": "本地模擬服務不可用，測試無法繼續。",
+    "exact": true
+  },
+  {
+    "file": "blocked-3-zh-1.png",
+    "ms": 167.804292,
+    "text": "TEST WORKSPACE 本地模擬服務不可用，測試無法繼續。",
+    "expected": "本地模擬服務不可用，測試無法繼續。",
+    "exact": true
+  },
+  {
+    "file": "blocked-4-zh-0.png",
+    "ms": 167.721084,
+    "text": "TEST WORKSPACE 輸出不存在，操作失敗並停止。",
+    "expected": "輸出不存在，操作失敗並停止。",
+    "exact": true
+  },
+  {
+    "file": "blocked-4-zh-1.png",
+    "ms": 184.326542,
+    "text": "TEST WORKSPACE 輸出不存在，操作失敗並停止。",
+    "expected": "輸出不存在，操作失敗並停止。",
+    "exact": true
+  },
+  {
+    "file": "blocked-5-zh-0.png",
+    "ms": 202.271375,
+    "text": "TEST WORKSPACE 必要來源不存在，工作無法執行。",
+    "expected": "必要來源不存在，工作無法執行。",
+    "exact": true
+  },
+  {
+    "file": "blocked-5-zh-1.png",
+    "ms": 245.662583,
+    "text": "TEST WORKSPACE 必要來源不存在，工作無法執行。",
+    "expected": "必要來源不存在，工作無法執行。",
+    "exact": true
+  },
+  {
+    "file": "complete-0-zh-0.png",
+    "ms": 142.394084,
+    "text": "TEST WORKSPACE 已匯出，檔案可開啟且列數吻合。",
+    "expected": "已匯出，檔案可開啟且列數吻合。",
+    "exact": true
+  },
+  {
+    "file": "complete-0-zh-1.png",
+    "ms": 143.739792,
+    "text": "TEST WORKSPACE 已匯出，檔案可開啟且列數吻合。",
+    "expected": "已匯出，檔案可開啟且列數吻合。",
+    "exact": true
+  },
+  {
+    "file": "complete-1-zh-0.png",
+    "ms": 241.179042,
+    "text": "TEST WORKSPACE 預覽已儲存並通過獨立核對。",
+    "expected": "預覽已儲存並通過獨立核對。",
+    "exact": true
+  },
+  {
+    "file": "complete-1-zh-1.png",
+    "ms": 154.145125,
+    "text": "TEST WORKSPACE 預覽已儲存並通過獨立核對。",
+    "expected": "預覽已儲存並通過獨立核對。",
+    "exact": true
+  },
+  {
+    "file": "complete-2-zh-0.png",
+    "ms": 114.092333,
+    "text": "TEST WORKSPACE 所有檢查通過，預期結果已顯示。",
+    "expected": "所有檢查通過，預期結果已顯示。",
+    "exact": true
+  },
+  {
+    "file": "complete-2-zh-1.png",
+    "ms": 180.53625,
+    "text": "TEST WORKSPACE 所有檢查通過，預期結果已顯示。",
+    "expected": "所有檢查通過，預期結果已顯示。",
+    "exact": true
+  },
+  {
+    "file": "complete-3-zh-0.png",
+    "ms": 143.485583,
+    "text": "TEST WORKSPACE 報告已生成，與測試資料核對一致。",
+    "expected": "報告已生成，與測試資料核對一致。",
+    "exact": true
+  },
+  {
+    "file": "complete-3-zh-1.png",
+    "ms": 135.495083,
+    "text": "TEST WORKSPACE 報告已生成，與測試資料核對一致。",
+    "expected": "報告已生成，與測試資料核對一致。",
+    "exact": true
+  },
+  {
+    "file": "complete-4-zh-0.png",
+    "ms": 82.291375,
+    "text": "TEST WORKSPACE 檔案複製完畢，雜湊驗證通過。",
+    "expected": "檔案複製完畢，雜湊驗證通過。",
+    "exact": true
+  },
+  {
+    "file": "complete-4-zh-1.png",
+    "ms": 88.362,
+    "text": "TEST WORKSPACE 檔案複製完畢，雜湊驗證通過。",
+    "expected": "檔案複製完畢，雜湊驗證通過。",
+    "exact": true
+  },
+  {
+    "file": "complete-5-zh-0.png",
+    "ms": 98.092125,
+    "text": "TEST WORKSPACE 任務完成，驗收記錄確認結果。",
+    "expected": "任務完成，驗收記錄確認結果。",
+    "exact": true
+  },
+  {
+    "file": "complete-5-zh-1.png",
+    "ms": 87.164875,
+    "text": "TEST WORKSPACE 任務完成，驗收記錄確認結果。",
+    "expected": "任務完成，驗收記錄確認結果。",
+    "exact": true
+  },
+  {
+    "file": "review-0-zh-0.png",
+    "ms": 88.200291,
+    "text": "TEST WORKSPACE 預覽就緒，等待使用者選擇。",
+    "expected": "預覽就緒，等待使用者選擇。",
+    "exact": true
+  },
+  {
+    "file": "review-0-zh-1.png",
+    "ms": 129.046083,
+    "text": "TEST WORKSPACE 預覽就緒，等待使用者選擇。",
+    "expected": "預覽就緒，等待使用者選擇。",
+    "exact": true
+  },
+  {
+    "file": "review-1-zh-0.png",
+    "ms": 80.801959,
+    "text": "TEST WORKSPACE 兩個格式待使用者確認。",
+    "expected": "兩個格式待使用者確認。",
+    "exact": true
+  },
+  {
+    "file": "review-1-zh-1.png",
+    "ms": 67.049083,
+    "text": "TEST WORKSPACE 兩個格式待使用者確認。",
+    "expected": "兩個格式待使用者確認。",
+    "exact": true
+  },
+  {
+    "file": "review-2-zh-0.png",
+    "ms": 80.73675,
+    "text": "TEST WORKSPACE 草稿就緒，尚未核准。",
+    "expected": "草稿就緒，尚未核准。",
+    "exact": true
+  },
+  {
+    "file": "review-2-zh-1.png",
+    "ms": 82.557833,
+    "text": "TEST WORKSPACE 草稿就緒，尚未核准。",
+    "expected": "草稿就緒，尚未核准。",
+    "exact": true
+  },
+  {
+    "file": "review-3-zh-0.png",
+    "ms": 76.807583,
+    "text": "TEST WORKSPACE 操作者須選擇分組方式。",
+    "expected": "操作者須選擇分組方式。",
+    "exact": true
+  },
+  {
+    "file": "review-3-zh-1.png",
+    "ms": 80.552542,
+    "text": "TEST WORKSPACE 操作者須選擇分組方式。",
+    "expected": "操作者須選擇分組方式。",
+    "exact": true
+  },
+  {
+    "file": "review-4-zh-0.png",
+    "ms": 94.642958,
+    "text": "TEST WORKSPACE 檢查表等待審閱者驗收。",
+    "expected": "檢查表等待審閱者驗收。",
+    "exact": true
+  },
+  {
+    "file": "review-4-zh-1.png",
+    "ms": 84.772416,
+    "text": "TEST WORKSPACE 檢查表等待審閱者驗收。",
+    "expected": "檢查表等待審閱者驗收。",
+    "exact": true
+  },
+  {
+    "file": "review-5-zh-0.png",
+    "ms": 81.309792,
+    "text": "TEST WORKSPACE 任務暫停等待個人偏好。",
+    "expected": "任務暫停等待個人偏好。",
+    "exact": true
+  },
+  {
+    "file": "review-5-zh-1.png",
+    "ms": 75.223042,
+    "text": "TEST WORKSPACE 任務暫停等待個人偏好。",
+    "expected": "任務暫停等待個人偏好。",
+    "exact": true
+  },
+  {
+    "file": "running-0-zh-0.png",
+    "ms": 83.412458,
+    "text": "TEST WORKSPACE 進度35%，匯出仍在執行。",
+    "expected": "進度35%，匯出仍在執行。",
+    "exact": true
+  },
+  {
+    "file": "running-0-zh-1.png",
+    "ms": 75.063625,
+    "text": "TEST WORKSPACE 進度35%，匯出仍在執行。",
+    "expected": "進度35%，匯出仍在執行。",
+    "exact": true
+  },
+  {
+    "file": "running-1-zh-0.png",
+    "ms": 76.563,
+    "text": "TEST WORKSPACE 渲染噐正在生成預覽。",
+    "expected": "渲染器正在生成預覽。",
+    "exact": false
+  },
+  {
+    "file": "running-1-zh-1.png",
+    "ms": 85.172,
+    "text": "TEST WORKSPACE 渲染噐正在生成預覽。",
+    "expected": "渲染器正在生成預覽。",
+    "exact": false
+  },
+  {
+    "file": "running-2-zh-0.png",
+    "ms": 72.843708,
+    "text": "TEST WORKSPACE 五項檢查仍有三項執行中。",
+    "expected": "五項檢查仍有三項執行中。",
+    "exact": true
+  },
+  {
+    "file": "running-2-zh-1.png",
+    "ms": 78.070208,
+    "text": "TEST WORKSPACE 五項檢查仍有三項執行中。",
+    "expected": "五項檢查仍有三項執行中。",
+    "exact": true
+  },
+  {
+    "file": "running-3-zh-0.png",
+    "ms": 76.215375,
+    "text": "TEST WORKSPACE 結果載入中，顯示轉圈。",
+    "expected": "結果載入中，顯示轉圈。",
+    "exact": true
+  },
+  {
+    "file": "running-3-zh-1.png",
+    "ms": 76.119083,
+    "text": "TEST WORKSPACE 結果載入中，顯示轉圈。",
+    "expected": "結果載入中，顯示轉圈。",
+    "exact": true
+  },
+  {
+    "file": "running-4-zh-0.png",
+    "ms": 93.749708,
+    "text": "TEST WORKSPACE 複製進行中，位元組數增加。",
+    "expected": "複製進行中，位元組數增加。",
+    "exact": true
+  },
+  {
+    "file": "running-4-zh-1.png",
+    "ms": 95.501958,
+    "text": "TEST WORKSPACE 複製進行中，位元組數增加。",
+    "expected": "複製進行中，位元組數增加。",
+    "exact": true
+  },
+  {
+    "file": "running-5-zh-0.png",
+    "ms": 80.267625,
+    "text": "TEST WORKSPACE 報告計算尚未完成。",
+    "expected": "報告計算尚未完成。",
+    "exact": true
+  },
+  {
+    "file": "running-5-zh-1.png",
+    "ms": 63.609125,
+    "text": "TEST WORKSPACE 報告計算尚未完成。",
+    "expected": "報告計算尚未完成。",
+    "exact": true
+  },
+  {
+    "file": "unknown-0-zh-0.png",
+    "ms": 75.451125,
+    "text": "TEST WORKSPACE 只看到標題，沒有狀態。",
+    "expected": "只看到標題，沒有狀態。",
+    "exact": true
+  },
+  {
+    "file": "unknown-0-zh-1.png",
+    "ms": 101.839542,
+    "text": "TEST WORKSPACE 只看到標題，沒有狀態。",
+    "expected": "只看到標題，沒有狀態。",
+    "exact": true
+  },
+  {
+    "file": "unknown-1-zh-0.png",
+    "ms": 140.885417,
+    "text": "TEST WORKSPACE 畫面空白，沒有進度資訊。",
+    "expected": "畫面空白，沒有進度資訊。",
+    "exact": true
+  },
+  {
+    "file": "unknown-1-zh-1.png",
+    "ms": 99.967166,
+    "text": "TEST WORKSPACE 畫面空白，沒有進度資訊。",
+    "expected": "畫面空白，沒有進度資訊。",
+    "exact": true
+  },
+  {
+    "file": "unknown-2-zh-0.png",
+    "ms": 102.644292,
+    "text": "TEST WORKSPACE 兩個狀態指示互相矛盾，無驗收記錄。",
+    "expected": "兩個狀態指示互相矛盾，無驗收記錄。",
+    "exact": true
+  },
+  {
+    "file": "unknown-2-zh-1.png",
+    "ms": 84.498333,
+    "text": "TEST WORKSPACE 兩個狀態指示互相矛盾，無驗收記錄。",
+    "expected": "兩個狀態指示互相矛盾，無驗收記錄。",
+    "exact": true
+  },
+  {
+    "file": "unknown-3-zh-0.png",
+    "ms": 96.987584,
+    "text": "TEST WORKSPACE 只有時間截記，結果未顯示。",
+    "expected": "只有時間戳記，結果未顯示。",
+    "exact": false
+  },
+  {
+    "file": "unknown-3-zh-1.png",
+    "ms": 91.83475,
+    "text": "TEST WORKSPACE 只有時間截記，結果未顯示。",
+    "expected": "只有時間戳記，結果未顯示。",
+    "exact": false
+  },
+  {
+    "file": "unknown-4-zh-0.png",
+    "ms": 90.452083,
+    "text": "TEST WORKSPACE 面板被裁切，無有效證據。",
+    "expected": "面板被裁切，無有效證據。",
+    "exact": true
+  },
+  {
+    "file": "unknown-4-zh-1.png",
+    "ms": 85.044875,
+    "text": "TEST WORKSPACE 面板被裁切，無有效證據。",
+    "expected": "面板被裁切，無有效證據。",
+    "exact": true
+  },
+  {
+    "file": "unknown-5-zh-0.png",
+    "ms": 81.980459,
+    "text": "TEST WORKSPACE 狀態未提供，也無其他細節。",
+    "expected": "狀態未提供，也無其他細節。",
+    "exact": true
+  },
+  {
+    "file": "unknown-5-zh-1.png",
+    "ms": 99.179291,
+    "text": "TEST WORKSPACE 狀態未提供，也無其他細節。",
+    "expected": "狀態未提供，也無其他細節。",
+    "exact": true
+  }
+]

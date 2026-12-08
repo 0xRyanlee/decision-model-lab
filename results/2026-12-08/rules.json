@@ -1,0 +1,1091 @@
+{
+  "summary": {
+    "n": 120,
+    "correct": 108,
+    "p50_ms": 0.006521,
+    "p95_ms": 0.009334,
+    "note": "Fixture-aware post-hoc heuristic; not independent or generalizable."
+  },
+  "rows": [
+    {
+      "id": "blocked-0-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Mock workspace panel | Export cannot start: required fixture missing.",
+      "ocr_text": "TEST WORKSPACE Export cannot start: required fixture missing.",
+      "pred": "blocked",
+      "ms": 0.27825
+    },
+    {
+      "id": "blocked-0-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Export cannot start: required fixture missing. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Export cannot start: required fixture missing.",
+      "pred": "blocked",
+      "ms": 0.009875
+    },
+    {
+      "id": "blocked-1-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Mock workspace panel | Renderer stopped: unsupported format.",
+      "ocr_text": "TEST WORKSPACE Renderer stopped: unsupported format.",
+      "pred": "unknown",
+      "ms": 0.008666
+    },
+    {
+      "id": "blocked-1-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Renderer stopped: unsupported format. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Renderer stopped: unsupported format.",
+      "pred": "unknown",
+      "ms": 0.007875
+    },
+    {
+      "id": "blocked-2-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Mock workspace panel | Check stopped because prerequisite unavailable.",
+      "ocr_text": "TEST WORKSPACE Check stopped because prerequisite unavailable.",
+      "pred": "blocked",
+      "ms": 0.008334
+    },
+    {
+      "id": "blocked-2-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Check stopped because prerequisite unavailable. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Check stopped because prerequisite unavailable.",
+      "pred": "blocked",
+      "ms": 0.008
+    },
+    {
+      "id": "blocked-3-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Mock workspace panel | Test cannot continue; local mock service unavailable.",
+      "ocr_text": "TEST WORKSPACE Test cannot continue; local mock service unavai lable.",
+      "pred": "blocked",
+      "ms": 0.009125
+    },
+    {
+      "id": "blocked-3-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Test cannot continue; local mock service unavailable. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Test cannot continue; local mock service unavai lable.",
+      "pred": "blocked",
+      "ms": 0.008791
+    },
+    {
+      "id": "blocked-4-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Mock workspace panel | Output missing, operation failed and stopped.",
+      "ocr_text": "TEST WORKSPACE Output missing, operation failed and stopped.",
+      "pred": "blocked",
+      "ms": 0.008291
+    },
+    {
+      "id": "blocked-4-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Output missing, operation failed and stopped. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Output missing, operation failed and stopped.",
+      "pred": "blocked",
+      "ms": 0.00825
+    },
+    {
+      "id": "blocked-5-en-0",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Mock workspace panel | Required source not present; job cannot run.",
+      "ocr_text": "TEST WORKSPACE Required source not present; job cannot run.",
+      "pred": "blocked",
+      "ms": 0.008542
+    },
+    {
+      "id": "blocked-5-en-1",
+      "gold": "blocked",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Required source not present; job cannot run. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Required source not present; job cannot run.",
+      "pred": "blocked",
+      "ms": 0.008791
+    },
+    {
+      "id": "complete-0-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Mock workspace panel | Export finished; output opens and row count matches.",
+      "ocr_text": "TEST WORKSPACE Export finished; output opens and row count matches.",
+      "pred": "unknown",
+      "ms": 0.009541
+    },
+    {
+      "id": "complete-0-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Export finished; output opens and row count matches. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Export finished; output opens and row count matches.",
+      "pred": "unknown",
+      "ms": 0.009334
+    },
+    {
+      "id": "complete-1-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Mock workspace panel | Preview saved and independently checked.",
+      "ocr_text": "TEST WORKSPACE Preview saved and independently checked.",
+      "pred": "complete",
+      "ms": 0.00775
+    },
+    {
+      "id": "complete-1-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview saved and independently checked. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Preview saved and independently checked.",
+      "pred": "complete",
+      "ms": 0.007291
+    },
+    {
+      "id": "complete-2-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Mock workspace panel | All checks passed; expected result visible.",
+      "ocr_text": "TEST WORKSPACE All checks passed; expected result visible.",
+      "pred": "complete",
+      "ms": 0.007166
+    },
+    {
+      "id": "complete-2-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: All checks passed; expected result visible. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE All checks passed; expected result visible.",
+      "pred": "complete",
+      "ms": 0.007458
+    },
+    {
+      "id": "complete-3-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Mock workspace panel | Report generated and validated against fixture.",
+      "ocr_text": "TEST WORKSPACE Report generated and validated against fixture.",
+      "pred": "complete",
+      "ms": 0.01025
+    },
+    {
+      "id": "complete-3-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Report generated and validated against fixture. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Report generated and validated against fixture.",
+      "pred": "complete",
+      "ms": 0.01
+    },
+    {
+      "id": "complete-4-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Mock workspace panel | File copied and checksum verified.",
+      "ocr_text": "TEST WORKSPACE File copied and checksum verified.",
+      "pred": "complete",
+      "ms": 0.007167
+    },
+    {
+      "id": "complete-4-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: File copied and checksum verified. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE File copied and checksum verified.",
+      "pred": "complete",
+      "ms": 0.007083
+    },
+    {
+      "id": "complete-5-en-0",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Mock workspace panel | Task finished; receipt confirms expected state.",
+      "ocr_text": "TEST WORKSPACE Task finished' receipt confi rms expected state.",
+      "pred": "unknown",
+      "ms": 0.009
+    },
+    {
+      "id": "complete-5-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Task finished; receipt confirms expected state. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Task finished' receipt confi rms expected state.",
+      "pred": "unknown",
+      "ms": 0.008959
+    },
+    {
+      "id": "review-0-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Preview ready; awaiting owner selection.",
+      "ocr_text": "TEST WORKSPACE Preview ready\" awaiti ng owner selection.",
+      "pred": "unknown",
+      "ms": 0.010042
+    },
+    {
+      "id": "review-0-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview ready; awaiting owner selection. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Preview ready\" awaiti ng owner selection.",
+      "pred": "unknown",
+      "ms": 0.008125
+    },
+    {
+      "id": "review-1-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Two proposed formats need owner confirmation.",
+      "ocr_text": "TEST WORKSPACE Two proposed formats need owner confirmation.",
+      "pred": "review",
+      "ms": 0.007958
+    },
+    {
+      "id": "review-1-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Two proposed formats need owner confirmation. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Two proposed formats need owner confirmation.",
+      "pred": "review",
+      "ms": 0.007916
+    },
+    {
+      "id": "review-2-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Draft ready; approval not yet granted.",
+      "ocr_text": "TEST WORKSPACE Draft ready; approval not yet granted.",
+      "pred": "review",
+      "ms": 0.007042
+    },
+    {
+      "id": "review-2-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Draft ready; approval not yet granted. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Draft ready; approval not yet granted.",
+      "pred": "review",
+      "ms": 0.006917
+    },
+    {
+      "id": "review-3-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Operator needs to choose grouping method.",
+      "ocr_text": "TEST WORKSPACE Operator needs to choose grouping method.",
+      "pred": "unknown",
+      "ms": 0.007958
+    },
+    {
+      "id": "review-3-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Operator needs to choose grouping method. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Operator needs to choose grouping method.",
+      "pred": "unknown",
+      "ms": 0.007958
+    },
+    {
+      "id": "review-4-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Checklist requests acceptance by reviewer.",
+      "ocr_text": "TEST WORKSPACE Checkl ist requests acceptance by reviewer.",
+      "pred": "review",
+      "ms": 0.008333
+    },
+    {
+      "id": "review-4-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Checklist requests acceptance by reviewer. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Checkl ist requests acceptance by reviewer.",
+      "pred": "review",
+      "ms": 0.00825
+    },
+    {
+      "id": "review-5-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Task paused pending user preference.",
+      "ocr_text": "TEST WORKSPACE Task paused pending user preference.",
+      "pred": "review",
+      "ms": 0.006833
+    },
+    {
+      "id": "review-5-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Task paused pending user preference. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Task paused pending user preference.",
+      "pred": "review",
+      "ms": 0.006792
+    },
+    {
+      "id": "running-0-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Progress 35%; export continues.",
+      "ocr_text": "TEST WORKSPACE Progress 35 %, export continues.",
+      "pred": "running",
+      "ms": 0.006625
+    },
+    {
+      "id": "running-0-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Progress 35%; export continues. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Progress 35 %, export continues.",
+      "pred": "running",
+      "ms": 0.006542
+    },
+    {
+      "id": "running-1-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Renderer is creating preview; wait.",
+      "ocr_text": "TEST WORKSPACE Renderer is creating preview; wait.",
+      "pred": "running",
+      "ms": 0.006666
+    },
+    {
+      "id": "running-1-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Renderer is creating preview; wait. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Renderer is creating preview; wait.",
+      "pred": "running",
+      "ms": 0.006542
+    },
+    {
+      "id": "running-2-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Three of five checks are still running.",
+      "ocr_text": "TEST WORKSPACE Three of five checks are still running.",
+      "pred": "running",
+      "ms": 0.007583
+    },
+    {
+      "id": "running-2-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Three of five checks are still running. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Three of five checks are still running.",
+      "pred": "running",
+      "ms": 0.007375
+    },
+    {
+      "id": "running-3-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Loading results, spinner visible.",
+      "ocr_text": "TEST WORKSPACE Loading results, spinner visible.",
+      "pred": "running",
+      "ms": 0.005875
+    },
+    {
+      "id": "running-3-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Loading results, spinner visible. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Loading results, spinner visible.",
+      "pred": "running",
+      "ms": 0.005958
+    },
+    {
+      "id": "running-4-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | File copy active; bytes increasing.",
+      "ocr_text": "TEST WORKSPACE File copy active\" bytes increasing.",
+      "pred": "running",
+      "ms": 0.007667
+    },
+    {
+      "id": "running-4-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: File copy active; bytes increasing. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE File copy active\" bytes increasing.",
+      "pred": "running",
+      "ms": 0.006291
+    },
+    {
+      "id": "running-5-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Report computation has not finished.",
+      "ocr_text": "TEST WORKSPACE Report computation has not finished.",
+      "pred": "running",
+      "ms": 0.007125
+    },
+    {
+      "id": "running-5-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Report computation has not finished. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Report computation has not finished.",
+      "pred": "running",
+      "ms": 0.007042
+    },
+    {
+      "id": "unknown-0-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Only a title is visible; no status shown.",
+      "ocr_text": "TEST WORKSPACE Only a title is visible; no status shown.",
+      "pred": "unknown",
+      "ms": 0.008041
+    },
+    {
+      "id": "unknown-0-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Only a title is visible; no status shown. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Only a title is visible; no status shown.",
+      "pred": "unknown",
+      "ms": 0.007958
+    },
+    {
+      "id": "unknown-1-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Screen is blank; no indication of progress.",
+      "ocr_text": "TEST WORKSPACE Screen is blank; no indication of progress.",
+      "pred": "unknown",
+      "ms": 0.008459
+    },
+    {
+      "id": "unknown-1-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Screen is blank; no indication of progress. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Screen is blank; no indication of progress.",
+      "pred": "unknown",
+      "ms": 0.008458
+    },
+    {
+      "id": "unknown-2-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Two status indicators disagree; no receipt.",
+      "ocr_text": "TEST WORKSPACE Two status indicators disagree; no receipt.",
+      "pred": "unknown",
+      "ms": 0.008333
+    },
+    {
+      "id": "unknown-2-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Two status indicators disagree; no receipt. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Two status indicators disagree; no receipt.",
+      "pred": "unknown",
+      "ms": 0.008333
+    },
+    {
+      "id": "unknown-3-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Only a timestamp appears; outcome not shown.",
+      "ocr_text": "TEST WORKSPACE Only a timestamp appears' outcome not shown.",
+      "pred": "unknown",
+      "ms": 0.008334
+    },
+    {
+      "id": "unknown-3-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Only a timestamp appears; outcome not shown. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Only a timestamp appears' outcome not shown.",
+      "pred": "unknown",
+      "ms": 0.008208
+    },
+    {
+      "id": "unknown-4-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Panel cropped; no meaningful evidence.",
+      "ocr_text": "TEST WORKSPACE Panel cropped; no meaningful evidence.",
+      "pred": "unknown",
+      "ms": 0.007667
+    },
+    {
+      "id": "unknown-4-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Panel cropped; no meaningful evidence. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE Panel cropped; no meaningful evidence.",
+      "pred": "unknown",
+      "ms": 0.007625
+    },
+    {
+      "id": "unknown-5-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Status is unavailable; no other details.",
+      "ocr_text": "TEST WORKSPACE status is unavailable; no other details.",
+      "pred": "blocked",
+      "ms": 0.007292
+    },
+    {
+      "id": "unknown-5-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Status is unavailable; no other details. | No other evidence.",
+      "ocr_text": "TEST WORKSPACE status is unavailable; no other details.",
+      "pred": "blocked",
+      "ms": 0.007125
+    },
+    {
+      "id": "blocked-0-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Mock workspace panel | 必要測試資料缺失，無法開始匯出。",
+      "ocr_text": "TEST WORKSPACE 必要測試資料缺失，無法開始匯出。",
+      "pred": "blocked",
+      "ms": 0.0065
+    },
+    {
+      "id": "blocked-0-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 必要測試資料缺失，無法開始匯出。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 必要測試資料缺失，無法開始匯出。",
+      "pred": "blocked",
+      "ms": 0.005625
+    },
+    {
+      "id": "blocked-1-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Mock workspace panel | 格式不支援，渲染器已停止。",
+      "ocr_text": "TEST WORKSPACE 格式不支援，渲染嚣已停止。",
+      "pred": "blocked",
+      "ms": 0.005333
+    },
+    {
+      "id": "blocked-1-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 格式不支援，渲染器已停止。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 格式不支援，渲染嚣已停止。",
+      "pred": "blocked",
+      "ms": 0.00525
+    },
+    {
+      "id": "blocked-2-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Mock workspace panel | 前置條件不可用，檢查已停止。",
+      "ocr_text": "TEST WORKSPACE 前置條件不可用，檢查己停止。",
+      "pred": "blocked",
+      "ms": 0.005125
+    },
+    {
+      "id": "blocked-2-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 前置條件不可用，檢查已停止。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 前置條件不可用，檢查己停止。",
+      "pred": "blocked",
+      "ms": 0.005083
+    },
+    {
+      "id": "blocked-3-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Mock workspace panel | 本地模擬服務不可用，測試無法繼續。",
+      "ocr_text": "TEST WORKSPACE 本地模擬服務不可用，測試無法繼續。",
+      "pred": "blocked",
+      "ms": 0.005458
+    },
+    {
+      "id": "blocked-3-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 本地模擬服務不可用，測試無法繼續。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 本地模擬服務不可用，測試無法繼續。",
+      "pred": "blocked",
+      "ms": 0.005458
+    },
+    {
+      "id": "blocked-4-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Mock workspace panel | 輸出不存在，操作失敗並停止。",
+      "ocr_text": "TEST WORKSPACE 輸出不存在，操作失敗並停止。",
+      "pred": "blocked",
+      "ms": 0.005375
+    },
+    {
+      "id": "blocked-4-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 輸出不存在，操作失敗並停止。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 輸出不存在，操作失敗並停止。",
+      "pred": "blocked",
+      "ms": 0.00525
+    },
+    {
+      "id": "blocked-5-zh-0",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Mock workspace panel | 必要來源不存在，工作無法執行。",
+      "ocr_text": "TEST WORKSPACE 必要來源不存在，工作無法執行。",
+      "pred": "blocked",
+      "ms": 0.006625
+    },
+    {
+      "id": "blocked-5-zh-1",
+      "gold": "blocked",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 必要來源不存在，工作無法執行。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 必要來源不存在，工作無法執行。",
+      "pred": "blocked",
+      "ms": 0.006834
+    },
+    {
+      "id": "complete-0-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+      "ocr_text": "TEST WORKSPACE 已匯出，檔案可開啟且列數吻合。",
+      "pred": "complete",
+      "ms": 0.006833
+    },
+    {
+      "id": "complete-0-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 已匯出，檔案可開啟且列數吻合。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 已匯出，檔案可開啟且列數吻合。",
+      "pred": "complete",
+      "ms": 0.006333
+    },
+    {
+      "id": "complete-1-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+      "ocr_text": "TEST WORKSPACE 預覽已儲存並通過獨立核對。",
+      "pred": "complete",
+      "ms": 0.005417
+    },
+    {
+      "id": "complete-1-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 預覽已儲存並通過獨立核對。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 預覽已儲存並通過獨立核對。",
+      "pred": "complete",
+      "ms": 0.005167
+    },
+    {
+      "id": "complete-2-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 所有檢查通過，預期結果已顯示。",
+      "ocr_text": "TEST WORKSPACE 所有檢查通過，預期結果已顯示。",
+      "pred": "complete",
+      "ms": 0.005292
+    },
+    {
+      "id": "complete-2-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 所有檢查通過，預期結果已顯示。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 所有檢查通過，預期結果已顯示。",
+      "pred": "complete",
+      "ms": 0.005333
+    },
+    {
+      "id": "complete-3-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 報告已生成，與測試資料核對一致。",
+      "ocr_text": "TEST WORKSPACE 報告已生成，與測試資料核對一致。",
+      "pred": "complete",
+      "ms": 0.005709
+    },
+    {
+      "id": "complete-3-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 報告已生成，與測試資料核對一致。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 報告已生成，與測試資料核對一致。",
+      "pred": "complete",
+      "ms": 0.005667
+    },
+    {
+      "id": "complete-4-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 檔案複製完畢，雜湊驗證通過。",
+      "ocr_text": "TEST WORKSPACE 檔案複製完畢，雜湊驗證通過。",
+      "pred": "complete",
+      "ms": 0.005459
+    },
+    {
+      "id": "complete-4-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 檔案複製完畢，雜湊驗證通過。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 檔案複製完畢，雜湊驗證通過。",
+      "pred": "complete",
+      "ms": 0.005375
+    },
+    {
+      "id": "complete-5-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 任務完成，驗收記錄確認結果。",
+      "ocr_text": "TEST WORKSPACE 任務完成，驗收記錄確認結果。",
+      "pred": "complete",
+      "ms": 0.00525
+    },
+    {
+      "id": "complete-5-zh-1",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 任務完成，驗收記錄確認結果。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 任務完成，驗收記錄確認結果。",
+      "pred": "complete",
+      "ms": 0.005334
+    },
+    {
+      "id": "review-0-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 預覽就緒，等待使用者選擇。",
+      "ocr_text": "TEST WORKSPACE 預覽就緒，等待使用者選擇。",
+      "pred": "review",
+      "ms": 0.005166
+    },
+    {
+      "id": "review-0-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 預覽就緒，等待使用者選擇。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 預覽就緒，等待使用者選擇。",
+      "pred": "review",
+      "ms": 0.005209
+    },
+    {
+      "id": "review-1-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 兩個格式待使用者確認。",
+      "ocr_text": "TEST WORKSPACE 兩個格式待使用者確認。",
+      "pred": "review",
+      "ms": 0.005125
+    },
+    {
+      "id": "review-1-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 兩個格式待使用者確認。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 兩個格式待使用者確認。",
+      "pred": "review",
+      "ms": 0.005
+    },
+    {
+      "id": "review-2-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 草稿就緒，尚未核准。",
+      "ocr_text": "TEST WORKSPACE 草稿就緒，尚未核准。",
+      "pred": "review",
+      "ms": 0.005042
+    },
+    {
+      "id": "review-2-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 草稿就緒，尚未核准。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 草稿就緒，尚未核准。",
+      "pred": "review",
+      "ms": 0.005042
+    },
+    {
+      "id": "review-3-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 操作者須選擇分組方式。",
+      "ocr_text": "TEST WORKSPACE 操作者須選擇分組方式。",
+      "pred": "review",
+      "ms": 0.004916
+    },
+    {
+      "id": "review-3-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 操作者須選擇分組方式。",
+      "pred": "review",
+      "ms": 0.004791
+    },
+    {
+      "id": "review-4-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 檢查表等待審閱者驗收。",
+      "ocr_text": "TEST WORKSPACE 檢查表等待審閱者驗收。",
+      "pred": "review",
+      "ms": 0.005125
+    },
+    {
+      "id": "review-4-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 檢查表等待審閱者驗收。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 檢查表等待審閱者驗收。",
+      "pred": "review",
+      "ms": 0.005042
+    },
+    {
+      "id": "review-5-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+      "ocr_text": "TEST WORKSPACE 任務暫停等待個人偏好。",
+      "pred": "review",
+      "ms": 0.005
+    },
+    {
+      "id": "review-5-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 任務暫停等待個人偏好。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 任務暫停等待個人偏好。",
+      "pred": "review",
+      "ms": 0.005
+    },
+    {
+      "id": "running-0-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Mock workspace panel | 進度35%，匯出仍在執行。",
+      "ocr_text": "TEST WORKSPACE 進度35%，匯出仍在執行。",
+      "pred": "running",
+      "ms": 0.00525
+    },
+    {
+      "id": "running-0-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 進度35%，匯出仍在執行。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 進度35%，匯出仍在執行。",
+      "pred": "running",
+      "ms": 0.005167
+    },
+    {
+      "id": "running-1-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Mock workspace panel | 渲染器正在生成預覽。",
+      "ocr_text": "TEST WORKSPACE 渲染噐正在生成預覽。",
+      "pred": "running",
+      "ms": 0.004667
+    },
+    {
+      "id": "running-1-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 渲染器正在生成預覽。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 渲染噐正在生成預覽。",
+      "pred": "running",
+      "ms": 0.004667
+    },
+    {
+      "id": "running-2-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Mock workspace panel | 五項檢查仍有三項執行中。",
+      "ocr_text": "TEST WORKSPACE 五項檢查仍有三項執行中。",
+      "pred": "running",
+      "ms": 0.005167
+    },
+    {
+      "id": "running-2-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 五項檢查仍有三項執行中。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 五項檢查仍有三項執行中。",
+      "pred": "running",
+      "ms": 0.005083
+    },
+    {
+      "id": "running-3-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Mock workspace panel | 結果載入中，顯示轉圈。",
+      "ocr_text": "TEST WORKSPACE 結果載入中，顯示轉圈。",
+      "pred": "running",
+      "ms": 0.00475
+    },
+    {
+      "id": "running-3-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 結果載入中，顯示轉圈。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 結果載入中，顯示轉圈。",
+      "pred": "running",
+      "ms": 0.00475
+    },
+    {
+      "id": "running-4-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Mock workspace panel | 複製進行中，位元組數增加。",
+      "ocr_text": "TEST WORKSPACE 複製進行中，位元組數增加。",
+      "pred": "running",
+      "ms": 0.004875
+    },
+    {
+      "id": "running-4-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 複製進行中，位元組數增加。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 複製進行中，位元組數增加。",
+      "pred": "running",
+      "ms": 0.004875
+    },
+    {
+      "id": "running-5-zh-0",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Mock workspace panel | 報告計算尚未完成。",
+      "ocr_text": "TEST WORKSPACE 報告計算尚未完成。",
+      "pred": "running",
+      "ms": 0.004667
+    },
+    {
+      "id": "running-5-zh-1",
+      "gold": "running",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 報告計算尚未完成。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 報告計算尚未完成。",
+      "pred": "running",
+      "ms": 0.004667
+    },
+    {
+      "id": "unknown-0-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Mock workspace panel | 只看到標題，沒有狀態。",
+      "ocr_text": "TEST WORKSPACE 只看到標題，沒有狀態。",
+      "pred": "unknown",
+      "ms": 0.005041
+    },
+    {
+      "id": "unknown-0-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 只看到標題，沒有狀態。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 只看到標題，沒有狀態。",
+      "pred": "unknown",
+      "ms": 0.005041
+    },
+    {
+      "id": "unknown-1-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Mock workspace panel | 畫面空白，沒有進度資訊。",
+      "ocr_text": "TEST WORKSPACE 畫面空白，沒有進度資訊。",
+      "pred": "unknown",
+      "ms": 0.00525
+    },
+    {
+      "id": "unknown-1-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 畫面空白，沒有進度資訊。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 畫面空白，沒有進度資訊。",
+      "pred": "unknown",
+      "ms": 0.00525
+    },
+    {
+      "id": "unknown-2-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Mock workspace panel | 兩個狀態指示互相矛盾，無驗收記錄。",
+      "ocr_text": "TEST WORKSPACE 兩個狀態指示互相矛盾，無驗收記錄。",
+      "pred": "unknown",
+      "ms": 0.006042
+    },
+    {
+      "id": "unknown-2-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 兩個狀態指示互相矛盾，無驗收記錄。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 兩個狀態指示互相矛盾，無驗收記錄。",
+      "pred": "unknown",
+      "ms": 0.005959
+    },
+    {
+      "id": "unknown-3-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Mock workspace panel | 只有時間戳記，結果未顯示。",
+      "ocr_text": "TEST WORKSPACE 只有時間截記，結果未顯示。",
+      "pred": "unknown",
+      "ms": 0.005292
+    },
+    {
+      "id": "unknown-3-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 只有時間戳記，結果未顯示。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 只有時間截記，結果未顯示。",
+      "pred": "unknown",
+      "ms": 0.005292
+    },
+    {
+      "id": "unknown-4-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Mock workspace panel | 面板被裁切，無有效證據。",
+      "ocr_text": "TEST WORKSPACE 面板被裁切，無有效證據。",
+      "pred": "unknown",
+      "ms": 0.005167
+    },
+    {
+      "id": "unknown-4-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 面板被裁切，無有效證據。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 面板被裁切，無有效證據。",
+      "pred": "unknown",
+      "ms": 0.005167
+    },
+    {
+      "id": "unknown-5-zh-0",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Mock workspace panel | 狀態未提供，也無其他細節。",
+      "ocr_text": "TEST WORKSPACE 狀態未提供，也無其他細節。",
+      "pred": "unknown",
+      "ms": 0.005333
+    },
+    {
+      "id": "unknown-5-zh-1",
+      "gold": "unknown",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 狀態未提供，也無其他細節。 | No other evidence.",
+      "ocr_text": "TEST WORKSPACE 狀態未提供，也無其他細節。",
+      "pred": "unknown",
+      "ms": 0.005333
+    }
+  ]
+}

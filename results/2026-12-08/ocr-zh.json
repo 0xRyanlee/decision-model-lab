@@ -1,0 +1,1082 @@
+[
+  {
+    "file" : "blocked-0-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "必要測試資料缺失，無法開始匯出。"
+      }
+    ],
+    "ms" : 23738.460166000001
+  },
+  {
+    "file" : "blocked-0-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "必要測試資料缺失，無法開始匯出。"
+      }
+    ],
+    "ms" : 769.196459
+  },
+  {
+    "file" : "blocked-1-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "格式不支援，渲染嚣已停止。"
+      }
+    ],
+    "ms" : 1004.312041
+  },
+  {
+    "file" : "blocked-1-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "格式不支援，渲染嚣已停止。"
+      }
+    ],
+    "ms" : 636.028459
+  },
+  {
+    "file" : "blocked-2-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "前置條件不可用，檢查己停止。"
+      }
+    ],
+    "ms" : 377.64037500000001
+  },
+  {
+    "file" : "blocked-2-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "前置條件不可用，檢查己停止。"
+      }
+    ],
+    "ms" : 232.23558399999999
+  },
+  {
+    "file" : "blocked-3-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "本地模擬服務不可用，測試無法繼續。"
+      }
+    ],
+    "ms" : 211.41650000000001
+  },
+  {
+    "file" : "blocked-3-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "本地模擬服務不可用，測試無法繼續。"
+      }
+    ],
+    "ms" : 167.804292
+  },
+  {
+    "file" : "blocked-4-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "輸出不存在，操作失敗並停止。"
+      }
+    ],
+    "ms" : 167.72108399999999
+  },
+  {
+    "file" : "blocked-4-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "輸出不存在，操作失敗並停止。"
+      }
+    ],
+    "ms" : 184.32654199999999
+  },
+  {
+    "file" : "blocked-5-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "必要來源不存在，工作無法執行。"
+      }
+    ],
+    "ms" : 202.27137500000001
+  },
+  {
+    "file" : "blocked-5-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "必要來源不存在，工作無法執行。"
+      }
+    ],
+    "ms" : 245.66258300000001
+  },
+  {
+    "file" : "complete-0-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "已匯出，檔案可開啟且列數吻合。"
+      }
+    ],
+    "ms" : 142.39408399999999
+  },
+  {
+    "file" : "complete-0-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "已匯出，檔案可開啟且列數吻合。"
+      }
+    ],
+    "ms" : 143.73979199999999
+  },
+  {
+    "file" : "complete-1-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "預覽已儲存並通過獨立核對。"
+      }
+    ],
+    "ms" : 241.17904200000001
+  },
+  {
+    "file" : "complete-1-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "預覽已儲存並通過獨立核對。"
+      }
+    ],
+    "ms" : 154.14512500000001
+  },
+  {
+    "file" : "complete-2-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "所有檢查通過，預期結果已顯示。"
+      }
+    ],
+    "ms" : 114.092333
+  },
+  {
+    "file" : "complete-2-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "所有檢查通過，預期結果已顯示。"
+      }
+    ],
+    "ms" : 180.53625
+  },
+  {
+    "file" : "complete-3-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "報告已生成，與測試資料核對一致。"
+      }
+    ],
+    "ms" : 143.48558299999999
+  },
+  {
+    "file" : "complete-3-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "報告已生成，與測試資料核對一致。"
+      }
+    ],
+    "ms" : 135.49508299999999
+  },
+  {
+    "file" : "complete-4-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "檔案複製完畢，雜湊驗證通過。"
+      }
+    ],
+    "ms" : 82.291375000000002
+  },
+  {
+    "file" : "complete-4-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "檔案複製完畢，雜湊驗證通過。"
+      }
+    ],
+    "ms" : 88.361999999999995
+  },
+  {
+    "file" : "complete-5-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "任務完成，驗收記錄確認結果。"
+      }
+    ],
+    "ms" : 98.092124999999996
+  },
+  {
+    "file" : "complete-5-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "任務完成，驗收記錄確認結果。"
+      }
+    ],
+    "ms" : 87.164874999999995
+  },
+  {
+    "file" : "review-0-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "預覽就緒，等待使用者選擇。"
+      }
+    ],
+    "ms" : 88.200291000000007
+  },
+  {
+    "file" : "review-0-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "預覽就緒，等待使用者選擇。"
+      }
+    ],
+    "ms" : 129.04608300000001
+  },
+  {
+    "file" : "review-1-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "兩個格式待使用者確認。"
+      }
+    ],
+    "ms" : 80.801958999999997
+  },
+  {
+    "file" : "review-1-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "兩個格式待使用者確認。"
+      }
+    ],
+    "ms" : 67.049082999999996
+  },
+  {
+    "file" : "review-2-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "草稿就緒，尚未核准。"
+      }
+    ],
+    "ms" : 80.736750000000001
+  },
+  {
+    "file" : "review-2-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "草稿就緒，尚未核准。"
+      }
+    ],
+    "ms" : 82.557833000000002
+  },
+  {
+    "file" : "review-3-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "操作者須選擇分組方式。"
+      }
+    ],
+    "ms" : 76.807582999999994
+  },
+  {
+    "file" : "review-3-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "操作者須選擇分組方式。"
+      }
+    ],
+    "ms" : 80.552542000000003
+  },
+  {
+    "file" : "review-4-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "檢查表等待審閱者驗收。"
+      }
+    ],
+    "ms" : 94.642957999999993
+  },
+  {
+    "file" : "review-4-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "檢查表等待審閱者驗收。"
+      }
+    ],
+    "ms" : 84.772416000000007
+  },
+  {
+    "file" : "review-5-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "任務暫停等待個人偏好。"
+      }
+    ],
+    "ms" : 81.309792000000002
+  },
+  {
+    "file" : "review-5-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "任務暫停等待個人偏好。"
+      }
+    ],
+    "ms" : 75.223042000000007
+  },
+  {
+    "file" : "running-0-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "進度35%，匯出仍在執行。"
+      }
+    ],
+    "ms" : 83.412458000000001
+  },
+  {
+    "file" : "running-0-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "進度35%，匯出仍在執行。"
+      }
+    ],
+    "ms" : 75.063625000000002
+  },
+  {
+    "file" : "running-1-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "渲染噐正在生成預覽。"
+      }
+    ],
+    "ms" : 76.563000000000002
+  },
+  {
+    "file" : "running-1-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "渲染噐正在生成預覽。"
+      }
+    ],
+    "ms" : 85.171999999999997
+  },
+  {
+    "file" : "running-2-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "五項檢查仍有三項執行中。"
+      }
+    ],
+    "ms" : 72.843708000000007
+  },
+  {
+    "file" : "running-2-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "五項檢查仍有三項執行中。"
+      }
+    ],
+    "ms" : 78.070207999999994
+  },
+  {
+    "file" : "running-3-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "結果載入中，顯示轉圈。"
+      }
+    ],
+    "ms" : 76.215374999999995
+  },
+  {
+    "file" : "running-3-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "結果載入中，顯示轉圈。"
+      }
+    ],
+    "ms" : 76.119083000000003
+  },
+  {
+    "file" : "running-4-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "複製進行中，位元組數增加。"
+      }
+    ],
+    "ms" : 93.749707999999998
+  },
+  {
+    "file" : "running-4-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "複製進行中，位元組數增加。"
+      }
+    ],
+    "ms" : 95.501958000000002
+  },
+  {
+    "file" : "running-5-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "報告計算尚未完成。"
+      }
+    ],
+    "ms" : 80.267624999999995
+  },
+  {
+    "file" : "running-5-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "報告計算尚未完成。"
+      }
+    ],
+    "ms" : 63.609124999999999
+  },
+  {
+    "file" : "unknown-0-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "只看到標題，沒有狀態。"
+      }
+    ],
+    "ms" : 75.451125000000005
+  },
+  {
+    "file" : "unknown-0-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "只看到標題，沒有狀態。"
+      }
+    ],
+    "ms" : 101.83954199999999
+  },
+  {
+    "file" : "unknown-1-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "畫面空白，沒有進度資訊。"
+      }
+    ],
+    "ms" : 140.88541699999999
+  },
+  {
+    "file" : "unknown-1-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "畫面空白，沒有進度資訊。"
+      }
+    ],
+    "ms" : 99.967166000000006
+  },
+  {
+    "file" : "unknown-2-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "兩個狀態指示互相矛盾，無驗收記錄。"
+      }
+    ],
+    "ms" : 102.64429199999999
+  },
+  {
+    "file" : "unknown-2-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "兩個狀態指示互相矛盾，無驗收記錄。"
+      }
+    ],
+    "ms" : 84.498333000000002
+  },
+  {
+    "file" : "unknown-3-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "只有時間截記，結果未顯示。"
+      }
+    ],
+    "ms" : 96.987583999999998
+  },
+  {
+    "file" : "unknown-3-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "只有時間截記，結果未顯示。"
+      }
+    ],
+    "ms" : 91.83475
+  },
+  {
+    "file" : "unknown-4-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "面板被裁切，無有效證據。"
+      }
+    ],
+    "ms" : 90.452083000000002
+  },
+  {
+    "file" : "unknown-4-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "面板被裁切，無有效證據。"
+      }
+    ],
+    "ms" : 85.044875000000005
+  },
+  {
+    "file" : "unknown-5-zh-0.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "狀態未提供，也無其他細節。"
+      }
+    ],
+    "ms" : 81.980458999999996
+  },
+  {
+    "file" : "unknown-5-zh-1.png",
+    "languages" : [
+      "zh-Hant",
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 1,
+        "text" : "狀態未提供，也無其他細節。"
+      }
+    ],
+    "ms" : 99.179291000000006
+  }
+]

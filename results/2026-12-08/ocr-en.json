@@ -1,0 +1,1022 @@
+[
+  {
+    "file" : "blocked-0-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Export cannot start: required fixture missing."
+      }
+    ],
+    "ms" : 123.068625
+  },
+  {
+    "file" : "blocked-0-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Export cannot start: required fixture missing."
+      }
+    ],
+    "ms" : 12.617709
+  },
+  {
+    "file" : "blocked-1-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Renderer stopped: unsupported format."
+      }
+    ],
+    "ms" : 14.710708
+  },
+  {
+    "file" : "blocked-1-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Renderer stopped: unsupported format."
+      }
+    ],
+    "ms" : 25.465208000000001
+  },
+  {
+    "file" : "blocked-2-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Check stopped because prerequisite unavailable."
+      }
+    ],
+    "ms" : 19.183667
+  },
+  {
+    "file" : "blocked-2-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Check stopped because prerequisite unavailable."
+      }
+    ],
+    "ms" : 15.530540999999999
+  },
+  {
+    "file" : "blocked-3-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Test cannot continue; local mock service unavai lable."
+      }
+    ],
+    "ms" : 15.050292000000001
+  },
+  {
+    "file" : "blocked-3-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Test cannot continue; local mock service unavai lable."
+      }
+    ],
+    "ms" : 12.741042
+  },
+  {
+    "file" : "blocked-4-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Output missing, operation failed and stopped."
+      }
+    ],
+    "ms" : 13.710583
+  },
+  {
+    "file" : "blocked-4-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Output missing, operation failed and stopped."
+      }
+    ],
+    "ms" : 12.018167
+  },
+  {
+    "file" : "blocked-5-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Required source not present; job cannot run."
+      }
+    ],
+    "ms" : 14.767708000000001
+  },
+  {
+    "file" : "blocked-5-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Required source not present; job cannot run."
+      }
+    ],
+    "ms" : 20.945875000000001
+  },
+  {
+    "file" : "complete-0-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Export finished; output opens and row count matches."
+      }
+    ],
+    "ms" : 12.881500000000001
+  },
+  {
+    "file" : "complete-0-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Export finished; output opens and row count matches."
+      }
+    ],
+    "ms" : 23.273167000000001
+  },
+  {
+    "file" : "complete-1-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Preview saved and independently checked."
+      }
+    ],
+    "ms" : 23.716332999999999
+  },
+  {
+    "file" : "complete-1-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Preview saved and independently checked."
+      }
+    ],
+    "ms" : 12.4725
+  },
+  {
+    "file" : "complete-2-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "All checks passed; expected result visible."
+      }
+    ],
+    "ms" : 13.160833
+  },
+  {
+    "file" : "complete-2-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "All checks passed; expected result visible."
+      }
+    ],
+    "ms" : 11.203374999999999
+  },
+  {
+    "file" : "complete-3-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Report generated and validated against fixture."
+      }
+    ],
+    "ms" : 12.692125000000001
+  },
+  {
+    "file" : "complete-3-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Report generated and validated against fixture."
+      }
+    ],
+    "ms" : 18.76275
+  },
+  {
+    "file" : "complete-4-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "File copied and checksum verified."
+      }
+    ],
+    "ms" : 14.494040999999999
+  },
+  {
+    "file" : "complete-4-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "File copied and checksum verified."
+      }
+    ],
+    "ms" : 12.074332999999999
+  },
+  {
+    "file" : "complete-5-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Task finished' receipt confi rms expected state."
+      }
+    ],
+    "ms" : 13.531291
+  },
+  {
+    "file" : "complete-5-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Task finished' receipt confi rms expected state."
+      }
+    ],
+    "ms" : 22.672166000000001
+  },
+  {
+    "file" : "review-0-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Preview ready\" awaiti ng owner selection."
+      }
+    ],
+    "ms" : 24.704291999999999
+  },
+  {
+    "file" : "review-0-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Preview ready\" awaiti ng owner selection."
+      }
+    ],
+    "ms" : 15.904792
+  },
+  {
+    "file" : "review-1-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Two proposed formats need owner confirmation."
+      }
+    ],
+    "ms" : 14.470041999999999
+  },
+  {
+    "file" : "review-1-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Two proposed formats need owner confirmation."
+      }
+    ],
+    "ms" : 12.977833
+  },
+  {
+    "file" : "review-2-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Draft ready; approval not yet granted."
+      }
+    ],
+    "ms" : 22.933416999999999
+  },
+  {
+    "file" : "review-2-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Draft ready; approval not yet granted."
+      }
+    ],
+    "ms" : 16.16675
+  },
+  {
+    "file" : "review-3-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Operator needs to choose grouping method."
+      }
+    ],
+    "ms" : 17.344459000000001
+  },
+  {
+    "file" : "review-3-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Operator needs to choose grouping method."
+      }
+    ],
+    "ms" : 17.1845
+  },
+  {
+    "file" : "review-4-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Checkl ist requests acceptance by reviewer."
+      }
+    ],
+    "ms" : 17.699459000000001
+  },
+  {
+    "file" : "review-4-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Checkl ist requests acceptance by reviewer."
+      }
+    ],
+    "ms" : 16.946874999999999
+  },
+  {
+    "file" : "review-5-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Task paused pending user preference."
+      }
+    ],
+    "ms" : 12.161084000000001
+  },
+  {
+    "file" : "review-5-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Task paused pending user preference."
+      }
+    ],
+    "ms" : 13.109666000000001
+  },
+  {
+    "file" : "running-0-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Progress 35 %, export continues."
+      }
+    ],
+    "ms" : 13.007917000000001
+  },
+  {
+    "file" : "running-0-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Progress 35 %, export continues."
+      }
+    ],
+    "ms" : 11.749292000000001
+  },
+  {
+    "file" : "running-1-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Renderer is creating preview; wait."
+      }
+    ],
+    "ms" : 15.705249999999999
+  },
+  {
+    "file" : "running-1-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Renderer is creating preview; wait."
+      }
+    ],
+    "ms" : 19.654958000000001
+  },
+  {
+    "file" : "running-2-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Three of five checks are still running."
+      }
+    ],
+    "ms" : 21.866916
+  },
+  {
+    "file" : "running-2-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Three of five checks are still running."
+      }
+    ],
+    "ms" : 14.340999999999999
+  },
+  {
+    "file" : "running-3-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Loading results, spinner visible."
+      }
+    ],
+    "ms" : 7.5722500000000004
+  },
+  {
+    "file" : "running-3-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Loading results, spinner visible."
+      }
+    ],
+    "ms" : 14.241875
+  },
+  {
+    "file" : "running-4-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "File copy active\" bytes increasing."
+      }
+    ],
+    "ms" : 13.078958
+  },
+  {
+    "file" : "running-4-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "File copy active\" bytes increasing."
+      }
+    ],
+    "ms" : 15.169416999999999
+  },
+  {
+    "file" : "running-5-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Report computation has not finished."
+      }
+    ],
+    "ms" : 16.159500000000001
+  },
+  {
+    "file" : "running-5-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Report computation has not finished."
+      }
+    ],
+    "ms" : 11.199792
+  },
+  {
+    "file" : "unknown-0-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Only a title is visible; no status shown."
+      }
+    ],
+    "ms" : 13.117749999999999
+  },
+  {
+    "file" : "unknown-0-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Only a title is visible; no status shown."
+      }
+    ],
+    "ms" : 10.864000000000001
+  },
+  {
+    "file" : "unknown-1-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Screen is blank; no indication of progress."
+      }
+    ],
+    "ms" : 16.974374999999998
+  },
+  {
+    "file" : "unknown-1-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Screen is blank; no indication of progress."
+      }
+    ],
+    "ms" : 18.657582999999999
+  },
+  {
+    "file" : "unknown-2-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Two status indicators disagree; no receipt."
+      }
+    ],
+    "ms" : 15.411833
+  },
+  {
+    "file" : "unknown-2-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Two status indicators disagree; no receipt."
+      }
+    ],
+    "ms" : 18.189833
+  },
+  {
+    "file" : "unknown-3-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Only a timestamp appears' outcome not shown."
+      }
+    ],
+    "ms" : 18.361042000000001
+  },
+  {
+    "file" : "unknown-3-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Only a timestamp appears' outcome not shown."
+      }
+    ],
+    "ms" : 24.321750000000002
+  },
+  {
+    "file" : "unknown-4-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Panel cropped; no meaningful evidence."
+      }
+    ],
+    "ms" : 17.781124999999999
+  },
+  {
+    "file" : "unknown-4-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "Panel cropped; no meaningful evidence."
+      }
+    ],
+    "ms" : 25.245792000000002
+  },
+  {
+    "file" : "unknown-5-en-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "status is unavailable; no other details."
+      }
+    ],
+    "ms" : 28.549084000000001
+  },
+  {
+    "file" : "unknown-5-en-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "TEST WORKSPACE"
+      },
+      {
+        "confidence" : 0.5,
+        "text" : "status is unavailable; no other details."
+      }
+    ],
+    "ms" : 12.880292000000001
+  }
+]

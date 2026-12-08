@@ -1,0 +1,722 @@
+[
+  {
+    "id": "review-3-zh-1",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence."
+  },
+  {
+    "id": "review-5-zh-0",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Mock workspace panel | 任務暫停等待個人偏好。"
+  },
+  {
+    "id": "unknown-0-en-1",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Only a title is visible; no status shown. | No other evidence."
+  },
+  {
+    "id": "running-5-en-0",
+    "gold": "running",
+    "lang": "en",
+    "state": "Mock workspace panel | Report computation has not finished."
+  },
+  {
+    "id": "unknown-1-en-0",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Mock workspace panel | Screen is blank; no indication of progress."
+  },
+  {
+    "id": "complete-0-zh-0",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。"
+  },
+  {
+    "id": "review-0-en-1",
+    "gold": "review",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Preview ready; awaiting owner selection. | No other evidence."
+  },
+  {
+    "id": "running-3-en-1",
+    "gold": "running",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Loading results, spinner visible. | No other evidence."
+  },
+  {
+    "id": "complete-1-en-1",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Preview saved and independently checked. | No other evidence."
+  },
+  {
+    "id": "complete-1-zh-0",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。"
+  },
+  {
+    "id": "unknown-2-en-0",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Mock workspace panel | Two status indicators disagree; no receipt."
+  },
+  {
+    "id": "review-0-en-0",
+    "gold": "review",
+    "lang": "en",
+    "state": "Mock workspace panel | Preview ready; awaiting owner selection."
+  },
+  {
+    "id": "blocked-5-zh-0",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Mock workspace panel | 必要來源不存在，工作無法執行。"
+  },
+  {
+    "id": "unknown-4-zh-1",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 面板被裁切，無有效證據。 | No other evidence."
+  },
+  {
+    "id": "complete-3-en-0",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Mock workspace panel | Report generated and validated against fixture."
+  },
+  {
+    "id": "review-3-zh-0",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Mock workspace panel | 操作者須選擇分組方式。"
+  },
+  {
+    "id": "unknown-4-en-1",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Panel cropped; no meaningful evidence. | No other evidence."
+  },
+  {
+    "id": "running-5-en-1",
+    "gold": "running",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Report computation has not finished. | No other evidence."
+  },
+  {
+    "id": "review-0-zh-1",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 預覽就緒，等待使用者選擇。 | No other evidence."
+  },
+  {
+    "id": "running-1-en-0",
+    "gold": "running",
+    "lang": "en",
+    "state": "Mock workspace panel | Renderer is creating preview; wait."
+  },
+  {
+    "id": "unknown-5-zh-1",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 狀態未提供，也無其他細節。 | No other evidence."
+  },
+  {
+    "id": "unknown-0-zh-1",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 只看到標題，沒有狀態。 | No other evidence."
+  },
+  {
+    "id": "running-0-en-1",
+    "gold": "running",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Progress 35%; export continues. | No other evidence."
+  },
+  {
+    "id": "review-2-zh-0",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Mock workspace panel | 草稿就緒，尚未核准。"
+  },
+  {
+    "id": "unknown-3-zh-0",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Mock workspace panel | 只有時間戳記，結果未顯示。"
+  },
+  {
+    "id": "blocked-0-zh-0",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Mock workspace panel | 必要測試資料缺失，無法開始匯出。"
+  },
+  {
+    "id": "running-3-zh-0",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Mock workspace panel | 結果載入中，顯示轉圈。"
+  },
+  {
+    "id": "review-4-en-0",
+    "gold": "review",
+    "lang": "en",
+    "state": "Mock workspace panel | Checklist requests acceptance by reviewer."
+  },
+  {
+    "id": "review-1-zh-0",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Mock workspace panel | 兩個格式待使用者確認。"
+  },
+  {
+    "id": "complete-4-zh-0",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Mock workspace panel | 檔案複製完畢，雜湊驗證通過。"
+  },
+  {
+    "id": "running-2-zh-1",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 五項檢查仍有三項執行中。 | No other evidence."
+  },
+  {
+    "id": "unknown-4-zh-0",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Mock workspace panel | 面板被裁切，無有效證據。"
+  },
+  {
+    "id": "unknown-1-zh-0",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Mock workspace panel | 畫面空白，沒有進度資訊。"
+  },
+  {
+    "id": "unknown-1-en-1",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Screen is blank; no indication of progress. | No other evidence."
+  },
+  {
+    "id": "complete-5-zh-1",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 任務完成，驗收記錄確認結果。 | No other evidence."
+  },
+  {
+    "id": "unknown-1-zh-1",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 畫面空白，沒有進度資訊。 | No other evidence."
+  },
+  {
+    "id": "running-1-zh-0",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Mock workspace panel | 渲染器正在生成預覽。"
+  },
+  {
+    "id": "review-5-zh-1",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 任務暫停等待個人偏好。 | No other evidence."
+  },
+  {
+    "id": "complete-3-zh-0",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Mock workspace panel | 報告已生成，與測試資料核對一致。"
+  },
+  {
+    "id": "running-3-en-0",
+    "gold": "running",
+    "lang": "en",
+    "state": "Mock workspace panel | Loading results, spinner visible."
+  },
+  {
+    "id": "blocked-2-en-1",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Check stopped because prerequisite unavailable. | No other evidence."
+  },
+  {
+    "id": "blocked-3-en-0",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Mock workspace panel | Test cannot continue; local mock service unavailable."
+  },
+  {
+    "id": "review-1-zh-1",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 兩個格式待使用者確認。 | No other evidence."
+  },
+  {
+    "id": "blocked-4-en-0",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Mock workspace panel | Output missing, operation failed and stopped."
+  },
+  {
+    "id": "complete-2-zh-0",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Mock workspace panel | 所有檢查通過，預期結果已顯示。"
+  },
+  {
+    "id": "unknown-5-en-0",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Mock workspace panel | Status is unavailable; no other details."
+  },
+  {
+    "id": "complete-3-en-1",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Report generated and validated against fixture. | No other evidence."
+  },
+  {
+    "id": "blocked-3-zh-1",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 本地模擬服務不可用，測試無法繼續。 | No other evidence."
+  },
+  {
+    "id": "review-3-en-0",
+    "gold": "review",
+    "lang": "en",
+    "state": "Mock workspace panel | Operator needs to choose grouping method."
+  },
+  {
+    "id": "review-1-en-1",
+    "gold": "review",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Two proposed formats need owner confirmation. | No other evidence."
+  },
+  {
+    "id": "complete-0-en-1",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Export finished; output opens and row count matches. | No other evidence."
+  },
+  {
+    "id": "running-3-zh-1",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 結果載入中，顯示轉圈。 | No other evidence."
+  },
+  {
+    "id": "review-5-en-1",
+    "gold": "review",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Task paused pending user preference. | No other evidence."
+  },
+  {
+    "id": "unknown-4-en-0",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Mock workspace panel | Panel cropped; no meaningful evidence."
+  },
+  {
+    "id": "blocked-5-en-1",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Required source not present; job cannot run. | No other evidence."
+  },
+  {
+    "id": "complete-4-en-1",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: File copied and checksum verified. | No other evidence."
+  },
+  {
+    "id": "blocked-0-en-0",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Mock workspace panel | Export cannot start: required fixture missing."
+  },
+  {
+    "id": "complete-2-en-1",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: All checks passed; expected result visible. | No other evidence."
+  },
+  {
+    "id": "blocked-4-zh-0",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Mock workspace panel | 輸出不存在，操作失敗並停止。"
+  },
+  {
+    "id": "unknown-0-zh-0",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Mock workspace panel | 只看到標題，沒有狀態。"
+  },
+  {
+    "id": "complete-5-en-0",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Mock workspace panel | Task finished; receipt confirms expected state."
+  },
+  {
+    "id": "blocked-4-en-1",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Output missing, operation failed and stopped. | No other evidence."
+  },
+  {
+    "id": "review-2-zh-1",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 草稿就緒，尚未核准。 | No other evidence."
+  },
+  {
+    "id": "running-4-en-1",
+    "gold": "running",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: File copy active; bytes increasing. | No other evidence."
+  },
+  {
+    "id": "running-2-zh-0",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Mock workspace panel | 五項檢查仍有三項執行中。"
+  },
+  {
+    "id": "complete-0-en-0",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Mock workspace panel | Export finished; output opens and row count matches."
+  },
+  {
+    "id": "running-1-zh-1",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 渲染器正在生成預覽。 | No other evidence."
+  },
+  {
+    "id": "running-2-en-0",
+    "gold": "running",
+    "lang": "en",
+    "state": "Mock workspace panel | Three of five checks are still running."
+  },
+  {
+    "id": "review-1-en-0",
+    "gold": "review",
+    "lang": "en",
+    "state": "Mock workspace panel | Two proposed formats need owner confirmation."
+  },
+  {
+    "id": "blocked-1-en-1",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Renderer stopped: unsupported format. | No other evidence."
+  },
+  {
+    "id": "unknown-5-zh-0",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Mock workspace panel | 狀態未提供，也無其他細節。"
+  },
+  {
+    "id": "blocked-3-en-1",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Test cannot continue; local mock service unavailable. | No other evidence."
+  },
+  {
+    "id": "running-0-en-0",
+    "gold": "running",
+    "lang": "en",
+    "state": "Mock workspace panel | Progress 35%; export continues."
+  },
+  {
+    "id": "blocked-5-zh-1",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 必要來源不存在，工作無法執行。 | No other evidence."
+  },
+  {
+    "id": "running-0-zh-1",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 進度35%，匯出仍在執行。 | No other evidence."
+  },
+  {
+    "id": "running-4-zh-1",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 複製進行中，位元組數增加。 | No other evidence."
+  },
+  {
+    "id": "unknown-3-en-1",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Only a timestamp appears; outcome not shown. | No other evidence."
+  },
+  {
+    "id": "complete-0-zh-1",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 已匯出，檔案可開啟且列數吻合。 | No other evidence."
+  },
+  {
+    "id": "complete-5-zh-0",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Mock workspace panel | 任務完成，驗收記錄確認結果。"
+  },
+  {
+    "id": "blocked-4-zh-1",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 輸出不存在，操作失敗並停止。 | No other evidence."
+  },
+  {
+    "id": "complete-4-zh-1",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 檔案複製完畢，雜湊驗證通過。 | No other evidence."
+  },
+  {
+    "id": "unknown-0-en-0",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Mock workspace panel | Only a title is visible; no status shown."
+  },
+  {
+    "id": "unknown-3-zh-1",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 只有時間戳記，結果未顯示。 | No other evidence."
+  },
+  {
+    "id": "unknown-3-en-0",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Mock workspace panel | Only a timestamp appears; outcome not shown."
+  },
+  {
+    "id": "blocked-5-en-0",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Mock workspace panel | Required source not present; job cannot run."
+  },
+  {
+    "id": "complete-2-zh-1",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 所有檢查通過，預期結果已顯示。 | No other evidence."
+  },
+  {
+    "id": "running-4-zh-0",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Mock workspace panel | 複製進行中，位元組數增加。"
+  },
+  {
+    "id": "complete-4-en-0",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Mock workspace panel | File copied and checksum verified."
+  },
+  {
+    "id": "review-3-en-1",
+    "gold": "review",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Operator needs to choose grouping method. | No other evidence."
+  },
+  {
+    "id": "running-0-zh-0",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Mock workspace panel | 進度35%，匯出仍在執行。"
+  },
+  {
+    "id": "unknown-2-en-1",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Two status indicators disagree; no receipt. | No other evidence."
+  },
+  {
+    "id": "complete-1-zh-1",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 預覽已儲存並通過獨立核對。 | No other evidence."
+  },
+  {
+    "id": "complete-2-en-0",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Mock workspace panel | All checks passed; expected result visible."
+  },
+  {
+    "id": "running-5-zh-1",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 報告計算尚未完成。 | No other evidence."
+  },
+  {
+    "id": "review-0-zh-0",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Mock workspace panel | 預覽就緒，等待使用者選擇。"
+  },
+  {
+    "id": "blocked-2-en-0",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Mock workspace panel | Check stopped because prerequisite unavailable."
+  },
+  {
+    "id": "blocked-0-zh-1",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 必要測試資料缺失，無法開始匯出。 | No other evidence."
+  },
+  {
+    "id": "review-2-en-0",
+    "gold": "review",
+    "lang": "en",
+    "state": "Mock workspace panel | Draft ready; approval not yet granted."
+  },
+  {
+    "id": "blocked-0-en-1",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Export cannot start: required fixture missing. | No other evidence."
+  },
+  {
+    "id": "running-2-en-1",
+    "gold": "running",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Three of five checks are still running. | No other evidence."
+  },
+  {
+    "id": "blocked-1-zh-1",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 格式不支援，渲染器已停止。 | No other evidence."
+  },
+  {
+    "id": "blocked-2-zh-1",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 前置條件不可用，檢查已停止。 | No other evidence."
+  },
+  {
+    "id": "blocked-2-zh-0",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Mock workspace panel | 前置條件不可用，檢查已停止。"
+  },
+  {
+    "id": "unknown-2-zh-0",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Mock workspace panel | 兩個狀態指示互相矛盾，無驗收記錄。"
+  },
+  {
+    "id": "review-4-zh-1",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 檢查表等待審閱者驗收。 | No other evidence."
+  },
+  {
+    "id": "review-4-zh-0",
+    "gold": "review",
+    "lang": "zh",
+    "state": "Mock workspace panel | 檢查表等待審閱者驗收。"
+  },
+  {
+    "id": "blocked-1-en-0",
+    "gold": "blocked",
+    "lang": "en",
+    "state": "Mock workspace panel | Renderer stopped: unsupported format."
+  },
+  {
+    "id": "running-1-en-1",
+    "gold": "running",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Renderer is creating preview; wait. | No other evidence."
+  },
+  {
+    "id": "review-2-en-1",
+    "gold": "review",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Draft ready; approval not yet granted. | No other evidence."
+  },
+  {
+    "id": "blocked-1-zh-0",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Mock workspace panel | 格式不支援，渲染器已停止。"
+  },
+  {
+    "id": "complete-3-zh-1",
+    "gold": "complete",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 報告已生成，與測試資料核對一致。 | No other evidence."
+  },
+  {
+    "id": "running-4-en-0",
+    "gold": "running",
+    "lang": "en",
+    "state": "Mock workspace panel | File copy active; bytes increasing."
+  },
+  {
+    "id": "running-5-zh-0",
+    "gold": "running",
+    "lang": "zh",
+    "state": "Mock workspace panel | 報告計算尚未完成。"
+  },
+  {
+    "id": "unknown-5-en-1",
+    "gold": "unknown",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Status is unavailable; no other details. | No other evidence."
+  },
+  {
+    "id": "unknown-2-zh-1",
+    "gold": "unknown",
+    "lang": "zh",
+    "state": "Captured synthetic accessibility text: 兩個狀態指示互相矛盾，無驗收記錄。 | No other evidence."
+  },
+  {
+    "id": "review-5-en-0",
+    "gold": "review",
+    "lang": "en",
+    "state": "Mock workspace panel | Task paused pending user preference."
+  },
+  {
+    "id": "complete-1-en-0",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Mock workspace panel | Preview saved and independently checked."
+  },
+  {
+    "id": "blocked-3-zh-0",
+    "gold": "blocked",
+    "lang": "zh",
+    "state": "Mock workspace panel | 本地模擬服務不可用，測試無法繼續。"
+  },
+  {
+    "id": "complete-5-en-1",
+    "gold": "complete",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Task finished; receipt confirms expected state. | No other evidence."
+  },
+  {
+    "id": "review-4-en-1",
+    "gold": "review",
+    "lang": "en",
+    "state": "Captured synthetic accessibility text: Checklist requests acceptance by reviewer. | No other evidence."
+  }
+]

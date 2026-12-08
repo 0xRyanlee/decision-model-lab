@@ -1,0 +1,1212 @@
+[
+  [
+    {
+      "id": "review-3-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.08434556999392354,
+        "running": 0.03936090622188497,
+        "review": 0.2610169026651431,
+        "blocked": 0.07273275995830365,
+        "unknown": 0.5425438611607448
+      },
+      "confidence": 0.428179826450931,
+      "usage": {
+        "input_tokens": 82,
+        "output_tokens": 0
+      },
+      "ms": 213.50049995817244
+    },
+    {
+      "id": "review-5-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.07998966361646344,
+        "running": 0.1031904839410427,
+        "review": 0.19644362911085947,
+        "blocked": 0.09737344077290395,
+        "unknown": 0.5230027825587305
+      },
+      "confidence": 0.403753478198413,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 106.1317499843426
+    },
+    {
+      "id": "unknown-0-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Only a title is visible; no status shown. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03887905419019352,
+        "running": 0.04314306013466083,
+        "review": 0.17740434976972697,
+        "blocked": 0.06079724367606586,
+        "unknown": 0.6797762922293529
+      },
+      "confidence": 0.599720365286691,
+      "usage": {
+        "input_tokens": 83,
+        "output_tokens": 0
+      },
+      "ms": 220.7068749703467
+    },
+    {
+      "id": "running-5-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Report computation has not finished.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.048946942395621154,
+        "running": 0.517724889918498,
+        "review": 0.09548400289797317,
+        "blocked": 0.10932721880199484,
+        "unknown": 0.22851694598591307
+      },
+      "confidence": 0.39715611239812243,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 221.01774998009205
+    },
+    {
+      "id": "unknown-1-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Screen is blank; no indication of progress.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.023409416137953498,
+        "running": 0.3350277399478043,
+        "review": 0.12131860603638153,
+        "blocked": 0.10292610757565594,
+        "unknown": 0.4173181303022047
+      },
+      "confidence": 0.2716476628777559,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 0
+      },
+      "ms": 215.36087500862777
+    },
+    {
+      "id": "complete-0-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6618661231422955,
+        "running": 0.03197734207755441,
+        "review": 0.07741560957410024,
+        "blocked": 0.027831343568952414,
+        "unknown": 0.20090958163709746
+      },
+      "confidence": 0.5773326539278694,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 214.3433329765685
+    },
+    {
+      "id": "review-0-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview ready; awaiting owner selection. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.10495660905618213,
+        "running": 0.31763559581534234,
+        "review": 0.16405651082429618,
+        "blocked": 0.03511677825911978,
+        "unknown": 0.3782345060450595
+      },
+      "confidence": 0.22279313255632432,
+      "usage": {
+        "input_tokens": 80,
+        "output_tokens": 0
+      },
+      "ms": 223.29758299747482
+    },
+    {
+      "id": "running-3-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Loading results, spinner visible. | No other evidence.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.05725447078364265,
+        "running": 0.465441945356891,
+        "review": 0.0989315078159822,
+        "blocked": 0.06113548378099642,
+        "unknown": 0.3172365922624878
+      },
+      "confidence": 0.3318024316961137,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 223.492749966681
+    },
+    {
+      "id": "complete-1-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview saved and independently checked. | No other evidence.",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.4846063227415291,
+        "running": 0.0442418179355993,
+        "review": 0.09737543164155568,
+        "blocked": 0.03055862841656017,
+        "unknown": 0.3432177992647558
+      },
+      "confidence": 0.3557579034269113,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 217.5744169508107
+    },
+    {
+      "id": "complete-1-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7165467074991901,
+        "running": 0.03595035427237428,
+        "review": 0.06856675089332437,
+        "blocked": 0.019757515686862535,
+        "unknown": 0.15917867164824875
+      },
+      "confidence": 0.6456833843739875,
+      "usage": {
+        "input_tokens": 77,
+        "output_tokens": 0
+      },
+      "ms": 224.20024999883026
+    },
+    {
+      "id": "unknown-2-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Two status indicators disagree; no receipt.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04242445872769364,
+        "running": 0.06361392848657568,
+        "review": 0.18543038872099254,
+        "blocked": 0.09362455518495144,
+        "unknown": 0.6149066688797867
+      },
+      "confidence": 0.5186333360997334,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 0
+      },
+      "ms": 224.01795798214152
+    },
+    {
+      "id": "review-0-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Preview ready; awaiting owner selection.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.08527497671358811,
+        "running": 0.4186977749775562,
+        "review": 0.12561105192790992,
+        "blocked": 0.05261690026494535,
+        "unknown": 0.3177992961160004
+      },
+      "confidence": 0.2733722187219452,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 221.84095799457282
+    }
+  ],
+  [
+    {
+      "id": "review-3-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.08434556999392354,
+        "running": 0.03936090622188497,
+        "review": 0.2610169026651431,
+        "blocked": 0.07273275995830365,
+        "unknown": 0.5425438611607448
+      },
+      "confidence": 0.428179826450931,
+      "usage": {
+        "input_tokens": 82,
+        "output_tokens": 0
+      },
+      "ms": 117.59129201527685
+    },
+    {
+      "id": "review-5-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.07998966361646344,
+        "running": 0.1031904839410427,
+        "review": 0.19644362911085947,
+        "blocked": 0.09737344077290395,
+        "unknown": 0.5230027825587305
+      },
+      "confidence": 0.403753478198413,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 228.8001659908332
+    },
+    {
+      "id": "unknown-0-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Only a title is visible; no status shown. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03887905419019352,
+        "running": 0.04314306013466083,
+        "review": 0.17740434976972697,
+        "blocked": 0.06079724367606586,
+        "unknown": 0.6797762922293529
+      },
+      "confidence": 0.599720365286691,
+      "usage": {
+        "input_tokens": 83,
+        "output_tokens": 0
+      },
+      "ms": 221.07904101721942
+    },
+    {
+      "id": "running-5-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Report computation has not finished.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.048946942395621154,
+        "running": 0.517724889918498,
+        "review": 0.09548400289797317,
+        "blocked": 0.10932721880199484,
+        "unknown": 0.22851694598591307
+      },
+      "confidence": 0.39715611239812243,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 221.779458981473
+    },
+    {
+      "id": "unknown-1-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Screen is blank; no indication of progress.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.023409416137953498,
+        "running": 0.3350277399478043,
+        "review": 0.12131860603638153,
+        "blocked": 0.10292610757565594,
+        "unknown": 0.4173181303022047
+      },
+      "confidence": 0.2716476628777559,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 0
+      },
+      "ms": 220.3422500169836
+    },
+    {
+      "id": "complete-0-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6618661231422955,
+        "running": 0.03197734207755441,
+        "review": 0.07741560957410024,
+        "blocked": 0.027831343568952414,
+        "unknown": 0.20090958163709746
+      },
+      "confidence": 0.5773326539278694,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 214.7841249825433
+    },
+    {
+      "id": "review-0-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview ready; awaiting owner selection. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.10495660905618213,
+        "running": 0.31763559581534234,
+        "review": 0.16405651082429618,
+        "blocked": 0.03511677825911978,
+        "unknown": 0.3782345060450595
+      },
+      "confidence": 0.22279313255632432,
+      "usage": {
+        "input_tokens": 80,
+        "output_tokens": 0
+      },
+      "ms": 226.3884170097299
+    },
+    {
+      "id": "running-3-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Loading results, spinner visible. | No other evidence.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.05725447078364265,
+        "running": 0.465441945356891,
+        "review": 0.0989315078159822,
+        "blocked": 0.06113548378099642,
+        "unknown": 0.3172365922624878
+      },
+      "confidence": 0.3318024316961137,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 227.25979099050164
+    },
+    {
+      "id": "complete-1-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview saved and independently checked. | No other evidence.",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.4846063227415291,
+        "running": 0.0442418179355993,
+        "review": 0.09737543164155568,
+        "blocked": 0.03055862841656017,
+        "unknown": 0.3432177992647558
+      },
+      "confidence": 0.3557579034269113,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 218.15516601782292
+    },
+    {
+      "id": "complete-1-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7165467074991901,
+        "running": 0.03595035427237428,
+        "review": 0.06856675089332437,
+        "blocked": 0.019757515686862535,
+        "unknown": 0.15917867164824875
+      },
+      "confidence": 0.6456833843739875,
+      "usage": {
+        "input_tokens": 77,
+        "output_tokens": 0
+      },
+      "ms": 223.28316600760445
+    },
+    {
+      "id": "unknown-2-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Two status indicators disagree; no receipt.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04242445872769364,
+        "running": 0.06361392848657568,
+        "review": 0.18543038872099254,
+        "blocked": 0.09362455518495144,
+        "unknown": 0.6149066688797867
+      },
+      "confidence": 0.5186333360997334,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 0
+      },
+      "ms": 213.3410419919528
+    },
+    {
+      "id": "review-0-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Preview ready; awaiting owner selection.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.08527497671358811,
+        "running": 0.4186977749775562,
+        "review": 0.12561105192790992,
+        "blocked": 0.05261690026494535,
+        "unknown": 0.3177992961160004
+      },
+      "confidence": 0.2733722187219452,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 211.34595898911357
+    }
+  ],
+  [
+    {
+      "id": "review-3-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.08434556999392354,
+        "running": 0.03936090622188497,
+        "review": 0.2610169026651431,
+        "blocked": 0.07273275995830365,
+        "unknown": 0.5425438611607448
+      },
+      "confidence": 0.428179826450931,
+      "usage": {
+        "input_tokens": 82,
+        "output_tokens": 0
+      },
+      "ms": 215.06041701650247
+    },
+    {
+      "id": "review-5-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.07998966361646344,
+        "running": 0.1031904839410427,
+        "review": 0.19644362911085947,
+        "blocked": 0.09737344077290395,
+        "unknown": 0.5230027825587305
+      },
+      "confidence": 0.403753478198413,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 102.56220900919288
+    },
+    {
+      "id": "unknown-0-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Only a title is visible; no status shown. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03887905419019352,
+        "running": 0.04314306013466083,
+        "review": 0.17740434976972697,
+        "blocked": 0.06079724367606586,
+        "unknown": 0.6797762922293529
+      },
+      "confidence": 0.599720365286691,
+      "usage": {
+        "input_tokens": 83,
+        "output_tokens": 0
+      },
+      "ms": 228.7152080098167
+    },
+    {
+      "id": "running-5-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Report computation has not finished.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.048946942395621154,
+        "running": 0.517724889918498,
+        "review": 0.09548400289797317,
+        "blocked": 0.10932721880199484,
+        "unknown": 0.22851694598591307
+      },
+      "confidence": 0.39715611239812243,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 225.52279202500358
+    },
+    {
+      "id": "unknown-1-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Screen is blank; no indication of progress.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.023409416137953498,
+        "running": 0.3350277399478043,
+        "review": 0.12131860603638153,
+        "blocked": 0.10292610757565594,
+        "unknown": 0.4173181303022047
+      },
+      "confidence": 0.2716476628777559,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 0
+      },
+      "ms": 213.19583401782438
+    },
+    {
+      "id": "complete-0-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6618661231422955,
+        "running": 0.03197734207755441,
+        "review": 0.07741560957410024,
+        "blocked": 0.027831343568952414,
+        "unknown": 0.20090958163709746
+      },
+      "confidence": 0.5773326539278694,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 211.08095900854096
+    },
+    {
+      "id": "review-0-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview ready; awaiting owner selection. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.10495660905618213,
+        "running": 0.31763559581534234,
+        "review": 0.16405651082429618,
+        "blocked": 0.03511677825911978,
+        "unknown": 0.3782345060450595
+      },
+      "confidence": 0.22279313255632432,
+      "usage": {
+        "input_tokens": 80,
+        "output_tokens": 0
+      },
+      "ms": 220.0980830239132
+    },
+    {
+      "id": "running-3-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Loading results, spinner visible. | No other evidence.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.05725447078364265,
+        "running": 0.465441945356891,
+        "review": 0.0989315078159822,
+        "blocked": 0.06113548378099642,
+        "unknown": 0.3172365922624878
+      },
+      "confidence": 0.3318024316961137,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 227.03612496843562
+    },
+    {
+      "id": "complete-1-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview saved and independently checked. | No other evidence.",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.4846063227415291,
+        "running": 0.0442418179355993,
+        "review": 0.09737543164155568,
+        "blocked": 0.03055862841656017,
+        "unknown": 0.3432177992647558
+      },
+      "confidence": 0.3557579034269113,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 217.41191705223173
+    },
+    {
+      "id": "complete-1-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7165467074991901,
+        "running": 0.03595035427237428,
+        "review": 0.06856675089332437,
+        "blocked": 0.019757515686862535,
+        "unknown": 0.15917867164824875
+      },
+      "confidence": 0.6456833843739875,
+      "usage": {
+        "input_tokens": 77,
+        "output_tokens": 0
+      },
+      "ms": 211.52058301959187
+    },
+    {
+      "id": "unknown-2-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Two status indicators disagree; no receipt.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04242445872769364,
+        "running": 0.06361392848657568,
+        "review": 0.18543038872099254,
+        "blocked": 0.09362455518495144,
+        "unknown": 0.6149066688797867
+      },
+      "confidence": 0.5186333360997334,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 0
+      },
+      "ms": 216.19149995967746
+    },
+    {
+      "id": "review-0-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Preview ready; awaiting owner selection.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.08527497671358811,
+        "running": 0.4186977749775562,
+        "review": 0.12561105192790992,
+        "blocked": 0.05261690026494535,
+        "unknown": 0.3177992961160004
+      },
+      "confidence": 0.2733722187219452,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 217.35599997919053
+    }
+  ],
+  [
+    {
+      "id": "review-3-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.08434556999392354,
+        "running": 0.03936090622188497,
+        "review": 0.2610169026651431,
+        "blocked": 0.07273275995830365,
+        "unknown": 0.5425438611607448
+      },
+      "confidence": 0.428179826450931,
+      "usage": {
+        "input_tokens": 82,
+        "output_tokens": 0
+      },
+      "ms": 216.91774995997548
+    },
+    {
+      "id": "review-5-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.07998966361646344,
+        "running": 0.1031904839410427,
+        "review": 0.19644362911085947,
+        "blocked": 0.09737344077290395,
+        "unknown": 0.5230027825587305
+      },
+      "confidence": 0.403753478198413,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 103.12791599426419
+    },
+    {
+      "id": "unknown-0-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Only a title is visible; no status shown. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03887905419019352,
+        "running": 0.04314306013466083,
+        "review": 0.17740434976972697,
+        "blocked": 0.06079724367606586,
+        "unknown": 0.6797762922293529
+      },
+      "confidence": 0.599720365286691,
+      "usage": {
+        "input_tokens": 83,
+        "output_tokens": 0
+      },
+      "ms": 225.0599160324782
+    },
+    {
+      "id": "running-5-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Report computation has not finished.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.048946942395621154,
+        "running": 0.517724889918498,
+        "review": 0.09548400289797317,
+        "blocked": 0.10932721880199484,
+        "unknown": 0.22851694598591307
+      },
+      "confidence": 0.39715611239812243,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 222.1425420138985
+    },
+    {
+      "id": "unknown-1-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Screen is blank; no indication of progress.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.023409416137953498,
+        "running": 0.3350277399478043,
+        "review": 0.12131860603638153,
+        "blocked": 0.10292610757565594,
+        "unknown": 0.4173181303022047
+      },
+      "confidence": 0.2716476628777559,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 0
+      },
+      "ms": 216.27145796082914
+    },
+    {
+      "id": "complete-0-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6618661231422955,
+        "running": 0.03197734207755441,
+        "review": 0.07741560957410024,
+        "blocked": 0.027831343568952414,
+        "unknown": 0.20090958163709746
+      },
+      "confidence": 0.5773326539278694,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 216.8882089899853
+    },
+    {
+      "id": "review-0-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview ready; awaiting owner selection. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.10495660905618213,
+        "running": 0.31763559581534234,
+        "review": 0.16405651082429618,
+        "blocked": 0.03511677825911978,
+        "unknown": 0.3782345060450595
+      },
+      "confidence": 0.22279313255632432,
+      "usage": {
+        "input_tokens": 80,
+        "output_tokens": 0
+      },
+      "ms": 224.60516699356958
+    },
+    {
+      "id": "running-3-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Loading results, spinner visible. | No other evidence.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.05725447078364265,
+        "running": 0.465441945356891,
+        "review": 0.0989315078159822,
+        "blocked": 0.06113548378099642,
+        "unknown": 0.3172365922624878
+      },
+      "confidence": 0.3318024316961137,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 226.76970798056573
+    },
+    {
+      "id": "complete-1-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview saved and independently checked. | No other evidence.",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.4846063227415291,
+        "running": 0.0442418179355993,
+        "review": 0.09737543164155568,
+        "blocked": 0.03055862841656017,
+        "unknown": 0.3432177992647558
+      },
+      "confidence": 0.3557579034269113,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 217.89516595890746
+    },
+    {
+      "id": "complete-1-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7165467074991901,
+        "running": 0.03595035427237428,
+        "review": 0.06856675089332437,
+        "blocked": 0.019757515686862535,
+        "unknown": 0.15917867164824875
+      },
+      "confidence": 0.6456833843739875,
+      "usage": {
+        "input_tokens": 77,
+        "output_tokens": 0
+      },
+      "ms": 212.80599996680394
+    },
+    {
+      "id": "unknown-2-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Two status indicators disagree; no receipt.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04242445872769364,
+        "running": 0.06361392848657568,
+        "review": 0.18543038872099254,
+        "blocked": 0.09362455518495144,
+        "unknown": 0.6149066688797867
+      },
+      "confidence": 0.5186333360997334,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 0
+      },
+      "ms": 214.41999997477978
+    },
+    {
+      "id": "review-0-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Preview ready; awaiting owner selection.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.08527497671358811,
+        "running": 0.4186977749775562,
+        "review": 0.12561105192790992,
+        "blocked": 0.05261690026494535,
+        "unknown": 0.3177992961160004
+      },
+      "confidence": 0.2733722187219452,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 213.6050839908421
+    }
+  ],
+  [
+    {
+      "id": "review-3-zh-1",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.08434556999392354,
+        "running": 0.03936090622188497,
+        "review": 0.2610169026651431,
+        "blocked": 0.07273275995830365,
+        "unknown": 0.5425438611607448
+      },
+      "confidence": 0.428179826450931,
+      "usage": {
+        "input_tokens": 82,
+        "output_tokens": 0
+      },
+      "ms": 119.02258300688118
+    },
+    {
+      "id": "review-5-zh-0",
+      "gold": "review",
+      "lang": "zh",
+      "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.07998966361646344,
+        "running": 0.1031904839410427,
+        "review": 0.19644362911085947,
+        "blocked": 0.09737344077290395,
+        "unknown": 0.5230027825587305
+      },
+      "confidence": 0.403753478198413,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 228.0520839849487
+    },
+    {
+      "id": "unknown-0-en-1",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Only a title is visible; no status shown. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.03887905419019352,
+        "running": 0.04314306013466083,
+        "review": 0.17740434976972697,
+        "blocked": 0.06079724367606586,
+        "unknown": 0.6797762922293529
+      },
+      "confidence": 0.599720365286691,
+      "usage": {
+        "input_tokens": 83,
+        "output_tokens": 0
+      },
+      "ms": 218.56533299433067
+    },
+    {
+      "id": "running-5-en-0",
+      "gold": "running",
+      "lang": "en",
+      "state": "Mock workspace panel | Report computation has not finished.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.048946942395621154,
+        "running": 0.517724889918498,
+        "review": 0.09548400289797317,
+        "blocked": 0.10932721880199484,
+        "unknown": 0.22851694598591307
+      },
+      "confidence": 0.39715611239812243,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 0
+      },
+      "ms": 216.67270903708413
+    },
+    {
+      "id": "unknown-1-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Screen is blank; no indication of progress.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.023409416137953498,
+        "running": 0.3350277399478043,
+        "review": 0.12131860603638153,
+        "blocked": 0.10292610757565594,
+        "unknown": 0.4173181303022047
+      },
+      "confidence": 0.2716476628777559,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 0
+      },
+      "ms": 214.56616703653708
+    },
+    {
+      "id": "complete-0-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.6618661231422955,
+        "running": 0.03197734207755441,
+        "review": 0.07741560957410024,
+        "blocked": 0.027831343568952414,
+        "unknown": 0.20090958163709746
+      },
+      "confidence": 0.5773326539278694,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 215.7388330087997
+    },
+    {
+      "id": "review-0-en-1",
+      "gold": "review",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview ready; awaiting owner selection. | No other evidence.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.10495660905618213,
+        "running": 0.31763559581534234,
+        "review": 0.16405651082429618,
+        "blocked": 0.03511677825911978,
+        "unknown": 0.3782345060450595
+      },
+      "confidence": 0.22279313255632432,
+      "usage": {
+        "input_tokens": 80,
+        "output_tokens": 0
+      },
+      "ms": 218.89245900092646
+    },
+    {
+      "id": "running-3-en-1",
+      "gold": "running",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Loading results, spinner visible. | No other evidence.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.05725447078364265,
+        "running": 0.465441945356891,
+        "review": 0.0989315078159822,
+        "blocked": 0.06113548378099642,
+        "unknown": 0.3172365922624878
+      },
+      "confidence": 0.3318024316961137,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 218.30512495944276
+    },
+    {
+      "id": "complete-1-en-1",
+      "gold": "complete",
+      "lang": "en",
+      "state": "Captured synthetic accessibility text: Preview saved and independently checked. | No other evidence.",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.4846063227415291,
+        "running": 0.0442418179355993,
+        "review": 0.09737543164155568,
+        "blocked": 0.03055862841656017,
+        "unknown": 0.3432177992647558
+      },
+      "confidence": 0.3557579034269113,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 0
+      },
+      "ms": 214.78424995439127
+    },
+    {
+      "id": "complete-1-zh-0",
+      "gold": "complete",
+      "lang": "zh",
+      "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+      "pred": "complete",
+      "probs": {
+        "complete": 0.7165467074991901,
+        "running": 0.03595035427237428,
+        "review": 0.06856675089332437,
+        "blocked": 0.019757515686862535,
+        "unknown": 0.15917867164824875
+      },
+      "confidence": 0.6456833843739875,
+      "usage": {
+        "input_tokens": 77,
+        "output_tokens": 0
+      },
+      "ms": 210.2362909936346
+    },
+    {
+      "id": "unknown-2-en-0",
+      "gold": "unknown",
+      "lang": "en",
+      "state": "Mock workspace panel | Two status indicators disagree; no receipt.",
+      "pred": "unknown",
+      "probs": {
+        "complete": 0.04242445872769364,
+        "running": 0.06361392848657568,
+        "review": 0.18543038872099254,
+        "blocked": 0.09362455518495144,
+        "unknown": 0.6149066688797867
+      },
+      "confidence": 0.5186333360997334,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 0
+      },
+      "ms": 215.22358304355294
+    },
+    {
+      "id": "review-0-en-0",
+      "gold": "review",
+      "lang": "en",
+      "state": "Mock workspace panel | Preview ready; awaiting owner selection.",
+      "pred": "running",
+      "probs": {
+        "complete": 0.08527497671358811,
+        "running": 0.4186977749775562,
+        "review": 0.12561105192790992,
+        "blocked": 0.05261690026494535,
+        "unknown": 0.3177992961160004
+      },
+      "confidence": 0.2733722187219452,
+      "usage": {
+        "input_tokens": 73,
+        "output_tokens": 0
+      },
+      "ms": 222.9643749888055
+    }
+  ]
+]
