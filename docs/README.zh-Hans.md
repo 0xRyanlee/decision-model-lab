@@ -18,3 +18,5 @@
 歡迎共創：[貢獻指南](../CONTRIBUTING.md) · [Issue](https://github.com/0xRyanlee/decision-model-lab/issues/new/choose) · [候選模型](candidate-models.md)
 
 [Related work / 相關研究與策略](related-work.md)
+
+[Kev 與兩個 Laya 版本三輪對照](model-comparison-r1b.md)

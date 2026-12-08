@@ -1,0 +1,3064 @@
+{
+  "model": "laya-multilingual-zh-prompt",
+  "cold_load_seconds": 1.0092831660294905,
+  "maxrss_bytes": 1083719680,
+  "runs": [
+    {
+      "round": 1,
+      "summary": {
+        "n": 60,
+        "valid": 60,
+        "correct": 21,
+        "p50_ms": 19.87312501296401,
+        "p95_ms": 24.34529096353799,
+        "max_ms": 124.21362497843802,
+        "by_lang": {
+          "en": {
+            "n": 0,
+            "correct": 0
+          },
+          "zh": {
+            "n": 60,
+            "correct": 21
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 12,
+            "correct": 2
+          },
+          "running": {
+            "n": 12,
+            "correct": 1
+          },
+          "review": {
+            "n": 12,
+            "correct": 0
+          },
+          "blocked": {
+            "n": 12,
+            "correct": 9
+          },
+          "unknown": {
+            "n": 12,
+            "correct": 9
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 45,
+            "errors": 30
+          },
+          "0.7": {
+            "accepted": 13,
+            "errors": 6
+          },
+          "0.9": {
+            "accepted": 1,
+            "errors": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "blocked-2-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 前置條件不可用，檢查已停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0121,
+            "running": 0.0506,
+            "review": 0.0064,
+            "blocked": 0.8116,
+            "unknown": 0.1193
+          },
+          "confidence": 0.59,
+          "ms": 51.53062503086403
+        },
+        {
+          "id": "complete-4-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 檔案複製完畢，雜湊驗證通過。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1857,
+            "running": 0.245,
+            "review": 0.0134,
+            "blocked": 0.2589,
+            "unknown": 0.2971
+          },
+          "confidence": 0.1144,
+          "ms": 15.101958008017391
+        },
+        {
+          "id": "blocked-3-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 本地模擬服務不可用，測試無法繼續。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0105,
+            "running": 0.08,
+            "review": 0.0102,
+            "blocked": 0.7742,
+            "unknown": 0.1251
+          },
+          "confidence": 0.5309,
+          "ms": 22.271000023465604
+        },
+        {
+          "id": "blocked-2-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 前置條件不可用，檢查已停止。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.043,
+            "running": 0.1264,
+            "review": 0.0146,
+            "blocked": 0.7146,
+            "unknown": 0.1014
+          },
+          "confidence": 0.4218,
+          "ms": 20.100500027183443
+        },
+        {
+          "id": "unknown-5-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 狀態未提供，也無其他細節。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0515,
+            "running": 0.1137,
+            "review": 0.0261,
+            "blocked": 0.1173,
+            "unknown": 0.6915
+          },
+          "confidence": 0.3778,
+          "ms": 18.905417004134506
+        },
+        {
+          "id": "complete-4-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 檔案複製完畢，雜湊驗證通過。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0153,
+            "running": 0.0514,
+            "review": 0.0084,
+            "blocked": 0.7281,
+            "unknown": 0.1969
+          },
+          "confidence": 0.4983,
+          "ms": 17.959541000891477
+        },
+        {
+          "id": "unknown-0-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 只看到標題，沒有狀態。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0843,
+            "running": 0.1622,
+            "review": 0.0282,
+            "blocked": 0.2975,
+            "unknown": 0.4277
+          },
+          "confidence": 0.1747,
+          "ms": 124.21362497843802
+        },
+        {
+          "id": "review-3-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 操作者須選擇分組方式。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0407,
+            "running": 0.1859,
+            "review": 0.0147,
+            "blocked": 0.1386,
+            "unknown": 0.62
+          },
+          "confidence": 0.3318,
+          "ms": 19.040040962863714
+        },
+        {
+          "id": "unknown-4-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 面板被裁切，無有效證據。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0074,
+            "running": 0.0259,
+            "review": 0.0027,
+            "blocked": 0.8633,
+            "unknown": 0.1007
+          },
+          "confidence": 0.6861,
+          "ms": 22.230250004213303
+        },
+        {
+          "id": "blocked-0-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 必要測試資料缺失，無法開始匯出。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0194,
+            "running": 0.0654,
+            "review": 0.0154,
+            "blocked": 0.3681,
+            "unknown": 0.5317
+          },
+          "confidence": 0.3644,
+          "ms": 18.381208006758243
+        },
+        {
+          "id": "complete-5-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 任務完成，驗收記錄確認結果。 | No other evidence.",
+          "pred": "complete",
+          "probs": {
+            "complete": 0.3957,
+            "running": 0.299,
+            "review": 0.0212,
+            "blocked": 0.0823,
+            "unknown": 0.2018
+          },
+          "confidence": 0.1685,
+          "ms": 19.204207987058908
+        },
+        {
+          "id": "review-1-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 兩個格式待使用者確認。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0374,
+            "running": 0.0753,
+            "review": 0.0647,
+            "blocked": 0.2304,
+            "unknown": 0.5922
+          },
+          "confidence": 0.2897,
+          "ms": 18.383249989710748
+        },
+        {
+          "id": "review-4-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 檢查表等待審閱者驗收。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0382,
+            "running": 0.1287,
+            "review": 0.0453,
+            "blocked": 0.3365,
+            "unknown": 0.4514
+          },
+          "confidence": 0.2208,
+          "ms": 21.96958294371143
+        },
+        {
+          "id": "unknown-3-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 只有時間戳記，結果未顯示。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0199,
+            "running": 0.0875,
+            "review": 0.0069,
+            "blocked": 0.3721,
+            "unknown": 0.5137
+          },
+          "confidence": 0.3566,
+          "ms": 21.143290970940143
+        },
+        {
+          "id": "running-0-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 進度35%，匯出仍在執行。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0193,
+            "running": 0.1187,
+            "review": 0.012,
+            "blocked": 0.5833,
+            "unknown": 0.2666
+          },
+          "confidence": 0.3481,
+          "ms": 17.60004198877141
+        },
+        {
+          "id": "running-0-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 進度35%，匯出仍在執行。 | No other evidence.",
+          "pred": "running",
+          "probs": {
+            "complete": 0.1848,
+            "running": 0.343,
+            "review": 0.0219,
+            "blocked": 0.122,
+            "unknown": 0.3284
+          },
+          "confidence": 0.1395,
+          "ms": 19.976832962129265
+        },
+        {
+          "id": "blocked-3-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 本地模擬服務不可用，測試無法繼續。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0134,
+            "running": 0.0394,
+            "review": 0.0028,
+            "blocked": 0.9155,
+            "unknown": 0.0289
+          },
+          "confidence": 0.7609,
+          "ms": 19.088540982920676
+        },
+        {
+          "id": "review-3-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0491,
+            "running": 0.1371,
+            "review": 0.0198,
+            "blocked": 0.1792,
+            "unknown": 0.6148
+          },
+          "confidence": 0.3132,
+          "ms": 17.9117500083521
+        },
+        {
+          "id": "unknown-4-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 面板被裁切，無有效證據。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0231,
+            "running": 0.0772,
+            "review": 0.0134,
+            "blocked": 0.6712,
+            "unknown": 0.2151
+          },
+          "confidence": 0.4155,
+          "ms": 18.685750022996217
+        },
+        {
+          "id": "review-5-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0128,
+            "running": 0.0334,
+            "review": 0.0117,
+            "blocked": 0.6411,
+            "unknown": 0.3011
+          },
+          "confidence": 0.4609,
+          "ms": 22.028042003512383
+        },
+        {
+          "id": "running-2-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 五項檢查仍有三項執行中。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0137,
+            "running": 0.1116,
+            "review": 0.0078,
+            "blocked": 0.7373,
+            "unknown": 0.1295
+          },
+          "confidence": 0.4838,
+          "ms": 17.667624983005226
+        },
+        {
+          "id": "running-1-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 渲染器正在生成預覽。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0251,
+            "running": 0.2623,
+            "review": 0.0147,
+            "blocked": 0.1523,
+            "unknown": 0.5456
+          },
+          "confidence": 0.3024,
+          "ms": 22.338583949021995
+        },
+        {
+          "id": "unknown-1-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 畫面空白，沒有進度資訊。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0267,
+            "running": 0.0731,
+            "review": 0.0067,
+            "blocked": 0.3494,
+            "unknown": 0.5441
+          },
+          "confidence": 0.3662,
+          "ms": 19.492416991852224
+        },
+        {
+          "id": "complete-0-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 已匯出，檔案可開啟且列數吻合。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1403,
+            "running": 0.0783,
+            "review": 0.0141,
+            "blocked": 0.259,
+            "unknown": 0.5082
+          },
+          "confidence": 0.2363,
+          "ms": 18.076583044603467
+        },
+        {
+          "id": "review-0-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 預覽就緒，等待使用者選擇。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0551,
+            "running": 0.2021,
+            "review": 0.0271,
+            "blocked": 0.2889,
+            "unknown": 0.4268
+          },
+          "confidence": 0.1905,
+          "ms": 18.403374997433275
+        },
+        {
+          "id": "running-3-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 結果載入中，顯示轉圈。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1172,
+            "running": 0.1887,
+            "review": 0.028,
+            "blocked": 0.1592,
+            "unknown": 0.507
+          },
+          "confidence": 0.1905,
+          "ms": 23.166375001892447
+        },
+        {
+          "id": "unknown-0-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 只看到標題，沒有狀態。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0167,
+            "running": 0.0795,
+            "review": 0.0105,
+            "blocked": 0.4313,
+            "unknown": 0.462
+          },
+          "confidence": 0.3557,
+          "ms": 17.094750015530735
+        },
+        {
+          "id": "complete-3-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 報告已生成，與測試資料核對一致。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1137,
+            "running": 0.0888,
+            "review": 0.0608,
+            "blocked": 0.1922,
+            "unknown": 0.5445
+          },
+          "confidence": 0.2043,
+          "ms": 24.34529096353799
+        },
+        {
+          "id": "unknown-2-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 兩個狀態指示互相矛盾，無驗收記錄。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.036,
+            "running": 0.1006,
+            "review": 0.017,
+            "blocked": 0.2629,
+            "unknown": 0.5836
+          },
+          "confidence": 0.3257,
+          "ms": 19.97800002573058
+        },
+        {
+          "id": "review-5-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 任務暫停等待個人偏好。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0511,
+            "running": 0.1621,
+            "review": 0.0205,
+            "blocked": 0.3481,
+            "unknown": 0.4182
+          },
+          "confidence": 0.2181,
+          "ms": 19.182957999873906
+        },
+        {
+          "id": "blocked-1-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 格式不支援，渲染器已停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0254,
+            "running": 0.1295,
+            "review": 0.0144,
+            "blocked": 0.5479,
+            "unknown": 0.2829
+          },
+          "confidence": 0.313,
+          "ms": 21.95316698634997
+        },
+        {
+          "id": "review-2-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 草稿就緒，尚未核准。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0219,
+            "running": 0.1133,
+            "review": 0.0201,
+            "blocked": 0.3344,
+            "unknown": 0.5103
+          },
+          "confidence": 0.3049,
+          "ms": 19.14754102472216
+        },
+        {
+          "id": "running-3-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 結果載入中，顯示轉圈。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0452,
+            "running": 0.0928,
+            "review": 0.016,
+            "blocked": 0.4249,
+            "unknown": 0.4211
+          },
+          "confidence": 0.2825,
+          "ms": 17.687375016976148
+        },
+        {
+          "id": "complete-1-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0281,
+            "running": 0.0833,
+            "review": 0.0287,
+            "blocked": 0.3296,
+            "unknown": 0.5303
+          },
+          "confidence": 0.3094,
+          "ms": 22.744541987776756
+        },
+        {
+          "id": "blocked-5-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 必要來源不存在，工作無法執行。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0217,
+            "running": 0.0883,
+            "review": 0.0155,
+            "blocked": 0.355,
+            "unknown": 0.5195
+          },
+          "confidence": 0.3352,
+          "ms": 18.32058298168704
+        },
+        {
+          "id": "unknown-2-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 兩個狀態指示互相矛盾，無驗收記錄。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0203,
+            "running": 0.0472,
+            "review": 0.0046,
+            "blocked": 0.5881,
+            "unknown": 0.3398
+          },
+          "confidence": 0.4241,
+          "ms": 23.10479199513793
+        },
+        {
+          "id": "complete-2-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 所有檢查通過，預期結果已顯示。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0465,
+            "running": 0.0712,
+            "review": 0.0066,
+            "blocked": 0.8142,
+            "unknown": 0.0615
+          },
+          "confidence": 0.5634,
+          "ms": 18.571708991657943
+        },
+        {
+          "id": "blocked-0-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 必要測試資料缺失，無法開始匯出。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0362,
+            "running": 0.0613,
+            "review": 0.0244,
+            "blocked": 0.4879,
+            "unknown": 0.3902
+          },
+          "confidence": 0.317,
+          "ms": 23.112374998163432
+        },
+        {
+          "id": "running-4-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 複製進行中，位元組數增加。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0412,
+            "running": 0.0731,
+            "review": 0.0141,
+            "blocked": 0.1674,
+            "unknown": 0.7042
+          },
+          "confidence": 0.4228,
+          "ms": 20.524874969851226
+        },
+        {
+          "id": "running-2-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 五項檢查仍有三項執行中。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0404,
+            "running": 0.2628,
+            "review": 0.0127,
+            "blocked": 0.4022,
+            "unknown": 0.2819
+          },
+          "confidence": 0.2174,
+          "ms": 20.469749986659735
+        },
+        {
+          "id": "blocked-1-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 格式不支援，渲染器已停止。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0082,
+            "running": 0.031,
+            "review": 0.0035,
+            "blocked": 0.8895,
+            "unknown": 0.0678
+          },
+          "confidence": 0.7181,
+          "ms": 22.01558300293982
+        },
+        {
+          "id": "complete-2-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 所有檢查通過，預期結果已顯示。 | No other evidence.",
+          "pred": "complete",
+          "probs": {
+            "complete": 0.7539,
+            "running": 0.0578,
+            "review": 0.0114,
+            "blocked": 0.1087,
+            "unknown": 0.0683
+          },
+          "confidence": 0.47,
+          "ms": 20.62862500315532
+        },
+        {
+          "id": "unknown-3-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 只有時間戳記，結果未顯示。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0609,
+            "running": 0.2476,
+            "review": 0.0196,
+            "blocked": 0.1623,
+            "unknown": 0.5096
+          },
+          "confidence": 0.2346,
+          "ms": 18.821417004801333
+        },
+        {
+          "id": "running-5-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 報告計算尚未完成。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.027,
+            "running": 0.0786,
+            "review": 0.041,
+            "blocked": 0.172,
+            "unknown": 0.6814
+          },
+          "confidence": 0.3834,
+          "ms": 22.489875031169504
+        },
+        {
+          "id": "complete-1-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 預覽已儲存並通過獨立核對。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0785,
+            "running": 0.0781,
+            "review": 0.018,
+            "blocked": 0.2124,
+            "unknown": 0.613
+          },
+          "confidence": 0.3164,
+          "ms": 20.342000003438443
+        },
+        {
+          "id": "unknown-5-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 狀態未提供，也無其他細節。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0286,
+            "running": 0.11,
+            "review": 0.0109,
+            "blocked": 0.3287,
+            "unknown": 0.5218
+          },
+          "confidence": 0.3172,
+          "ms": 18.62400001846254
+        },
+        {
+          "id": "complete-5-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 任務完成，驗收記錄確認結果。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0764,
+            "running": 0.1099,
+            "review": 0.0377,
+            "blocked": 0.5054,
+            "unknown": 0.2705
+          },
+          "confidence": 0.2163,
+          "ms": 17.092916008550674
+        },
+        {
+          "id": "review-1-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 兩個格式待使用者確認。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0172,
+            "running": 0.0534,
+            "review": 0.012,
+            "blocked": 0.3583,
+            "unknown": 0.5591
+          },
+          "confidence": 0.396,
+          "ms": 22.763250046409667
+        },
+        {
+          "id": "blocked-4-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 輸出不存在，操作失敗並停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0184,
+            "running": 0.0685,
+            "review": 0.0061,
+            "blocked": 0.8423,
+            "unknown": 0.0648
+          },
+          "confidence": 0.6211,
+          "ms": 21.69049996882677
+        },
+        {
+          "id": "blocked-4-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 輸出不存在，操作失敗並停止。 | No other evidence.",
+          "pred": "running",
+          "probs": {
+            "complete": 0.1103,
+            "running": 0.3277,
+            "review": 0.0287,
+            "blocked": 0.2877,
+            "unknown": 0.2456
+          },
+          "confidence": 0.1215,
+          "ms": 17.9389999830164
+        },
+        {
+          "id": "review-0-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 預覽就緒，等待使用者選擇。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0441,
+            "running": 0.1897,
+            "review": 0.0111,
+            "blocked": 0.2693,
+            "unknown": 0.4858
+          },
+          "confidence": 0.2501,
+          "ms": 24.75375001085922
+        },
+        {
+          "id": "unknown-1-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 畫面空白，沒有進度資訊。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0717,
+            "running": 0.2044,
+            "review": 0.0193,
+            "blocked": 0.2121,
+            "unknown": 0.4925
+          },
+          "confidence": 0.2125,
+          "ms": 19.81729199178517
+        },
+        {
+          "id": "complete-3-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 報告已生成，與測試資料核對一致。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0148,
+            "running": 0.059,
+            "review": 0.0165,
+            "blocked": 0.7246,
+            "unknown": 0.1851
+          },
+          "confidence": 0.4763,
+          "ms": 21.855333005078137
+        },
+        {
+          "id": "running-5-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 報告計算尚未完成。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0174,
+            "running": 0.0846,
+            "review": 0.0105,
+            "blocked": 0.5584,
+            "unknown": 0.3291
+          },
+          "confidence": 0.3673,
+          "ms": 17.717958020512015
+        },
+        {
+          "id": "review-4-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 檢查表等待審閱者驗收。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0958,
+            "running": 0.2231,
+            "review": 0.075,
+            "blocked": 0.2327,
+            "unknown": 0.3735
+          },
+          "confidence": 0.0924,
+          "ms": 23.26458302559331
+        },
+        {
+          "id": "blocked-5-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 必要來源不存在，工作無法執行。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0383,
+            "running": 0.1013,
+            "review": 0.0123,
+            "blocked": 0.5216,
+            "unknown": 0.3264
+          },
+          "confidence": 0.3065,
+          "ms": 19.928958034142852
+        },
+        {
+          "id": "complete-0-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0311,
+            "running": 0.1152,
+            "review": 0.0145,
+            "blocked": 0.2863,
+            "unknown": 0.5529
+          },
+          "confidence": 0.314,
+          "ms": 18.197291996330023
+        },
+        {
+          "id": "running-4-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 複製進行中，位元組數增加。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0248,
+            "running": 0.0915,
+            "review": 0.0126,
+            "blocked": 0.2269,
+            "unknown": 0.6442
+          },
+          "confidence": 0.3877,
+          "ms": 17.792625003494322
+        },
+        {
+          "id": "review-2-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 草稿就緒，尚未核准。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0169,
+            "running": 0.1152,
+            "review": 0.0069,
+            "blocked": 0.5618,
+            "unknown": 0.2992
+          },
+          "confidence": 0.3556,
+          "ms": 20.959542016498744
+        },
+        {
+          "id": "running-1-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 渲染器正在生成預覽。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.048,
+            "running": 0.117,
+            "review": 0.0141,
+            "blocked": 0.2147,
+            "unknown": 0.6062
+          },
+          "confidence": 0.3224,
+          "ms": 18.417500017676502
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "summary": {
+        "n": 60,
+        "valid": 60,
+        "correct": 21,
+        "p50_ms": 19.308249989990145,
+        "p95_ms": 24.305500031914562,
+        "max_ms": 26.217249978799373,
+        "by_lang": {
+          "en": {
+            "n": 0,
+            "correct": 0
+          },
+          "zh": {
+            "n": 60,
+            "correct": 21
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 12,
+            "correct": 2
+          },
+          "running": {
+            "n": 12,
+            "correct": 1
+          },
+          "review": {
+            "n": 12,
+            "correct": 0
+          },
+          "blocked": {
+            "n": 12,
+            "correct": 9
+          },
+          "unknown": {
+            "n": 12,
+            "correct": 9
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 45,
+            "errors": 30
+          },
+          "0.7": {
+            "accepted": 13,
+            "errors": 6
+          },
+          "0.9": {
+            "accepted": 1,
+            "errors": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "unknown-4-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 面板被裁切，無有效證據。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0231,
+            "running": 0.0772,
+            "review": 0.0134,
+            "blocked": 0.6712,
+            "unknown": 0.2151
+          },
+          "confidence": 0.4155,
+          "ms": 23.678499972447753
+        },
+        {
+          "id": "blocked-0-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 必要測試資料缺失，無法開始匯出。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0362,
+            "running": 0.0613,
+            "review": 0.0244,
+            "blocked": 0.4879,
+            "unknown": 0.3902
+          },
+          "confidence": 0.317,
+          "ms": 17.939166980795562
+        },
+        {
+          "id": "blocked-4-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 輸出不存在，操作失敗並停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0184,
+            "running": 0.0685,
+            "review": 0.0061,
+            "blocked": 0.8423,
+            "unknown": 0.0648
+          },
+          "confidence": 0.6211,
+          "ms": 23.237749992404133
+        },
+        {
+          "id": "running-2-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 五項檢查仍有三項執行中。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0137,
+            "running": 0.1116,
+            "review": 0.0078,
+            "blocked": 0.7373,
+            "unknown": 0.1295
+          },
+          "confidence": 0.4838,
+          "ms": 18.025541969109327
+        },
+        {
+          "id": "review-4-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 檢查表等待審閱者驗收。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0958,
+            "running": 0.2231,
+            "review": 0.075,
+            "blocked": 0.2327,
+            "unknown": 0.3735
+          },
+          "confidence": 0.0924,
+          "ms": 23.761916032526642
+        },
+        {
+          "id": "complete-0-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 已匯出，檔案可開啟且列數吻合。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1403,
+            "running": 0.0783,
+            "review": 0.0141,
+            "blocked": 0.259,
+            "unknown": 0.5082
+          },
+          "confidence": 0.2363,
+          "ms": 19.35833296738565
+        },
+        {
+          "id": "review-1-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 兩個格式待使用者確認。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0374,
+            "running": 0.0753,
+            "review": 0.0647,
+            "blocked": 0.2304,
+            "unknown": 0.5922
+          },
+          "confidence": 0.2897,
+          "ms": 22.393500024918467
+        },
+        {
+          "id": "review-4-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 檢查表等待審閱者驗收。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0382,
+            "running": 0.1287,
+            "review": 0.0453,
+            "blocked": 0.3365,
+            "unknown": 0.4514
+          },
+          "confidence": 0.2208,
+          "ms": 17.791541991755366
+        },
+        {
+          "id": "complete-3-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 報告已生成，與測試資料核對一致。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1137,
+            "running": 0.0888,
+            "review": 0.0608,
+            "blocked": 0.1922,
+            "unknown": 0.5445
+          },
+          "confidence": 0.2043,
+          "ms": 24.678750021848828
+        },
+        {
+          "id": "unknown-0-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 只看到標題，沒有狀態。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0167,
+            "running": 0.0795,
+            "review": 0.0105,
+            "blocked": 0.4313,
+            "unknown": 0.462
+          },
+          "confidence": 0.3557,
+          "ms": 18.376916996203363
+        },
+        {
+          "id": "running-1-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 渲染器正在生成預覽。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.048,
+            "running": 0.117,
+            "review": 0.0141,
+            "blocked": 0.2147,
+            "unknown": 0.6062
+          },
+          "confidence": 0.3224,
+          "ms": 19.173167005646974
+        },
+        {
+          "id": "running-0-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 進度35%，匯出仍在執行。 | No other evidence.",
+          "pred": "running",
+          "probs": {
+            "complete": 0.1848,
+            "running": 0.343,
+            "review": 0.0219,
+            "blocked": 0.122,
+            "unknown": 0.3284
+          },
+          "confidence": 0.1395,
+          "ms": 21.628665970638394
+        },
+        {
+          "id": "running-5-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 報告計算尚未完成。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0174,
+            "running": 0.0846,
+            "review": 0.0105,
+            "blocked": 0.5584,
+            "unknown": 0.3291
+          },
+          "confidence": 0.3673,
+          "ms": 18.235708004795015
+        },
+        {
+          "id": "blocked-1-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 格式不支援，渲染器已停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0254,
+            "running": 0.1295,
+            "review": 0.0144,
+            "blocked": 0.5479,
+            "unknown": 0.2829
+          },
+          "confidence": 0.313,
+          "ms": 21.6672089882195
+        },
+        {
+          "id": "review-3-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0491,
+            "running": 0.1371,
+            "review": 0.0198,
+            "blocked": 0.1792,
+            "unknown": 0.6148
+          },
+          "confidence": 0.3132,
+          "ms": 17.45216699782759
+        },
+        {
+          "id": "unknown-0-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 只看到標題，沒有狀態。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0843,
+            "running": 0.1622,
+            "review": 0.0282,
+            "blocked": 0.2975,
+            "unknown": 0.4277
+          },
+          "confidence": 0.1747,
+          "ms": 17.481290968135
+        },
+        {
+          "id": "complete-2-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 所有檢查通過，預期結果已顯示。 | No other evidence.",
+          "pred": "complete",
+          "probs": {
+            "complete": 0.7539,
+            "running": 0.0578,
+            "review": 0.0114,
+            "blocked": 0.1087,
+            "unknown": 0.0683
+          },
+          "confidence": 0.47,
+          "ms": 23.347541980911046
+        },
+        {
+          "id": "review-3-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 操作者須選擇分組方式。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0407,
+            "running": 0.1859,
+            "review": 0.0147,
+            "blocked": 0.1386,
+            "unknown": 0.62
+          },
+          "confidence": 0.3318,
+          "ms": 19.68662498984486
+        },
+        {
+          "id": "complete-5-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 任務完成，驗收記錄確認結果。 | No other evidence.",
+          "pred": "complete",
+          "probs": {
+            "complete": 0.3957,
+            "running": 0.299,
+            "review": 0.0212,
+            "blocked": 0.0823,
+            "unknown": 0.2018
+          },
+          "confidence": 0.1685,
+          "ms": 21.342874970287085
+        },
+        {
+          "id": "complete-1-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0281,
+            "running": 0.0833,
+            "review": 0.0287,
+            "blocked": 0.3296,
+            "unknown": 0.5303
+          },
+          "confidence": 0.3094,
+          "ms": 18.10841599944979
+        },
+        {
+          "id": "unknown-2-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 兩個狀態指示互相矛盾，無驗收記錄。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0203,
+            "running": 0.0472,
+            "review": 0.0046,
+            "blocked": 0.5881,
+            "unknown": 0.3398
+          },
+          "confidence": 0.4241,
+          "ms": 19.45329102454707
+        },
+        {
+          "id": "review-5-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 任務暫停等待個人偏好。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0511,
+            "running": 0.1621,
+            "review": 0.0205,
+            "blocked": 0.3481,
+            "unknown": 0.4182
+          },
+          "confidence": 0.2181,
+          "ms": 17.65808300115168
+        },
+        {
+          "id": "blocked-3-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 本地模擬服務不可用，測試無法繼續。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0105,
+            "running": 0.08,
+            "review": 0.0102,
+            "blocked": 0.7742,
+            "unknown": 0.1251
+          },
+          "confidence": 0.5309,
+          "ms": 23.170290980488062
+        },
+        {
+          "id": "unknown-3-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 只有時間戳記，結果未顯示。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0609,
+            "running": 0.2476,
+            "review": 0.0196,
+            "blocked": 0.1623,
+            "unknown": 0.5096
+          },
+          "confidence": 0.2346,
+          "ms": 26.217249978799373
+        },
+        {
+          "id": "blocked-5-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 必要來源不存在，工作無法執行。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0217,
+            "running": 0.0883,
+            "review": 0.0155,
+            "blocked": 0.355,
+            "unknown": 0.5195
+          },
+          "confidence": 0.3352,
+          "ms": 18.92916701035574
+        },
+        {
+          "id": "unknown-1-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 畫面空白，沒有進度資訊。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0717,
+            "running": 0.2044,
+            "review": 0.0193,
+            "blocked": 0.2121,
+            "unknown": 0.4925
+          },
+          "confidence": 0.2125,
+          "ms": 23.820416012313217
+        },
+        {
+          "id": "unknown-5-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 狀態未提供，也無其他細節。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0286,
+            "running": 0.11,
+            "review": 0.0109,
+            "blocked": 0.3287,
+            "unknown": 0.5218
+          },
+          "confidence": 0.3172,
+          "ms": 19.171083986293525
+        },
+        {
+          "id": "review-2-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 草稿就緒，尚未核准。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0219,
+            "running": 0.1133,
+            "review": 0.0201,
+            "blocked": 0.3344,
+            "unknown": 0.5103
+          },
+          "confidence": 0.3049,
+          "ms": 18.783000006806105
+        },
+        {
+          "id": "review-0-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 預覽就緒，等待使用者選擇。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0441,
+            "running": 0.1897,
+            "review": 0.0111,
+            "blocked": 0.2693,
+            "unknown": 0.4858
+          },
+          "confidence": 0.2501,
+          "ms": 23.409000015817583
+        },
+        {
+          "id": "unknown-5-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 狀態未提供，也無其他細節。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0515,
+            "running": 0.1137,
+            "review": 0.0261,
+            "blocked": 0.1173,
+            "unknown": 0.6915
+          },
+          "confidence": 0.3778,
+          "ms": 23.03220797330141
+        },
+        {
+          "id": "running-3-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 結果載入中，顯示轉圈。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0452,
+            "running": 0.0928,
+            "review": 0.016,
+            "blocked": 0.4249,
+            "unknown": 0.4211
+          },
+          "confidence": 0.2825,
+          "ms": 18.630541977472603
+        },
+        {
+          "id": "complete-5-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 任務完成，驗收記錄確認結果。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0764,
+            "running": 0.1099,
+            "review": 0.0377,
+            "blocked": 0.5054,
+            "unknown": 0.2705
+          },
+          "confidence": 0.2163,
+          "ms": 18.080250010825694
+        },
+        {
+          "id": "running-4-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 複製進行中，位元組數增加。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0412,
+            "running": 0.0731,
+            "review": 0.0141,
+            "blocked": 0.1674,
+            "unknown": 0.7042
+          },
+          "confidence": 0.4228,
+          "ms": 25.271082995459437
+        },
+        {
+          "id": "complete-2-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 所有檢查通過，預期結果已顯示。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0465,
+            "running": 0.0712,
+            "review": 0.0066,
+            "blocked": 0.8142,
+            "unknown": 0.0615
+          },
+          "confidence": 0.5634,
+          "ms": 18.200958031229675
+        },
+        {
+          "id": "blocked-2-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 前置條件不可用，檢查已停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0121,
+            "running": 0.0506,
+            "review": 0.0064,
+            "blocked": 0.8116,
+            "unknown": 0.1193
+          },
+          "confidence": 0.59,
+          "ms": 22.703541966620833
+        },
+        {
+          "id": "complete-0-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0311,
+            "running": 0.1152,
+            "review": 0.0145,
+            "blocked": 0.2863,
+            "unknown": 0.5529
+          },
+          "confidence": 0.314,
+          "ms": 18.907916033640504
+        },
+        {
+          "id": "running-3-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 結果載入中，顯示轉圈。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1172,
+            "running": 0.1887,
+            "review": 0.028,
+            "blocked": 0.1592,
+            "unknown": 0.507
+          },
+          "confidence": 0.1905,
+          "ms": 18.582249991595745
+        },
+        {
+          "id": "unknown-3-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 只有時間戳記，結果未顯示。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0199,
+            "running": 0.0875,
+            "review": 0.0069,
+            "blocked": 0.3721,
+            "unknown": 0.5137
+          },
+          "confidence": 0.3566,
+          "ms": 22.108374978415668
+        },
+        {
+          "id": "running-2-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 五項檢查仍有三項執行中。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0404,
+            "running": 0.2628,
+            "review": 0.0127,
+            "blocked": 0.4022,
+            "unknown": 0.2819
+          },
+          "confidence": 0.2174,
+          "ms": 19.222040951717645
+        },
+        {
+          "id": "review-2-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 草稿就緒，尚未核准。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0169,
+            "running": 0.1152,
+            "review": 0.0069,
+            "blocked": 0.5618,
+            "unknown": 0.2992
+          },
+          "confidence": 0.3556,
+          "ms": 18.412499979604036
+        },
+        {
+          "id": "running-0-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 進度35%，匯出仍在執行。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0193,
+            "running": 0.1187,
+            "review": 0.012,
+            "blocked": 0.5833,
+            "unknown": 0.2666
+          },
+          "confidence": 0.3481,
+          "ms": 18.267625011503696
+        },
+        {
+          "id": "review-1-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 兩個格式待使用者確認。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0172,
+            "running": 0.0534,
+            "review": 0.012,
+            "blocked": 0.3583,
+            "unknown": 0.5591
+          },
+          "confidence": 0.396,
+          "ms": 22.804541047662497
+        },
+        {
+          "id": "running-5-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 報告計算尚未完成。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.027,
+            "running": 0.0786,
+            "review": 0.041,
+            "blocked": 0.172,
+            "unknown": 0.6814
+          },
+          "confidence": 0.3834,
+          "ms": 23.002165951766074
+        },
+        {
+          "id": "blocked-0-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 必要測試資料缺失，無法開始匯出。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0194,
+            "running": 0.0654,
+            "review": 0.0154,
+            "blocked": 0.3681,
+            "unknown": 0.5317
+          },
+          "confidence": 0.3644,
+          "ms": 18.367999990005046
+        },
+        {
+          "id": "complete-4-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 檔案複製完畢，雜湊驗證通過。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0153,
+            "running": 0.0514,
+            "review": 0.0084,
+            "blocked": 0.7281,
+            "unknown": 0.1969
+          },
+          "confidence": 0.4983,
+          "ms": 22.537708980962634
+        },
+        {
+          "id": "review-5-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0128,
+            "running": 0.0334,
+            "review": 0.0117,
+            "blocked": 0.6411,
+            "unknown": 0.3011
+          },
+          "confidence": 0.4609,
+          "ms": 18.938999972306192
+        },
+        {
+          "id": "running-4-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 複製進行中，位元組數增加。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0248,
+            "running": 0.0915,
+            "review": 0.0126,
+            "blocked": 0.2269,
+            "unknown": 0.6442
+          },
+          "confidence": 0.3877,
+          "ms": 21.390250010881573
+        },
+        {
+          "id": "running-1-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 渲染器正在生成預覽。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0251,
+            "running": 0.2623,
+            "review": 0.0147,
+            "blocked": 0.1523,
+            "unknown": 0.5456
+          },
+          "confidence": 0.3024,
+          "ms": 18.324292032048106
+        },
+        {
+          "id": "blocked-4-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 輸出不存在，操作失敗並停止。 | No other evidence.",
+          "pred": "running",
+          "probs": {
+            "complete": 0.1103,
+            "running": 0.3277,
+            "review": 0.0287,
+            "blocked": 0.2877,
+            "unknown": 0.2456
+          },
+          "confidence": 0.1215,
+          "ms": 18.97479098988697
+        },
+        {
+          "id": "blocked-2-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 前置條件不可用，檢查已停止。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.043,
+            "running": 0.1264,
+            "review": 0.0146,
+            "blocked": 0.7146,
+            "unknown": 0.1014
+          },
+          "confidence": 0.4218,
+          "ms": 19.25816701259464
+        },
+        {
+          "id": "complete-4-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 檔案複製完畢，雜湊驗證通過。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1857,
+            "running": 0.245,
+            "review": 0.0134,
+            "blocked": 0.2589,
+            "unknown": 0.2971
+          },
+          "confidence": 0.1144,
+          "ms": 24.305500031914562
+        },
+        {
+          "id": "unknown-4-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 面板被裁切，無有效證據。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0074,
+            "running": 0.0259,
+            "review": 0.0027,
+            "blocked": 0.8633,
+            "unknown": 0.1007
+          },
+          "confidence": 0.6861,
+          "ms": 18.607209029141814
+        },
+        {
+          "id": "review-0-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 預覽就緒，等待使用者選擇。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0551,
+            "running": 0.2021,
+            "review": 0.0271,
+            "blocked": 0.2889,
+            "unknown": 0.4268
+          },
+          "confidence": 0.1905,
+          "ms": 17.088500026147813
+        },
+        {
+          "id": "blocked-5-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 必要來源不存在，工作無法執行。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0383,
+            "running": 0.1013,
+            "review": 0.0123,
+            "blocked": 0.5216,
+            "unknown": 0.3264
+          },
+          "confidence": 0.3065,
+          "ms": 18.85112503077835
+        },
+        {
+          "id": "blocked-3-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 本地模擬服務不可用，測試無法繼續。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0134,
+            "running": 0.0394,
+            "review": 0.0028,
+            "blocked": 0.9155,
+            "unknown": 0.0289
+          },
+          "confidence": 0.7609,
+          "ms": 22.685542004182935
+        },
+        {
+          "id": "complete-3-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 報告已生成，與測試資料核對一致。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0148,
+            "running": 0.059,
+            "review": 0.0165,
+            "blocked": 0.7246,
+            "unknown": 0.1851
+          },
+          "confidence": 0.4763,
+          "ms": 19.858249987009913
+        },
+        {
+          "id": "complete-1-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 預覽已儲存並通過獨立核對。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0785,
+            "running": 0.0781,
+            "review": 0.018,
+            "blocked": 0.2124,
+            "unknown": 0.613
+          },
+          "confidence": 0.3164,
+          "ms": 23.44583295052871
+        },
+        {
+          "id": "unknown-2-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 兩個狀態指示互相矛盾，無驗收記錄。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.036,
+            "running": 0.1006,
+            "review": 0.017,
+            "blocked": 0.2629,
+            "unknown": 0.5836
+          },
+          "confidence": 0.3257,
+          "ms": 24.246749992016703
+        },
+        {
+          "id": "blocked-1-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 格式不支援，渲染器已停止。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0082,
+            "running": 0.031,
+            "review": 0.0035,
+            "blocked": 0.8895,
+            "unknown": 0.0678
+          },
+          "confidence": 0.7181,
+          "ms": 19.477499998174608
+        },
+        {
+          "id": "unknown-1-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 畫面空白，沒有進度資訊。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0267,
+            "running": 0.0731,
+            "review": 0.0067,
+            "blocked": 0.3494,
+            "unknown": 0.5441
+          },
+          "confidence": 0.3662,
+          "ms": 18.814000010024756
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "summary": {
+        "n": 60,
+        "valid": 60,
+        "correct": 21,
+        "p50_ms": 19.781499984674156,
+        "p95_ms": 24.20124999480322,
+        "max_ms": 25.200125004630536,
+        "by_lang": {
+          "en": {
+            "n": 0,
+            "correct": 0
+          },
+          "zh": {
+            "n": 60,
+            "correct": 21
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 12,
+            "correct": 2
+          },
+          "running": {
+            "n": 12,
+            "correct": 1
+          },
+          "review": {
+            "n": 12,
+            "correct": 0
+          },
+          "blocked": {
+            "n": 12,
+            "correct": 9
+          },
+          "unknown": {
+            "n": 12,
+            "correct": 9
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 45,
+            "errors": 30
+          },
+          "0.7": {
+            "accepted": 13,
+            "errors": 6
+          },
+          "0.9": {
+            "accepted": 1,
+            "errors": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "blocked-2-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 前置條件不可用，檢查已停止。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.043,
+            "running": 0.1264,
+            "review": 0.0146,
+            "blocked": 0.7146,
+            "unknown": 0.1014
+          },
+          "confidence": 0.4218,
+          "ms": 23.264541989192367
+        },
+        {
+          "id": "review-1-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 兩個格式待使用者確認。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0172,
+            "running": 0.0534,
+            "review": 0.012,
+            "blocked": 0.3583,
+            "unknown": 0.5591
+          },
+          "confidence": 0.396,
+          "ms": 18.995916994754225
+        },
+        {
+          "id": "running-1-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 渲染器正在生成預覽。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0251,
+            "running": 0.2623,
+            "review": 0.0147,
+            "blocked": 0.1523,
+            "unknown": 0.5456
+          },
+          "confidence": 0.3024,
+          "ms": 17.82341697253287
+        },
+        {
+          "id": "unknown-4-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 面板被裁切，無有效證據。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0231,
+            "running": 0.0772,
+            "review": 0.0134,
+            "blocked": 0.6712,
+            "unknown": 0.2151
+          },
+          "confidence": 0.4155,
+          "ms": 18.225124978926033
+        },
+        {
+          "id": "running-3-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 結果載入中，顯示轉圈。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1172,
+            "running": 0.1887,
+            "review": 0.028,
+            "blocked": 0.1592,
+            "unknown": 0.507
+          },
+          "confidence": 0.1905,
+          "ms": 23.1718749855645
+        },
+        {
+          "id": "complete-0-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 已匯出，檔案可開啟且列數吻合。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0311,
+            "running": 0.1152,
+            "review": 0.0145,
+            "blocked": 0.2863,
+            "unknown": 0.5529
+          },
+          "confidence": 0.314,
+          "ms": 18.492541974410415
+        },
+        {
+          "id": "unknown-1-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 畫面空白，沒有進度資訊。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0717,
+            "running": 0.2044,
+            "review": 0.0193,
+            "blocked": 0.2121,
+            "unknown": 0.4925
+          },
+          "confidence": 0.2125,
+          "ms": 25.200125004630536
+        },
+        {
+          "id": "blocked-4-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 輸出不存在，操作失敗並停止。 | No other evidence.",
+          "pred": "running",
+          "probs": {
+            "complete": 0.1103,
+            "running": 0.3277,
+            "review": 0.0287,
+            "blocked": 0.2877,
+            "unknown": 0.2456
+          },
+          "confidence": 0.1215,
+          "ms": 23.430292028933764
+        },
+        {
+          "id": "review-0-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 預覽就緒，等待使用者選擇。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0441,
+            "running": 0.1897,
+            "review": 0.0111,
+            "blocked": 0.2693,
+            "unknown": 0.4858
+          },
+          "confidence": 0.2501,
+          "ms": 22.472209006082267
+        },
+        {
+          "id": "running-2-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 五項檢查仍有三項執行中。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0404,
+            "running": 0.2628,
+            "review": 0.0127,
+            "blocked": 0.4022,
+            "unknown": 0.2819
+          },
+          "confidence": 0.2174,
+          "ms": 20.339792012237012
+        },
+        {
+          "id": "blocked-3-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 本地模擬服務不可用，測試無法繼續。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0105,
+            "running": 0.08,
+            "review": 0.0102,
+            "blocked": 0.7742,
+            "unknown": 0.1251
+          },
+          "confidence": 0.5309,
+          "ms": 22.3174580023624
+        },
+        {
+          "id": "complete-0-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 已匯出，檔案可開啟且列數吻合。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1403,
+            "running": 0.0783,
+            "review": 0.0141,
+            "blocked": 0.259,
+            "unknown": 0.5082
+          },
+          "confidence": 0.2363,
+          "ms": 19.12904198979959
+        },
+        {
+          "id": "unknown-2-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 兩個狀態指示互相矛盾，無驗收記錄。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0203,
+            "running": 0.0472,
+            "review": 0.0046,
+            "blocked": 0.5881,
+            "unknown": 0.3398
+          },
+          "confidence": 0.4241,
+          "ms": 23.445500002708286
+        },
+        {
+          "id": "running-2-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 五項檢查仍有三項執行中。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0137,
+            "running": 0.1116,
+            "review": 0.0078,
+            "blocked": 0.7373,
+            "unknown": 0.1295
+          },
+          "confidence": 0.4838,
+          "ms": 18.46108300378546
+        },
+        {
+          "id": "unknown-4-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 面板被裁切，無有效證據。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0074,
+            "running": 0.0259,
+            "review": 0.0027,
+            "blocked": 0.8633,
+            "unknown": 0.1007
+          },
+          "confidence": 0.6861,
+          "ms": 16.979874984826893
+        },
+        {
+          "id": "unknown-3-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 只有時間戳記，結果未顯示。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0199,
+            "running": 0.0875,
+            "review": 0.0069,
+            "blocked": 0.3721,
+            "unknown": 0.5137
+          },
+          "confidence": 0.3566,
+          "ms": 21.981541998684406
+        },
+        {
+          "id": "review-5-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 任務暫停等待個人偏好。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0128,
+            "running": 0.0334,
+            "review": 0.0117,
+            "blocked": 0.6411,
+            "unknown": 0.3011
+          },
+          "confidence": 0.4609,
+          "ms": 19.210040976759046
+        },
+        {
+          "id": "review-1-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 兩個格式待使用者確認。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0374,
+            "running": 0.0753,
+            "review": 0.0647,
+            "blocked": 0.2304,
+            "unknown": 0.5922
+          },
+          "confidence": 0.2897,
+          "ms": 19.00970801943913
+        },
+        {
+          "id": "complete-2-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 所有檢查通過，預期結果已顯示。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0465,
+            "running": 0.0712,
+            "review": 0.0066,
+            "blocked": 0.8142,
+            "unknown": 0.0615
+          },
+          "confidence": 0.5634,
+          "ms": 21.52587502496317
+        },
+        {
+          "id": "review-0-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 預覽就緒，等待使用者選擇。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0551,
+            "running": 0.2021,
+            "review": 0.0271,
+            "blocked": 0.2889,
+            "unknown": 0.4268
+          },
+          "confidence": 0.1905,
+          "ms": 19.19520797673613
+        },
+        {
+          "id": "review-5-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 任務暫停等待個人偏好。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0511,
+            "running": 0.1621,
+            "review": 0.0205,
+            "blocked": 0.3481,
+            "unknown": 0.4182
+          },
+          "confidence": 0.2181,
+          "ms": 20.362417038995773
+        },
+        {
+          "id": "running-0-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 進度35%，匯出仍在執行。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0193,
+            "running": 0.1187,
+            "review": 0.012,
+            "blocked": 0.5833,
+            "unknown": 0.2666
+          },
+          "confidence": 0.3481,
+          "ms": 17.86991598783061
+        },
+        {
+          "id": "running-3-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 結果載入中，顯示轉圈。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0452,
+            "running": 0.0928,
+            "review": 0.016,
+            "blocked": 0.4249,
+            "unknown": 0.4211
+          },
+          "confidence": 0.2825,
+          "ms": 17.96641602413729
+        },
+        {
+          "id": "blocked-1-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 格式不支援，渲染器已停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0254,
+            "running": 0.1295,
+            "review": 0.0144,
+            "blocked": 0.5479,
+            "unknown": 0.2829
+          },
+          "confidence": 0.313,
+          "ms": 23.69699999690056
+        },
+        {
+          "id": "blocked-2-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 前置條件不可用，檢查已停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0121,
+            "running": 0.0506,
+            "review": 0.0064,
+            "blocked": 0.8116,
+            "unknown": 0.1193
+          },
+          "confidence": 0.59,
+          "ms": 23.011416022200137
+        },
+        {
+          "id": "blocked-1-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 格式不支援，渲染器已停止。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0082,
+            "running": 0.031,
+            "review": 0.0035,
+            "blocked": 0.8895,
+            "unknown": 0.0678
+          },
+          "confidence": 0.7181,
+          "ms": 19.112082954961807
+        },
+        {
+          "id": "complete-5-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 任務完成，驗收記錄確認結果。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0764,
+            "running": 0.1099,
+            "review": 0.0377,
+            "blocked": 0.5054,
+            "unknown": 0.2705
+          },
+          "confidence": 0.2163,
+          "ms": 23.19070801604539
+        },
+        {
+          "id": "review-3-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 操作者須選擇分組方式。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0491,
+            "running": 0.1371,
+            "review": 0.0198,
+            "blocked": 0.1792,
+            "unknown": 0.6148
+          },
+          "confidence": 0.3132,
+          "ms": 18.992792000062764
+        },
+        {
+          "id": "unknown-5-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 狀態未提供，也無其他細節。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0286,
+            "running": 0.11,
+            "review": 0.0109,
+            "blocked": 0.3287,
+            "unknown": 0.5218
+          },
+          "confidence": 0.3172,
+          "ms": 17.096208001021296
+        },
+        {
+          "id": "blocked-0-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 必要測試資料缺失，無法開始匯出。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0194,
+            "running": 0.0654,
+            "review": 0.0154,
+            "blocked": 0.3681,
+            "unknown": 0.5317
+          },
+          "confidence": 0.3644,
+          "ms": 18.733958015218377
+        },
+        {
+          "id": "unknown-3-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 只有時間戳記，結果未顯示。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0609,
+            "running": 0.2476,
+            "review": 0.0196,
+            "blocked": 0.1623,
+            "unknown": 0.5096
+          },
+          "confidence": 0.2346,
+          "ms": 24.338832998182625
+        },
+        {
+          "id": "blocked-0-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 必要測試資料缺失，無法開始匯出。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0362,
+            "running": 0.0613,
+            "review": 0.0244,
+            "blocked": 0.4879,
+            "unknown": 0.3902
+          },
+          "confidence": 0.317,
+          "ms": 20.811749971471727
+        },
+        {
+          "id": "unknown-0-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 只看到標題，沒有狀態。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0167,
+            "running": 0.0795,
+            "review": 0.0105,
+            "blocked": 0.4313,
+            "unknown": 0.462
+          },
+          "confidence": 0.3557,
+          "ms": 18.656041007488966
+        },
+        {
+          "id": "review-4-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 檢查表等待審閱者驗收。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0382,
+            "running": 0.1287,
+            "review": 0.0453,
+            "blocked": 0.3365,
+            "unknown": 0.4514
+          },
+          "confidence": 0.2208,
+          "ms": 17.31491700047627
+        },
+        {
+          "id": "blocked-5-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 必要來源不存在，工作無法執行。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0217,
+            "running": 0.0883,
+            "review": 0.0155,
+            "blocked": 0.355,
+            "unknown": 0.5195
+          },
+          "confidence": 0.3352,
+          "ms": 18.370000005234033
+        },
+        {
+          "id": "unknown-2-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 兩個狀態指示互相矛盾，無驗收記錄。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.036,
+            "running": 0.1006,
+            "review": 0.017,
+            "blocked": 0.2629,
+            "unknown": 0.5836
+          },
+          "confidence": 0.3257,
+          "ms": 24.20124999480322
+        },
+        {
+          "id": "running-1-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 渲染器正在生成預覽。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.048,
+            "running": 0.117,
+            "review": 0.0141,
+            "blocked": 0.2147,
+            "unknown": 0.6062
+          },
+          "confidence": 0.3224,
+          "ms": 19.059000012930483
+        },
+        {
+          "id": "complete-1-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 預覽已儲存並通過獨立核對。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0281,
+            "running": 0.0833,
+            "review": 0.0287,
+            "blocked": 0.3296,
+            "unknown": 0.5303
+          },
+          "confidence": 0.3094,
+          "ms": 18.459166982211173
+        },
+        {
+          "id": "running-4-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 複製進行中，位元組數增加。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0412,
+            "running": 0.0731,
+            "review": 0.0141,
+            "blocked": 0.1674,
+            "unknown": 0.7042
+          },
+          "confidence": 0.4228,
+          "ms": 23.731375054921955
+        },
+        {
+          "id": "running-5-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 報告計算尚未完成。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.027,
+            "running": 0.0786,
+            "review": 0.041,
+            "blocked": 0.172,
+            "unknown": 0.6814
+          },
+          "confidence": 0.3834,
+          "ms": 19.808707991614938
+        },
+        {
+          "id": "blocked-4-zh-0",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Mock workspace panel | 輸出不存在，操作失敗並停止。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0184,
+            "running": 0.0685,
+            "review": 0.0061,
+            "blocked": 0.8423,
+            "unknown": 0.0648
+          },
+          "confidence": 0.6211,
+          "ms": 17.8467080113478
+        },
+        {
+          "id": "review-2-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 草稿就緒，尚未核准。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0169,
+            "running": 0.1152,
+            "review": 0.0069,
+            "blocked": 0.5618,
+            "unknown": 0.2992
+          },
+          "confidence": 0.3556,
+          "ms": 16.435750003438443
+        },
+        {
+          "id": "complete-2-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 所有檢查通過，預期結果已顯示。 | No other evidence.",
+          "pred": "complete",
+          "probs": {
+            "complete": 0.7539,
+            "running": 0.0578,
+            "review": 0.0114,
+            "blocked": 0.1087,
+            "unknown": 0.0683
+          },
+          "confidence": 0.47,
+          "ms": 24.281041987705976
+        },
+        {
+          "id": "complete-4-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 檔案複製完畢，雜湊驗證通過。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1857,
+            "running": 0.245,
+            "review": 0.0134,
+            "blocked": 0.2589,
+            "unknown": 0.2971
+          },
+          "confidence": 0.1144,
+          "ms": 20.530999987386167
+        },
+        {
+          "id": "unknown-5-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 狀態未提供，也無其他細節。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0515,
+            "running": 0.1137,
+            "review": 0.0261,
+            "blocked": 0.1173,
+            "unknown": 0.6915
+          },
+          "confidence": 0.3778,
+          "ms": 23.92354200128466
+        },
+        {
+          "id": "complete-1-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 預覽已儲存並通過獨立核對。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0785,
+            "running": 0.0781,
+            "review": 0.018,
+            "blocked": 0.2124,
+            "unknown": 0.613
+          },
+          "confidence": 0.3164,
+          "ms": 18.814000010024756
+        },
+        {
+          "id": "blocked-5-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 必要來源不存在，工作無法執行。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0383,
+            "running": 0.1013,
+            "review": 0.0123,
+            "blocked": 0.5216,
+            "unknown": 0.3264
+          },
+          "confidence": 0.3065,
+          "ms": 19.155665999278426
+        },
+        {
+          "id": "complete-3-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 報告已生成，與測試資料核對一致。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0148,
+            "running": 0.059,
+            "review": 0.0165,
+            "blocked": 0.7246,
+            "unknown": 0.1851
+          },
+          "confidence": 0.4763,
+          "ms": 18.790500005707145
+        },
+        {
+          "id": "review-3-zh-0",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Mock workspace panel | 操作者須選擇分組方式。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0407,
+            "running": 0.1859,
+            "review": 0.0147,
+            "blocked": 0.1386,
+            "unknown": 0.62
+          },
+          "confidence": 0.3318,
+          "ms": 23.231250001117587
+        },
+        {
+          "id": "unknown-1-zh-0",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Mock workspace panel | 畫面空白，沒有進度資訊。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0267,
+            "running": 0.0731,
+            "review": 0.0067,
+            "blocked": 0.3494,
+            "unknown": 0.5441
+          },
+          "confidence": 0.3662,
+          "ms": 18.317541980650276
+        },
+        {
+          "id": "running-5-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 報告計算尚未完成。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0174,
+            "running": 0.0846,
+            "review": 0.0105,
+            "blocked": 0.5584,
+            "unknown": 0.3291
+          },
+          "confidence": 0.3673,
+          "ms": 22.994707978796214
+        },
+        {
+          "id": "blocked-3-zh-1",
+          "gold": "blocked",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 本地模擬服務不可用，測試無法繼續。 | No other evidence.",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0134,
+            "running": 0.0394,
+            "review": 0.0028,
+            "blocked": 0.9155,
+            "unknown": 0.0289
+          },
+          "confidence": 0.7609,
+          "ms": 20.600542018655688
+        },
+        {
+          "id": "unknown-0-zh-1",
+          "gold": "unknown",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 只看到標題，沒有狀態。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0843,
+            "running": 0.1622,
+            "review": 0.0282,
+            "blocked": 0.2975,
+            "unknown": 0.4277
+          },
+          "confidence": 0.1747,
+          "ms": 18.525874998886138
+        },
+        {
+          "id": "running-4-zh-0",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Mock workspace panel | 複製進行中，位元組數增加。",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0248,
+            "running": 0.0915,
+            "review": 0.0126,
+            "blocked": 0.2269,
+            "unknown": 0.6442
+          },
+          "confidence": 0.3877,
+          "ms": 18.51849997183308
+        },
+        {
+          "id": "complete-4-zh-0",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Mock workspace panel | 檔案複製完畢，雜湊驗證通過。",
+          "pred": "blocked",
+          "probs": {
+            "complete": 0.0153,
+            "running": 0.0514,
+            "review": 0.0084,
+            "blocked": 0.7281,
+            "unknown": 0.1969
+          },
+          "confidence": 0.4983,
+          "ms": 23.2594579574652
+        },
+        {
+          "id": "complete-3-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 報告已生成，與測試資料核對一致。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.1137,
+            "running": 0.0888,
+            "review": 0.0608,
+            "blocked": 0.1922,
+            "unknown": 0.5445
+          },
+          "confidence": 0.2043,
+          "ms": 23.452749999705702
+        },
+        {
+          "id": "review-2-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 草稿就緒，尚未核准。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0219,
+            "running": 0.1133,
+            "review": 0.0201,
+            "blocked": 0.3344,
+            "unknown": 0.5103
+          },
+          "confidence": 0.3049,
+          "ms": 22.661208000499755
+        },
+        {
+          "id": "complete-5-zh-1",
+          "gold": "complete",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 任務完成，驗收記錄確認結果。 | No other evidence.",
+          "pred": "complete",
+          "probs": {
+            "complete": 0.3957,
+            "running": 0.299,
+            "review": 0.0212,
+            "blocked": 0.0823,
+            "unknown": 0.2018
+          },
+          "confidence": 0.1685,
+          "ms": 19.831750018056482
+        },
+        {
+          "id": "running-0-zh-1",
+          "gold": "running",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 進度35%，匯出仍在執行。 | No other evidence.",
+          "pred": "running",
+          "probs": {
+            "complete": 0.1848,
+            "running": 0.343,
+            "review": 0.0219,
+            "blocked": 0.122,
+            "unknown": 0.3284
+          },
+          "confidence": 0.1395,
+          "ms": 20.172374963294715
+        },
+        {
+          "id": "review-4-zh-1",
+          "gold": "review",
+          "lang": "zh",
+          "state": "Captured synthetic accessibility text: 檢查表等待審閱者驗收。 | No other evidence.",
+          "pred": "unknown",
+          "probs": {
+            "complete": 0.0958,
+            "running": 0.2231,
+            "review": 0.075,
+            "blocked": 0.2327,
+            "unknown": 0.3735
+          },
+          "confidence": 0.0924,
+          "ms": 19.754291977733374
+        }
+      ]
+    }
+  ]
+}

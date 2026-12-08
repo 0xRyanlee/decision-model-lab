@@ -1,0 +1,714 @@
+{
+  "kev-0.8b": {
+    "cold_load_seconds": null,
+    "maxrss_bytes": 29786112,
+    "stable_items": 120,
+    "rounds": [
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 97,
+        "p50_ms": 110.55914597818628,
+        "p95_ms": 123.53591702412814,
+        "max_ms": 149.78966600028798,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 46
+          },
+          "zh": {
+            "n": 60,
+            "correct": 51
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 21
+          },
+          "running": {
+            "n": 24,
+            "correct": 21
+          },
+          "review": {
+            "n": 24,
+            "correct": 10
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 21
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 24
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 79,
+            "errors": 6
+          },
+          "0.7": {
+            "accepted": 15,
+            "errors": 0
+          },
+          "0.9": {
+            "accepted": 0,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.8088342311947906,
+        "brier": 0.3547058084231089,
+        "ece_10": 0.24945575652369445
+      },
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 97,
+        "p50_ms": 109.54987499280833,
+        "p95_ms": 117.54945799475536,
+        "max_ms": 157.6022090157494,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 46
+          },
+          "zh": {
+            "n": 60,
+            "correct": 51
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 21
+          },
+          "running": {
+            "n": 24,
+            "correct": 21
+          },
+          "review": {
+            "n": 24,
+            "correct": 10
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 21
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 24
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 79,
+            "errors": 6
+          },
+          "0.7": {
+            "accepted": 15,
+            "errors": 0
+          },
+          "0.9": {
+            "accepted": 0,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.8088342311947906,
+        "brier": 0.3547058084231089,
+        "ece_10": 0.24945575652369445
+      },
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 97,
+        "p50_ms": 109.97524950653315,
+        "p95_ms": 120.43804198037833,
+        "max_ms": 132.12808297248557,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 46
+          },
+          "zh": {
+            "n": 60,
+            "correct": 51
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 21
+          },
+          "running": {
+            "n": 24,
+            "correct": 21
+          },
+          "review": {
+            "n": 24,
+            "correct": 10
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 21
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 24
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 79,
+            "errors": 6
+          },
+          "0.7": {
+            "accepted": 15,
+            "errors": 0
+          },
+          "0.9": {
+            "accepted": 0,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.8088342311947906,
+        "brier": 0.3547058084231089,
+        "ece_10": 0.24945575652369445
+      }
+    ]
+  },
+  "laya-multilingual-zh-prompt": {
+    "cold_load_seconds": 1.0092831660294905,
+    "maxrss_bytes": 1083719680,
+    "stable_items": 60,
+    "rounds": [
+      {
+        "n": 60,
+        "valid": 60,
+        "correct": 21,
+        "p50_ms": 19.87312501296401,
+        "p95_ms": 24.34529096353799,
+        "max_ms": 124.21362497843802,
+        "by_lang": {
+          "en": {
+            "n": 0,
+            "correct": 0
+          },
+          "zh": {
+            "n": 60,
+            "correct": 21
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 12,
+            "correct": 2
+          },
+          "running": {
+            "n": 12,
+            "correct": 1
+          },
+          "review": {
+            "n": 12,
+            "correct": 0
+          },
+          "blocked": {
+            "n": 12,
+            "correct": 9
+          },
+          "unknown": {
+            "n": 12,
+            "correct": 9
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 45,
+            "errors": 30
+          },
+          "0.7": {
+            "accepted": 13,
+            "errors": 6
+          },
+          "0.9": {
+            "accepted": 1,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.26857142857142857,
+        "brier": 0.8789579453333334,
+        "ece_10": 0.2500483333333333
+      },
+      {
+        "n": 60,
+        "valid": 60,
+        "correct": 21,
+        "p50_ms": 19.308249989990145,
+        "p95_ms": 24.305500031914562,
+        "max_ms": 26.217249978799373,
+        "by_lang": {
+          "en": {
+            "n": 0,
+            "correct": 0
+          },
+          "zh": {
+            "n": 60,
+            "correct": 21
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 12,
+            "correct": 2
+          },
+          "running": {
+            "n": 12,
+            "correct": 1
+          },
+          "review": {
+            "n": 12,
+            "correct": 0
+          },
+          "blocked": {
+            "n": 12,
+            "correct": 9
+          },
+          "unknown": {
+            "n": 12,
+            "correct": 9
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 45,
+            "errors": 30
+          },
+          "0.7": {
+            "accepted": 13,
+            "errors": 6
+          },
+          "0.9": {
+            "accepted": 1,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.26857142857142857,
+        "brier": 0.8789579453333334,
+        "ece_10": 0.2500483333333333
+      },
+      {
+        "n": 60,
+        "valid": 60,
+        "correct": 21,
+        "p50_ms": 19.781499984674156,
+        "p95_ms": 24.20124999480322,
+        "max_ms": 25.200125004630536,
+        "by_lang": {
+          "en": {
+            "n": 0,
+            "correct": 0
+          },
+          "zh": {
+            "n": 60,
+            "correct": 21
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 12,
+            "correct": 2
+          },
+          "running": {
+            "n": 12,
+            "correct": 1
+          },
+          "review": {
+            "n": 12,
+            "correct": 0
+          },
+          "blocked": {
+            "n": 12,
+            "correct": 9
+          },
+          "unknown": {
+            "n": 12,
+            "correct": 9
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 45,
+            "errors": 30
+          },
+          "0.7": {
+            "accepted": 13,
+            "errors": 6
+          },
+          "0.9": {
+            "accepted": 1,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.26857142857142857,
+        "brier": 0.8789579453333334,
+        "ece_10": 0.2500483333333333
+      }
+    ]
+  },
+  "laya-multilingual": {
+    "cold_load_seconds": 0.949622540967539,
+    "maxrss_bytes": 1171292160,
+    "stable_items": 120,
+    "rounds": [
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 53,
+        "p50_ms": 18.74552050139755,
+        "p95_ms": 23.58833298785612,
+        "max_ms": 1308.1179580185562,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 31
+          },
+          "zh": {
+            "n": 60,
+            "correct": 22
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 17
+          },
+          "running": {
+            "n": 24,
+            "correct": 7
+          },
+          "review": {
+            "n": 24,
+            "correct": 2
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 21
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 6
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 71,
+            "errors": 33
+          },
+          "0.7": {
+            "accepted": 42,
+            "errors": 13
+          },
+          "0.9": {
+            "accepted": 17,
+            "errors": 4
+          }
+        },
+        "macro_f1": 0.39136036785831585,
+        "brier": 0.7183806164166666,
+        "ece_10": 0.16538666666666668
+      },
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 53,
+        "p50_ms": 18.345041491556913,
+        "p95_ms": 23.07299996027723,
+        "max_ms": 24.29020800627768,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 31
+          },
+          "zh": {
+            "n": 60,
+            "correct": 22
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 17
+          },
+          "running": {
+            "n": 24,
+            "correct": 7
+          },
+          "review": {
+            "n": 24,
+            "correct": 2
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 21
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 6
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 71,
+            "errors": 33
+          },
+          "0.7": {
+            "accepted": 42,
+            "errors": 13
+          },
+          "0.9": {
+            "accepted": 17,
+            "errors": 4
+          }
+        },
+        "macro_f1": 0.39136036785831585,
+        "brier": 0.7183806164166666,
+        "ece_10": 0.16538666666666668
+      },
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 53,
+        "p50_ms": 18.790645495755598,
+        "p95_ms": 23.26333400560543,
+        "max_ms": 32.86224999465048,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 31
+          },
+          "zh": {
+            "n": 60,
+            "correct": 22
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 17
+          },
+          "running": {
+            "n": 24,
+            "correct": 7
+          },
+          "review": {
+            "n": 24,
+            "correct": 2
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 21
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 6
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 71,
+            "errors": 33
+          },
+          "0.7": {
+            "accepted": 42,
+            "errors": 13
+          },
+          "0.9": {
+            "accepted": 17,
+            "errors": 4
+          }
+        },
+        "macro_f1": 0.39136036785831585,
+        "brier": 0.7183806164166666,
+        "ece_10": 0.16538666666666668
+      }
+    ]
+  },
+  "laya-typed": {
+    "cold_load_seconds": 0.5041878749616444,
+    "maxrss_bytes": 959201280,
+    "stable_items": 120,
+    "rounds": [
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 92,
+        "p50_ms": 49.365145998308435,
+        "p95_ms": 56.08108296291903,
+        "max_ms": 121.35045800823718,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 45
+          },
+          "zh": {
+            "n": 60,
+            "correct": 47
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 20
+          },
+          "running": {
+            "n": 24,
+            "correct": 23
+          },
+          "review": {
+            "n": 24,
+            "correct": 17
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 16
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 16
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 0,
+            "errors": 0
+          },
+          "0.7": {
+            "accepted": 0,
+            "errors": 0
+          },
+          "0.9": {
+            "accepted": 0,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.7715488215488215,
+        "brier": 0.6070359168333334,
+        "ece_10": 0.44212166666666664
+      },
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 92,
+        "p50_ms": 50.1511039910838,
+        "p95_ms": 53.921167040243745,
+        "max_ms": 57.38399998517707,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 45
+          },
+          "zh": {
+            "n": 60,
+            "correct": 47
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 20
+          },
+          "running": {
+            "n": 24,
+            "correct": 23
+          },
+          "review": {
+            "n": 24,
+            "correct": 17
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 16
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 16
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 0,
+            "errors": 0
+          },
+          "0.7": {
+            "accepted": 0,
+            "errors": 0
+          },
+          "0.9": {
+            "accepted": 0,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.7715488215488215,
+        "brier": 0.6070359168333334,
+        "ece_10": 0.44212166666666664
+      },
+      {
+        "n": 120,
+        "valid": 120,
+        "correct": 92,
+        "p50_ms": 50.08779151830822,
+        "p95_ms": 53.72458300553262,
+        "max_ms": 56.813167000655085,
+        "by_lang": {
+          "en": {
+            "n": 60,
+            "correct": 45
+          },
+          "zh": {
+            "n": 60,
+            "correct": 47
+          }
+        },
+        "by_label": {
+          "complete": {
+            "n": 24,
+            "correct": 20
+          },
+          "running": {
+            "n": 24,
+            "correct": 23
+          },
+          "review": {
+            "n": 24,
+            "correct": 17
+          },
+          "blocked": {
+            "n": 24,
+            "correct": 16
+          },
+          "unknown": {
+            "n": 24,
+            "correct": 16
+          }
+        },
+        "thresholds": {
+          "0.5": {
+            "accepted": 0,
+            "errors": 0
+          },
+          "0.7": {
+            "accepted": 0,
+            "errors": 0
+          },
+          "0.9": {
+            "accepted": 0,
+            "errors": 0
+          }
+        },
+        "macro_f1": 0.7715488215488215,
+        "brier": 0.6070359168333334,
+        "ece_10": 0.44212166666666664
+      }
+    ]
+  }
+}
