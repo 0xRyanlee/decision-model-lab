@@ -16,3 +16,5 @@
 第二輪尚未執行。所有公開資料均為合成或去識別化資料，不發布真實客戶、帳戶、桌面或憑證。模型權重與其他專案原始碼不包含在本倉庫。自有公開內容採 [MIT 授權](../LICENSE)。第三方模型依其獨立授權。
 
 歡迎共創：[貢獻指南](../CONTRIBUTING.md) · [Issue](https://github.com/0xRyanlee/decision-model-lab/issues/new/choose) · [候選模型](candidate-models.md)
+
+[Related work / 相關研究與策略](related-work.md)

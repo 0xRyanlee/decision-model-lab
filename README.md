@@ -41,3 +41,5 @@ Source references: [Kev model card](https://github.com/jaredpalmer/kev/blob/main
 ## Join the research
 
 We invite co-creators to propose use cases, contribute multilingual synthetic examples, reproduce measurements, and report negative results. See [CONTRIBUTING](CONTRIBUTING.md), [open an issue](https://github.com/0xRyanlee/decision-model-lab/issues/new/choose), or review the [candidate models](docs/candidate-models.md).
+
+[Related work / 相關研究與策略](docs/related-work.md)
