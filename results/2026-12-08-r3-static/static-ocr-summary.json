@@ -1,0 +1,279 @@
+{
+  "summary": {
+    "n": 30,
+    "correct": 26,
+    "p50_ms": 21.0056255,
+    "p95_ms": 25.465833,
+    "note": "Apple Vision fast English text exact matching. No OCR target for shapes."
+  },
+  "rows": [
+    {
+      "file": "text-approved-2.png",
+      "gold": "APPROVED",
+      "text": [
+        "APPROVED"
+      ],
+      "correct": true,
+      "ms": 23.280125
+    },
+    {
+      "file": "text-approved-3.png",
+      "gold": "APPROVED",
+      "text": [
+        "APPROVED"
+      ],
+      "correct": true,
+      "ms": 4.378709
+    },
+    {
+      "file": "text-approved-4.png",
+      "gold": "APPROVED",
+      "text": [
+        "APPROVED"
+      ],
+      "correct": true,
+      "ms": 21.7755
+    },
+    {
+      "file": "text-approved-5.png",
+      "gold": "APPROVED",
+      "text": [
+        "APPROVED"
+      ],
+      "correct": true,
+      "ms": 4.255
+    },
+    {
+      "file": "text-approved-6.png",
+      "gold": "APPROVED",
+      "text": [
+        "APPROVED"
+      ],
+      "correct": true,
+      "ms": 20.092167
+    },
+    {
+      "file": "text-approved-7.png",
+      "gold": "APPROVED",
+      "text": [
+        "APPROVED"
+      ],
+      "correct": true,
+      "ms": 4.344292
+    },
+    {
+      "file": "text-draft-2.png",
+      "gold": "DRAFT",
+      "text": [
+        "I"
+      ],
+      "correct": false,
+      "ms": 20.693167
+    },
+    {
+      "file": "text-draft-3.png",
+      "gold": "DRAFT",
+      "text": [
+        "DRAFF"
+      ],
+      "correct": false,
+      "ms": 23.621209
+    },
+    {
+      "file": "text-draft-4.png",
+      "gold": "DRAFT",
+      "text": [
+        "DRAFT"
+      ],
+      "correct": true,
+      "ms": 4.519959
+    },
+    {
+      "file": "text-draft-5.png",
+      "gold": "DRAFT",
+      "text": [
+        "DRAFT"
+      ],
+      "correct": true,
+      "ms": 22.292792
+    },
+    {
+      "file": "text-draft-6.png",
+      "gold": "DRAFT",
+      "text": [],
+      "correct": false,
+      "ms": 23.907292
+    },
+    {
+      "file": "text-draft-7.png",
+      "gold": "DRAFT",
+      "text": [
+        "DRAFF"
+      ],
+      "correct": false,
+      "ms": 4.52925
+    },
+    {
+      "file": "text-review-2.png",
+      "gold": "REVIEW",
+      "text": [
+        "REVIEW"
+      ],
+      "correct": true,
+      "ms": 20.971042
+    },
+    {
+      "file": "text-review-3.png",
+      "gold": "REVIEW",
+      "text": [
+        "REVIEW"
+      ],
+      "correct": true,
+      "ms": 4.743833
+    },
+    {
+      "file": "text-review-4.png",
+      "gold": "REVIEW",
+      "text": [
+        "REVIEW"
+      ],
+      "correct": true,
+      "ms": 21.040209
+    },
+    {
+      "file": "text-review-5.png",
+      "gold": "REVIEW",
+      "text": [
+        "REVIEW"
+      ],
+      "correct": true,
+      "ms": 4.202667
+    },
+    {
+      "file": "text-review-6.png",
+      "gold": "REVIEW",
+      "text": [
+        "REVIEW"
+      ],
+      "correct": true,
+      "ms": 19.915041
+    },
+    {
+      "file": "text-review-7.png",
+      "gold": "REVIEW",
+      "text": [
+        "REVIEW"
+      ],
+      "correct": true,
+      "ms": 4.5485
+    },
+    {
+      "file": "text-running-2.png",
+      "gold": "RUNNING",
+      "text": [
+        "RUNNING"
+      ],
+      "correct": true,
+      "ms": 24.579042
+    },
+    {
+      "file": "text-running-3.png",
+      "gold": "RUNNING",
+      "text": [
+        "RUNNING"
+      ],
+      "correct": true,
+      "ms": 22.567083
+    },
+    {
+      "file": "text-running-4.png",
+      "gold": "RUNNING",
+      "text": [
+        "RUNNING"
+      ],
+      "correct": true,
+      "ms": 4.7595
+    },
+    {
+      "file": "text-running-5.png",
+      "gold": "RUNNING",
+      "text": [
+        "RUNNING"
+      ],
+      "correct": true,
+      "ms": 21.646667
+    },
+    {
+      "file": "text-running-6.png",
+      "gold": "RUNNING",
+      "text": [
+        "RUNNING"
+      ],
+      "correct": true,
+      "ms": 25.778375
+    },
+    {
+      "file": "text-running-7.png",
+      "gold": "RUNNING",
+      "text": [
+        "RUNNING"
+      ],
+      "correct": true,
+      "ms": 23.05975
+    },
+    {
+      "file": "text-unavailable-2.png",
+      "gold": "UNAVAILABLE",
+      "text": [
+        "UNAVAILABLE"
+      ],
+      "correct": true,
+      "ms": 4.654083
+    },
+    {
+      "file": "text-unavailable-3.png",
+      "gold": "UNAVAILABLE",
+      "text": [
+        "UNAVAILABLE"
+      ],
+      "correct": true,
+      "ms": 20.308084
+    },
+    {
+      "file": "text-unavailable-4.png",
+      "gold": "UNAVAILABLE",
+      "text": [
+        "UNAVAILABLE"
+      ],
+      "correct": true,
+      "ms": 25.465833
+    },
+    {
+      "file": "text-unavailable-5.png",
+      "gold": "UNAVAILABLE",
+      "text": [
+        "UNAVAILABLE"
+      ],
+      "correct": true,
+      "ms": 25.339083
+    },
+    {
+      "file": "text-unavailable-6.png",
+      "gold": "UNAVAILABLE",
+      "text": [
+        "UNAVAILABLE"
+      ],
+      "correct": true,
+      "ms": 24.299958
+    },
+    {
+      "file": "text-unavailable-7.png",
+      "gold": "UNAVAILABLE",
+      "text": [
+        "UNAVAILABLE"
+      ],
+      "correct": true,
+      "ms": 24.049042
+    }
+  ]
+}

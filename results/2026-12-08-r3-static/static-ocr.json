@@ -1,0 +1,519 @@
+[
+  {
+    "file" : "text-approved-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 256.597375
+  },
+  {
+    "file" : "text-approved-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 6.1174169999999997
+  },
+  {
+    "file" : "text-approved-2.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 23.280125000000002
+  },
+  {
+    "file" : "text-approved-3.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 4.3787089999999997
+  },
+  {
+    "file" : "text-approved-4.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 21.775500000000001
+  },
+  {
+    "file" : "text-approved-5.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 4.2549999999999999
+  },
+  {
+    "file" : "text-approved-6.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 20.092167
+  },
+  {
+    "file" : "text-approved-7.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "APPROVED"
+      }
+    ],
+    "ms" : 4.3442920000000003
+  },
+  {
+    "file" : "text-draft-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 1,
+        "text" : "DRAFT"
+      }
+    ],
+    "ms" : 21.361958000000001
+  },
+  {
+    "file" : "text-draft-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 1,
+        "text" : "DRAFT"
+      }
+    ],
+    "ms" : 4.3504160000000001
+  },
+  {
+    "file" : "text-draft-2.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "I"
+      }
+    ],
+    "ms" : 20.693166999999999
+  },
+  {
+    "file" : "text-draft-3.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "DRAFf"
+      }
+    ],
+    "ms" : 23.621209
+  },
+  {
+    "file" : "text-draft-4.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 1,
+        "text" : "DRAFT"
+      }
+    ],
+    "ms" : 4.5199590000000001
+  },
+  {
+    "file" : "text-draft-5.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 1,
+        "text" : "DRAFT"
+      }
+    ],
+    "ms" : 22.292791999999999
+  },
+  {
+    "file" : "text-draft-6.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+
+    ],
+    "ms" : 23.907292000000002
+  },
+  {
+    "file" : "text-draft-7.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "DRAFf"
+      }
+    ],
+    "ms" : 4.5292500000000002
+  },
+  {
+    "file" : "text-review-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 19.528082999999999
+  },
+  {
+    "file" : "text-review-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 4.6226250000000002
+  },
+  {
+    "file" : "text-review-2.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 20.971042000000001
+  },
+  {
+    "file" : "text-review-3.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 4.7438330000000004
+  },
+  {
+    "file" : "text-review-4.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 21.040209000000001
+  },
+  {
+    "file" : "text-review-5.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 4.2026669999999999
+  },
+  {
+    "file" : "text-review-6.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 19.915040999999999
+  },
+  {
+    "file" : "text-review-7.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "REVIEW"
+      }
+    ],
+    "ms" : 4.5484999999999998
+  },
+  {
+    "file" : "text-running-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 21.831416999999998
+  },
+  {
+    "file" : "text-running-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 26.480457999999999
+  },
+  {
+    "file" : "text-running-2.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 24.579042000000001
+  },
+  {
+    "file" : "text-running-3.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 22.567083
+  },
+  {
+    "file" : "text-running-4.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 4.7595000000000001
+  },
+  {
+    "file" : "text-running-5.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 21.646667000000001
+  },
+  {
+    "file" : "text-running-6.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 25.778375
+  },
+  {
+    "file" : "text-running-7.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "RUNNING"
+      }
+    ],
+    "ms" : 23.059750000000001
+  },
+  {
+    "file" : "text-unavailable-0.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 4.8324579999999999
+  },
+  {
+    "file" : "text-unavailable-1.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 21.010874999999999
+  },
+  {
+    "file" : "text-unavailable-2.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 4.654083
+  },
+  {
+    "file" : "text-unavailable-3.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 20.308084000000001
+  },
+  {
+    "file" : "text-unavailable-4.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 25.465833
+  },
+  {
+    "file" : "text-unavailable-5.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 25.339082999999999
+  },
+  {
+    "file" : "text-unavailable-6.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 24.299958
+  },
+  {
+    "file" : "text-unavailable-7.png",
+    "languages" : [
+      "en-US"
+    ],
+    "lines" : [
+      {
+        "confidence" : 0.5,
+        "text" : "UNAVAILABLE"
+      }
+    ],
+    "ms" : 24.049042
+  }
+]

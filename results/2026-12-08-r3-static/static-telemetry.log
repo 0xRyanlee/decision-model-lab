@@ -1,0 +1,69 @@
+Tue Dec  8 22:04:21 CST 2026
+vm.swapusage: total = 15360.00M  used = 14457.69M  free = 902.31M  (encrypted)
+System-wide memory free percentage: 40%
+Swapins:                                     8820851.
+Swapouts:                                   10804900.
+/dev/disk3s5   228Gi   173Gi    16Gi    92%    2.1M  166M    1%   /System/Volumes/Data
+encoded 22 / 88
+encoded 44 / 88
+encoded 66 / 88
+encoded 88 / 88
+{
+  "n_images": 88,
+  "references": 22,
+  "queries": 66,
+  "model_load_s": 0.046541540999896824,
+  "encoder_rss_bytes": 254607360,
+  "first_embedding_ms": 130.22595801157877,
+  "encoder_weight_sha256": "60de5fc3e6bdcb026b00c7e5d4c0f485f634dc42bb2397296ec45341a62de7e8",
+  "encoder_dtype": "mlx.core.float16",
+  "by_suite": {
+    "shapes": {
+      "pixel": {
+        "correct": 12,
+        "n": 36,
+        "p50_ms": 0.4971879825461656,
+        "p95_ms": 0.8202919852919877
+      },
+      "global": {
+        "correct": 32,
+        "n": 36,
+        "p50_ms": 87.67493753111921,
+        "p95_ms": 98.6634999862872
+      },
+      "grid": {
+        "correct": 36,
+        "n": 36,
+        "p50_ms": 87.7410834946204,
+        "p95_ms": 98.73266599606723
+      }
+    },
+    "text": {
+      "pixel": {
+        "correct": 11,
+        "n": 30,
+        "p50_ms": 0.45639550080522895,
+        "p95_ms": 3.085415984969586
+      },
+      "global": {
+        "correct": 10,
+        "n": 30,
+        "p50_ms": 90.3933119843714,
+        "p95_ms": 345.3375829849392
+      },
+      "grid": {
+        "correct": 11,
+        "n": 30,
+        "p50_ms": 90.40891649783589,
+        "p95_ms": 345.3601250075735
+      }
+    }
+  },
+  "notes": "Single-image features only; predeclared nearest reference (L1 pixels, mean pooled cosine, 4x4 pooled spatial cosine); no trained probes, no generalization claim."
+}
+Tue Dec  8 22:04:35 CST 2026
+vm.swapusage: total = 15360.00M  used = 14405.31M  free = 954.69M  (encrypted)
+System-wide memory free percentage: 43%
+Swapins:                                     8850136.
+Swapouts:                                   10831320.
+/dev/disk3s5   228Gi   173Gi    16Gi    92%    2.1M  166M    1%   /System/Volumes/Data

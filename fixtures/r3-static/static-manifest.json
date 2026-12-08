@@ -1,0 +1,618 @@
+[
+  {
+    "file": "shape-1-circle-0.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "shape-2-circle-0.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "shape-1-square-0.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "shape-2-square-0.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "shape-1-triangle-0.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "shape-2-triangle-0.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "text-draft-0.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "text-approved-0.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "text-review-0.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "text-running-0.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "text-unavailable-0.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 0,
+    "split": "reference"
+  },
+  {
+    "file": "shape-1-circle-1.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "shape-2-circle-1.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "shape-1-square-1.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "shape-2-square-1.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "shape-1-triangle-1.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "shape-2-triangle-1.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "text-draft-1.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "text-approved-1.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "text-review-1.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "text-running-1.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "text-unavailable-1.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 1,
+    "split": "reference"
+  },
+  {
+    "file": "shape-1-circle-2.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-circle-2.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-square-2.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-square-2.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-triangle-2.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-triangle-2.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "text-draft-2.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "text-approved-2.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "text-review-2.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "text-running-2.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "text-unavailable-2.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 2,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-circle-3.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-circle-3.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-square-3.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-square-3.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-triangle-3.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-triangle-3.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "text-draft-3.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "text-approved-3.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "text-review-3.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "text-running-3.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "text-unavailable-3.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 3,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-circle-4.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-circle-4.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-square-4.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-square-4.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-triangle-4.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-triangle-4.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "text-draft-4.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "text-approved-4.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "text-review-4.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "text-running-4.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "text-unavailable-4.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 4,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-circle-5.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-circle-5.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-square-5.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-square-5.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-triangle-5.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-triangle-5.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "text-draft-5.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "text-approved-5.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "text-review-5.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "text-running-5.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "text-unavailable-5.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 5,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-circle-6.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-circle-6.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-square-6.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-square-6.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-triangle-6.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-triangle-6.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "text-draft-6.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "text-approved-6.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "text-review-6.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "text-running-6.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "text-unavailable-6.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 6,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-circle-7.png",
+    "suite": "shapes",
+    "label": "1-circle",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-circle-7.png",
+    "suite": "shapes",
+    "label": "2-circle",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-square-7.png",
+    "suite": "shapes",
+    "label": "1-square",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-square-7.png",
+    "suite": "shapes",
+    "label": "2-square",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "shape-1-triangle-7.png",
+    "suite": "shapes",
+    "label": "1-triangle",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "shape-2-triangle-7.png",
+    "suite": "shapes",
+    "label": "2-triangle",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "text-draft-7.png",
+    "suite": "text",
+    "label": "DRAFT",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "text-approved-7.png",
+    "suite": "text",
+    "label": "APPROVED",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "text-review-7.png",
+    "suite": "text",
+    "label": "REVIEW",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "text-running-7.png",
+    "suite": "text",
+    "label": "RUNNING",
+    "style": 7,
+    "split": "query"
+  },
+  {
+    "file": "text-unavailable-7.png",
+    "suite": "text",
+    "label": "UNAVAILABLE",
+    "style": 7,
+    "split": "query"
+  }
+]
