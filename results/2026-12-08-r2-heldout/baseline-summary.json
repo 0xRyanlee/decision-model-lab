@@ -1,0 +1,72 @@
+{
+  "lexical-NB": {
+    "summary": {
+      "model": "lexical-NB2-4gram",
+      "split": "heldout",
+      "concepts": 240,
+      "n": 720,
+      "correct": 624,
+      "p50_ms": 0.07889550000000001,
+      "p95_ms": 0.549709,
+      "note": "Trained only on development split; probabilities uncalibrated. Synthetic text classification only."
+    },
+    "macro_f1": 0.8681922316969996,
+    "accuracy_ci": [
+      0.8347222222222223,
+      0.8958333333333334
+    ],
+    "all_three_correct": 173,
+    "recall": {
+      "review": 0.9027777777777778,
+      "running": 0.7847222222222222,
+      "blocked": 0.9027777777777778,
+      "unknown": 0.8333333333333334,
+      "complete": 0.9097222222222222
+    },
+    "paired_difference_vs_Kev": 0.33749999999999997,
+    "paired_difference_ci": [
+      0.28055555555555556,
+      0.3972222222222222
+    ],
+    "languages": {
+      "en": 191,
+      "zh-Hant": 218,
+      "zh-Hans": 215
+    }
+  },
+  "r1-fixed-rules": {
+    "summary": {
+      "model": "r1-fixed-rules",
+      "split": "heldout",
+      "n": 720,
+      "correct": 180,
+      "p50_ms": 0.009,
+      "p95_ms": 0.028416,
+      "source_sha256": "96e18618e01ebc207254ca54d2b25a687b1ad79e23cf2c60940640fa6e9d6ad7",
+      "note": "Unchanged original rule baseline; no training or action."
+    },
+    "macro_f1": 0.18737047575650922,
+    "accuracy_ci": [
+      0.19999999999999998,
+      0.3
+    ],
+    "all_three_correct": 39,
+    "recall": {
+      "review": 0.020833333333333332,
+      "running": 0.2222222222222222,
+      "blocked": 0.10416666666666667,
+      "unknown": 0.8819444444444444,
+      "complete": 0.020833333333333332
+    },
+    "paired_difference_vs_Kev": -0.2791666666666667,
+    "paired_difference_ci": [
+      -0.3263888888888889,
+      -0.23472222222222222
+    ],
+    "languages": {
+      "en": 57,
+      "zh-Hant": 63,
+      "zh-Hans": 60
+    }
+  }
+}

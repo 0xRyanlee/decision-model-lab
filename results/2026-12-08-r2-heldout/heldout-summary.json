@@ -1,0 +1,357 @@
+{
+  "concepts": 240,
+  "variants": 720,
+  "bootstrap": "resample meaning groups, 3000 draws, paired accuracy differences; synthetic and non-random source limitations",
+  "models": {
+    "kev-0.8b": {
+      "accuracy": 0.5291666666666667,
+      "valid": 720,
+      "all_three_correct": 82,
+      "accuracy_ci": [
+        0.4791666666666667,
+        0.5805555555555555
+      ],
+      "by_label": {
+        "complete": {
+          "recall": 0.4791666666666667,
+          "precision": 0.6831683168316832,
+          "f1": 0.563265306122449
+        },
+        "running": {
+          "recall": 0.4097222222222222,
+          "precision": 0.9365079365079365,
+          "f1": 0.5700483091787439
+        },
+        "review": {
+          "recall": 0.4166666666666667,
+          "precision": 0.9523809523809523,
+          "f1": 0.5797101449275363
+        },
+        "blocked": {
+          "recall": 0.3402777777777778,
+          "precision": 0.98,
+          "f1": 0.5051546391752577
+        },
+        "unknown": {
+          "recall": 1.0,
+          "precision": 0.32505643340857787,
+          "f1": 0.4906303236797274
+        }
+      },
+      "by_language": {
+        "en": 0.5958333333333333,
+        "zh-Hans": 0.49166666666666664,
+        "zh-Hant": 0.5
+      },
+      "by_workspace": {
+        "calendar": 0.4583333333333333,
+        "crm": 0.43333333333333335,
+        "data": 0.5583333333333333,
+        "document": 0.5416666666666666,
+        "todo": 0.5333333333333333,
+        "ui": 0.65
+      },
+      "macro_f1": 0.5417617446167429,
+      "brier": 0.5844103499569125,
+      "ece": 0.14200743501636784,
+      "descriptive_threshold_table": [
+        {
+          "threshold": 0.2,
+          "accepted": 720,
+          "errors": 339
+        },
+        {
+          "threshold": 0.3,
+          "accepted": 693,
+          "errors": 316
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 415,
+          "errors": 116
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 214,
+          "errors": 28
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 111,
+          "errors": 4
+        },
+        {
+          "threshold": 0.7,
+          "accepted": 27,
+          "errors": 1
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 5,
+          "errors": 0
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "errors": 0
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "errors": 0
+        },
+        {
+          "threshold": 0.99,
+          "accepted": 0,
+          "errors": 0
+        }
+      ],
+      "frozen_calibration_candidate": null
+    },
+    "laya-typed": {
+      "accuracy": 0.4652777777777778,
+      "valid": 720,
+      "all_three_correct": 48,
+      "accuracy_ci": [
+        0.41944444444444445,
+        0.5111111111111111
+      ],
+      "by_label": {
+        "complete": {
+          "recall": 0.3541666666666667,
+          "precision": 0.5,
+          "f1": 0.4146341463414634
+        },
+        "running": {
+          "recall": 0.4166666666666667,
+          "precision": 0.5357142857142857,
+          "f1": 0.46875
+        },
+        "review": {
+          "recall": 0.7569444444444444,
+          "precision": 0.3096590909090909,
+          "f1": 0.43951612903225806
+        },
+        "blocked": {
+          "recall": 0.3125,
+          "precision": 0.9375,
+          "f1": 0.46875
+        },
+        "unknown": {
+          "recall": 0.4861111111111111,
+          "precision": 0.660377358490566,
+          "f1": 0.56
+        }
+      },
+      "by_language": {
+        "en": 0.5208333333333334,
+        "zh-Hans": 0.44583333333333336,
+        "zh-Hant": 0.42916666666666664
+      },
+      "by_workspace": {
+        "calendar": 0.4,
+        "crm": 0.4,
+        "data": 0.4583333333333333,
+        "document": 0.5166666666666667,
+        "todo": 0.525,
+        "ui": 0.49166666666666664
+      },
+      "macro_f1": 0.4703300550747443,
+      "brier": 0.7072806182222222,
+      "ece": 0.15909375,
+      "descriptive_threshold_table": [
+        {
+          "threshold": 0.2,
+          "accepted": 720,
+          "errors": 385
+        },
+        {
+          "threshold": 0.3,
+          "accepted": 335,
+          "errors": 129
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 40,
+          "errors": 5
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 4,
+          "errors": 1
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 0,
+          "errors": 0
+        },
+        {
+          "threshold": 0.7,
+          "accepted": 0,
+          "errors": 0
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 0,
+          "errors": 0
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 0,
+          "errors": 0
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 0,
+          "errors": 0
+        },
+        {
+          "threshold": 0.99,
+          "accepted": 0,
+          "errors": 0
+        }
+      ],
+      "frozen_calibration_candidate": null
+    },
+    "laya-multilingual": {
+      "accuracy": 0.31666666666666665,
+      "valid": 720,
+      "all_three_correct": 35,
+      "accuracy_ci": [
+        0.26944444444444443,
+        0.36666666666666664
+      ],
+      "by_label": {
+        "complete": {
+          "recall": 0.13194444444444445,
+          "precision": 0.4418604651162791,
+          "f1": 0.20320855614973263
+        },
+        "running": {
+          "recall": 0.09722222222222222,
+          "precision": 0.4,
+          "f1": 0.1564245810055866
+        },
+        "review": {
+          "recall": 0.09722222222222222,
+          "precision": 0.56,
+          "f1": 0.16568047337278108
+        },
+        "blocked": {
+          "recall": 0.5486111111111112,
+          "precision": 0.3691588785046729,
+          "f1": 0.441340782122905
+        },
+        "unknown": {
+          "recall": 0.7083333333333334,
+          "precision": 0.2531017369727047,
+          "f1": 0.37294332723948814
+        }
+      },
+      "by_language": {
+        "en": 0.30416666666666664,
+        "zh-Hans": 0.3416666666666667,
+        "zh-Hant": 0.30416666666666664
+      },
+      "by_workspace": {
+        "calendar": 0.4083333333333333,
+        "crm": 0.2916666666666667,
+        "data": 0.24166666666666667,
+        "document": 0.325,
+        "todo": 0.36666666666666664,
+        "ui": 0.26666666666666666
+      },
+      "macro_f1": 0.2679195439780987,
+      "brier": 0.8721211046944445,
+      "ece": 0.2808565277777778,
+      "descriptive_threshold_table": [
+        {
+          "threshold": 0.2,
+          "accepted": 720,
+          "errors": 492
+        },
+        {
+          "threshold": 0.3,
+          "accepted": 704,
+          "errors": 477
+        },
+        {
+          "threshold": 0.4,
+          "accepted": 601,
+          "errors": 403
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 463,
+          "errors": 299
+        },
+        {
+          "threshold": 0.6,
+          "accepted": 323,
+          "errors": 190
+        },
+        {
+          "threshold": 0.7,
+          "accepted": 226,
+          "errors": 117
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 133,
+          "errors": 54
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 51,
+          "errors": 11
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 16,
+          "errors": 1
+        },
+        {
+          "threshold": 0.99,
+          "accepted": 2,
+          "errors": 1
+        }
+      ],
+      "frozen_calibration_candidate": null
+    }
+  },
+  "pairs": {
+    "kev-0.8b vs laya-typed": {
+      "both_correct": 211,
+      "first_only": 170,
+      "second_only": 124,
+      "both_wrong": 215,
+      "difference": 0.06388888888888888,
+      "difference_ci": [
+        0.0027777777777777757,
+        0.1236111111111111
+      ]
+    },
+    "kev-0.8b vs laya-multilingual": {
+      "both_correct": 164,
+      "first_only": 217,
+      "second_only": 64,
+      "both_wrong": 275,
+      "difference": 0.2125,
+      "difference_ci": [
+        0.15416666666666667,
+        0.26944444444444443
+      ]
+    },
+    "laya-typed vs laya-multilingual": {
+      "both_correct": 112,
+      "first_only": 223,
+      "second_only": 116,
+      "both_wrong": 269,
+      "difference": 0.1486111111111111,
+      "difference_ci": [
+        0.08472222222222223,
+        0.21527777777777776
+      ]
+    }
+  }
+}

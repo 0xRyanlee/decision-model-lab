@@ -1,0 +1,6 @@
+{
+  "concepts": 600,
+  "method": "within each workspace/label, English trigram Jaccard, numeric tokens normalized; threshold .25 for manual review; cannot establish semantic independence",
+  "pairs_flagged": 0,
+  "flags": []
+}

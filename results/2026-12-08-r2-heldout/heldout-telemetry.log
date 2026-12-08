@@ -1,0 +1,52 @@
+Tue Dec  8 21:50:46 CST 2026
+vm.swapusage: total = 16384.00M  used = 15171.31M  free = 1212.69M  (encrypted)
+System-wide memory free percentage: 53%
+Swapins:                                     8695632.
+Swapouts:                                   10723571.
+/dev/disk3s5   228Gi   173Gi    15Gi    93%    2.1M  155M    1%   /System/Volumes/Data
+laya-typed heldout 90 / 720
+laya-typed heldout 180 / 720
+laya-typed heldout 270 / 720
+laya-typed heldout 360 / 720
+laya-typed heldout 450 / 720
+laya-typed heldout 540 / 720
+laya-typed heldout 630 / 720
+laya-typed heldout 720 / 720
+{"model": "laya-typed", "split": "heldout", "concepts": 240, "variants": 720, "correct": 335, "valid": 720, "p50_ms": 64.83445849153213, "p95_ms": 84.64612503303215, "p99_ms": 89.15804198477417, "load_s": 0.7321118750260212, "process_maxrss_bytes": 998195200, "dataset_sha256": "01b936b5230b40a260ec39590dd94bc1cd4f187412b3876409c1a5cd12357218", "option_order": "paired deterministic randomized order", "note": "Synthetic group split, not human-reviewed; Kev RSS and load_s client only.", "by_lang": {"en": {"n": 240, "correct": 125}, "zh-Hans": {"n": 240, "correct": 107}, "zh-Hant": {"n": 240, "correct": 103}}, "by_gold": {"blocked": {"n": 144, "correct": 45}, "complete": {"n": 144, "correct": 51}, "review": {"n": 144, "correct": 109}, "running": {"n": 144, "correct": 60}, "unknown": {"n": 144, "correct": 70}}, "by_workspace": {"calendar": {"n": 120, "correct": 48}, "crm": {"n": 120, "correct": 48}, "data": {"n": 120, "correct": 55}, "document": {"n": 120, "correct": 62}, "todo": {"n": 120, "correct": 63}, "ui": {"n": 120, "correct": 59}}}
+Tue Dec  8 21:51:44 CST 2026
+vm.swapusage: total = 16384.00M  used = 15472.12M  free = 911.88M  (encrypted)
+System-wide memory free percentage: 50%
+Swapins:                                     8705085.
+Swapouts:                                   10751015.
+/dev/disk3s5   228Gi   173Gi    15Gi    93%    2.1M  155M    1%   /System/Volumes/Data
+laya-multilingual heldout 90 / 720
+laya-multilingual heldout 180 / 720
+laya-multilingual heldout 270 / 720
+laya-multilingual heldout 360 / 720
+laya-multilingual heldout 450 / 720
+laya-multilingual heldout 540 / 720
+laya-multilingual heldout 630 / 720
+laya-multilingual heldout 720 / 720
+{"model": "laya-multilingual", "split": "heldout", "concepts": 240, "variants": 720, "correct": 228, "valid": 720, "p50_ms": 21.052583499113098, "p95_ms": 26.66366595076397, "p99_ms": 30.112166015896946, "load_s": 1.3313437919714488, "process_maxrss_bytes": 1181220864, "dataset_sha256": "01b936b5230b40a260ec39590dd94bc1cd4f187412b3876409c1a5cd12357218", "option_order": "paired deterministic randomized order", "note": "Synthetic group split, not human-reviewed; Kev RSS and load_s client only.", "by_lang": {"en": {"n": 240, "correct": 73}, "zh-Hans": {"n": 240, "correct": 82}, "zh-Hant": {"n": 240, "correct": 73}}, "by_gold": {"blocked": {"n": 144, "correct": 79}, "complete": {"n": 144, "correct": 19}, "review": {"n": 144, "correct": 14}, "running": {"n": 144, "correct": 14}, "unknown": {"n": 144, "correct": 102}}, "by_workspace": {"calendar": {"n": 120, "correct": 49}, "crm": {"n": 120, "correct": 35}, "data": {"n": 120, "correct": 29}, "document": {"n": 120, "correct": 39}, "todo": {"n": 120, "correct": 44}, "ui": {"n": 120, "correct": 32}}}
+Tue Dec  8 21:52:10 CST 2026
+vm.swapusage: total = 16384.00M  used = 15328.12M  free = 1055.88M  (encrypted)
+System-wide memory free percentage: 52%
+Swapins:                                     8715048.
+Swapouts:                                   10751015.
+/dev/disk3s5   228Gi   173Gi    15Gi    93%    2.1M  155M    1%   /System/Volumes/Data
+Kev launch-to-health upper bound 2.098285667016171
+kev-0.8b heldout 90 / 720
+kev-0.8b heldout 180 / 720
+kev-0.8b heldout 270 / 720
+kev-0.8b heldout 360 / 720
+kev-0.8b heldout 450 / 720
+kev-0.8b heldout 540 / 720
+kev-0.8b heldout 630 / 720
+kev-0.8b heldout 720 / 720
+{"model": "kev-0.8b", "split": "heldout", "concepts": 240, "variants": 720, "correct": 381, "valid": 720, "p50_ms": 86.54902048874646, "p95_ms": 113.13837498892099, "p99_ms": 153.27029197942466, "load_s": 0.01816566602792591, "process_maxrss_bytes": 27869184, "dataset_sha256": "01b936b5230b40a260ec39590dd94bc1cd4f187412b3876409c1a5cd12357218", "option_order": "paired deterministic randomized order", "note": "Synthetic group split, not human-reviewed; Kev RSS and load_s client only.", "by_lang": {"en": {"n": 240, "correct": 143}, "zh-Hans": {"n": 240, "correct": 118}, "zh-Hant": {"n": 240, "correct": 120}}, "by_gold": {"blocked": {"n": 144, "correct": 49}, "complete": {"n": 144, "correct": 69}, "review": {"n": 144, "correct": 60}, "running": {"n": 144, "correct": 59}, "unknown": {"n": 144, "correct": 144}}, "by_workspace": {"calendar": {"n": 120, "correct": 55}, "crm": {"n": 120, "correct": 52}, "data": {"n": 120, "correct": 67}, "document": {"n": 120, "correct": 65}, "todo": {"n": 120, "correct": 64}, "ui": {"n": 120, "correct": 78}}}
+Tue Dec  8 21:53:26 CST 2026
+vm.swapusage: total = 16384.00M  used = 14744.06M  free = 1639.94M  (encrypted)
+System-wide memory free percentage: 39%
+Swapins:                                     8750388.
+Swapouts:                                   10751015.
+/dev/disk3s5   228Gi   173Gi    15Gi    93%    2.1M  155M    1%   /System/Volumes/Data
